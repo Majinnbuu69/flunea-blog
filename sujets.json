@@ -519,7 +519,8 @@
       "intention": "info",
       "angle": "L'autoliquidation de la TVA en sous-traitance dans le BTP expliquée simplement : qui déclare la TVA, les mentions sur la facture, et pourquoi un sous-traitant encaisse moins mais ne reverse plus de TVA : l'effet réel sur sa trésorerie, avec un exemple chiffré.",
       "priorite": 30,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-11-30",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
       "note": "Plan d'acquisition du 19/11 : cible n°1 = artisans du bâtiment (1 à 10 salariés), jusqu'à fin janvier. Chiffres légaux (taux, délais, seuils) uniquement depuis une page officielle ouverte pendant la session."

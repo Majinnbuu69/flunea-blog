@@ -466,6 +466,16 @@ Vérifié le 2026-11-27.
 - Le devis est une offre de contrat qui engage le professionnel dès acceptation du client ; le client n'est engagé qu'après l'avoir signé avec la mention « bon pour travaux » ou « bon pour accord ».
 - L'absence de devis pour des travaux du bâtiment expose à une amende administrative pouvant atteindre 3 000 € pour un entrepreneur individuel et 15 000 € pour une société.
 
+## Autoliquidation de la TVA en sous-traitance de travaux de bâtiment (Service Public Entreprendre)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31983
+Vérifié le 2026-11-30.
+
+- Travaux concernés : construction de bâtiment et autres ouvrages immobiliers, y compris rénovation, travaux de réseaux, pose d'équipements qui s'incorporent au bâti, et nettoyage lorsqu'il prolonge directement les travaux.
+- Conditions : un lien de sous-traitance documenté (contrat de sous-traitance ou, à défaut, devis ou bon de commande signé) ; l'entreprise principale qui a commandé les travaux au sous-traitant doit être assujettie à la TVA. Le statut du client final du chantier (particulier compris) n'a pas d'influence.
+- Le sous-traitant facture hors taxes avec la mention « autoliquidation », sans ligne de TVA, et reporte l'opération en « autres opérations non imposables » ; il garde son droit à déduction sur ses propres achats. L'entreprise principale déclare et paie la TVA correspondante, en « autres opérations imposables ».
+- Si le sous-traitant est sous la franchise en base de TVA, il ne facture aucune TVA et l'autoliquidation ne s'applique pas à cette facture.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
