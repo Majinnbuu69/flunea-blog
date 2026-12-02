@@ -476,6 +476,15 @@ Vérifié le 2026-11-30.
 - Le sous-traitant facture hors taxes avec la mention « autoliquidation », sans ligne de TVA, et reporte l'opération en « autres opérations non imposables » ; il garde son droit à déduction sur ses propres achats. L'entreprise principale déclare et paie la TVA correspondante, en « autres opérations imposables ».
 - Si le sous-traitant est sous la franchise en base de TVA, il ne facture aucune TVA et l'autoliquidation ne s'applique pas à cette facture.
 
+## Garantie décennale des constructeurs (Service Public Entreprendre)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F32258
+Vérifié le 2026-12-02.
+
+- Les constructeurs (entrepreneurs, artisans, promoteurs, architectes, maîtres d'œuvre) ont l'obligation de souscrire une assurance de responsabilité civile décennale, à remettre au maître d'ouvrage avant l'ouverture du chantier. Les sous-traitants ne sont pas couverts par cette garantie mais restent responsables envers le constructeur.
+- La garantie couvre 10 ans à partir du lendemain de la réception des travaux, pour les dommages graves qui menacent la solidité de la construction ou la rendent impropre à sa destination.
+- Le défaut d'assurance décennale est puni de 6 mois d'emprisonnement et/ou d'une amende de 75 000 €, sauf pour le particulier qui construit pour lui-même ou sa famille, et les personnes morales de droit public.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.

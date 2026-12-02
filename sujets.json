@@ -531,7 +531,8 @@
       "intention": "info",
       "angle": "S'installer artisan à son compte : la trésorerie qu'il faut avant le premier chantier payé (outillage, véhicule, assurance décennale, stock de départ, premiers mois sans encaissement), comment la chiffrer et les erreurs qui vident le compte la première année. Exemple chiffré d'un plombier qui démarre seul.",
       "priorite": 31,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-02",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Créer et lancer",
       "note": "Plan d'acquisition du 19/11 : cible n°1 = artisans du bâtiment (1 à 10 salariés), jusqu'à fin janvier. Chiffres légaux (taux, délais, seuils) uniquement depuis une page officielle ouverte pendant la session."
