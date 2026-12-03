@@ -602,6 +602,138 @@
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Délais de paiement",
       "note": "Plan d'acquisition du 19/11 : cible n°1 = artisans du bâtiment (1 à 10 salariés), jusqu'à fin janvier. Chiffres légaux (taux, délais, seuils) uniquement depuis une page officielle ouverte pendant la session."
+    },
+    {
+      "slug": "marge-plombier-chauffagiste",
+      "mot_cle": "marge plombier chauffagiste",
+      "intention": "info",
+      "angle": "Marge sur le matériel (chaudière, sanitaires) et marge sur la main-d'œuvre : les calculer séparément. Dépannage payé tout de suite contre installation payée en plusieurs fois, avance du prix de la chaudière, aides versées après les travaux.",
+      "priorite": 10,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "combien-gagne-peintre-a-son-compte",
+      "mot_cle": "combien gagne un peintre en bâtiment à son compte",
+      "intention": "info",
+      "angle": "Du chiffre d'affaires à ce qui reste vraiment pour vivre : heures facturées contre heures travaillées, déplacements, préparation des supports, cotisations, creux d'hiver sur les façades. Un exemple de mois complet.",
+      "priorite": 11,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-electricien",
+      "mot_cle": "taux de marge électricien",
+      "intention": "info",
+      "angle": "Petits dépannages contre gros chantiers neufs : pourquoi un chantier qui rapporte plus peut vider le compte. Marge sur l'appareillage, sous-traitance, situations de travaux, retenue de garantie.",
+      "priorite": 12,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-brute-maconnerie",
+      "mot_cle": "marge brute maçonnerie",
+      "intention": "info",
+      "angle": "Béton, location d'engins et salaires payés avant la première situation de travaux. Calculer la marge brute d'un chantier de gros œuvre, l'effet d'une semaine d'intempéries, fixer l'acompte de départ.",
+      "priorite": 13,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-menuisier",
+      "mot_cle": "marge menuisier",
+      "intention": "info",
+      "angle": "Fabrication en atelier et pose : le bois et la quincaillerie sont payés plusieurs semaines avant la pose. Marge sur le sur-mesure contre la marge sur la revente de fenêtres, commande ferme et acompte.",
+      "priorite": 14,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "rentabilite-entreprise-paysagiste",
+      "mot_cle": "rentabilité entreprise paysagiste",
+      "intention": "info",
+      "angle": "Contrats d'entretien à l'année (revenu régulier) contre créations de jardin (gros montants irréguliers). Lisser l'hiver, matériel et carburant, bon mélange entre les deux activités.",
+      "priorite": 15,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-couvreur",
+      "mot_cle": "marge couvreur",
+      "intention": "info",
+      "angle": "Échafaudage, matériaux et météo : le coût d'un chantier de toiture qui s'arrête trois semaines. Marge prévue contre marge réelle, dossiers d'assurance après tempête payés tard.",
+      "priorite": 16,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "rentabilite-boulangerie",
+      "mot_cle": "rentabilité boulangerie",
+      "intention": "info",
+      "angle": "Ventes encaissées chaque jour mais grosses sorties groupées (farine, énergie, salaires, emprunt). Marge par famille de produits (pain, pâtisserie, snacking), invendus, effet d'une hausse de l'énergie sur le solde.",
+      "priorite": 17,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Commerce",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "rentabilite-food-truck",
+      "mot_cle": "rentabilité food truck",
+      "intention": "info",
+      "angle": "Combien de couverts par jour pour couvrir les charges fixes (emplacement, crédit du camion, assurance) ? Seuil par journée de vente, jours de pluie, événements privés avec acompte, panne du véhicule.",
+      "priorite": 18,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Restauration",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-traiteur",
+      "mot_cle": "marge traiteur",
+      "intention": "info",
+      "angle": "Achats et extras payés avant l'événement, solde encaissé après : montant de l'acompte, échéancier d'un mariage, annulation, calcul de la marge par convive.",
+      "priorite": 19,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Restauration",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "rentabilite-chauffeur-vtc",
+      "mot_cle": "rentabilité chauffeur VTC",
+      "intention": "info",
+      "angle": "Ce qui reste d'une course après la commission, le carburant, le véhicule et les cotisations. Seuil de rentabilité par jour, versements des plateformes, réserve pour l'entretien et le remplacement de la voiture.",
+      "priorite": 20,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Indépendants et micro-entrepreneurs",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+    },
+    {
+      "slug": "marge-entreprise-de-nettoyage",
+      "mot_cle": "taux de marge entreprise de nettoyage",
+      "intention": "info",
+      "angle": "Les salaires tombent chaque fin de mois, les clients professionnels paient plus tard : plus on signe de contrats, plus il faut avancer. Marge par contrat, coût d'un nouveau site, quand accepter ou refuser un gros client.",
+      "priorite": 21,
+      "statut": "a_faire",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Services et libéraux",
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
     }
   ]
 }

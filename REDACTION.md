@@ -79,6 +79,21 @@ intention, contrôle de cannibalisation, Search Console). Respecte-les à chaque
   sujet, utilise sa formulation exacte dans le titre ou une section. Ne modifie pas ce
   fichier : il est mis à jour par l'équipe.
 
+## Articles par métier
+
+Pour les sujets de la rubrique « Par métier » :
+
+- **Réponds d'abord à la question tapée** (la marge, la rentabilité, ce qu'il reste pour vivre) :
+  la réponse et la méthode de calcul dans les premiers paragraphes. La trésorerie vient ensuite,
+  comme conséquence : un métier rentable peut quand même se retrouver à découvert.
+- **Aucune moyenne de métier sans source officielle ouverte pendant la session** (Insee, Bpifrance
+  Création, CCI, chambres de métiers). Sans source, écris qu'il n'existe pas de chiffre officiel
+  fiable et donne un exemple chiffré, présenté clairement comme un exemple.
+- **Rien d'interchangeable.** Si un paragraphe reste vrai en remplaçant le métier par un autre,
+  réécris-le ou supprime-le. Il faut au moins quatre éléments propres au métier : achats, saison,
+  façon d'être payé, matériel, types de clients. Change aussi le plan et l'exemple d'un article à l'autre.
+- La règle d'équilibre entre rubriques ne s'applique pas à ces sujets : suis l'ordre des priorités.
+
 ## Articles comparatifs
 
 Pour un sujet `"intention": "compare"`. En France, la publicité comparative est permise si
