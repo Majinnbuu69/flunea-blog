@@ -3,7 +3,7 @@ title: "Acompte devis artisan : combien demander"
 description: "Acompte sur un devis d'artisan : montant libre, différence avec les arrhes, mentions à écrire et effet réel sur la trésorerie du chantier."
 slug: "acompte-devis-artisan"
 date: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-12-03"
 author: "L'équipe Flunea"
 rubrique: "Encaisser et relancer"
 sous_rubrique: "Facturation"
@@ -22,6 +22,7 @@ Un acompte sur un devis d'artisan n'a pas de montant fixé par la loi : c'est l'
 > **En bref**
 > - Le montant de l'acompte est libre, à négocier avant signature du devis.
 > - Acompte : engagement ferme. Arrhes : chacun peut encore se dédire.
+> - Devis signé chez un particulier : aucun paiement avant 7 jours, acompte compris.
 > - Sans précision écrite sur le devis, une somme versée d'avance est présumée être des arrhes.
 
 Un plombier reçoit un devis signé pour une rénovation de salle de bains : 6 400 € TTC, dont une chaudière et une baignoire à commander avant même de poser le premier outil. Le fournisseur, lui, veut être payé à la commande. Sans acompte du client, c'est l'artisan qui avance l'argent. Avec un acompte bien calé, c'est le client qui finance ses propres matériaux avant que le chantier démarre.
@@ -38,6 +39,12 @@ Aucun texte n'impose un pourcentage. Le vendeur fixe librement le montant de l'a
 
 Pour la salle de bains à 6 400 € TTC, la chaudière et la baignoire coûtent 2 800 € à l'artisan chez son fournisseur, payables à la commande. Demander 2 800 € d'acompte revient à faire porter cette avance au client plutôt qu'à sa propre trésorerie. Demander moins, c'est préfinancer soi-même une partie du chantier avant d'avoir facturé quoi que ce soit.
 
+## Devis signé chez le client : 7 jours avant d'encaisser
+
+Quand le contrat est signé au domicile d'un particulier, [la règle du démarchage à domicile](https://entreprendre.service-public.gouv.fr/vosdroits/F23224) interdit de recevoir le moindre paiement pendant 7 jours à compter de la signature. L'acompte est concerné, tout comme un chèque gardé de côté ou une autorisation de prélèvement. Les travaux ne peuvent pas non plus commencer avant la fin de ce délai. Les sanctions vont jusqu'à 2 ans de prison et 150 000 € d'amende, et le contrat n'est plus valable.
+
+Une exception concerne directement les artisans : les réparations à faire en urgence chez le client, à sa demande. Pour une rénovation prévue à l'avance, écrivez sur le devis la date à laquelle l'acompte sera dû, et ne commandez les matériaux qu'une fois l'argent reçu.
+
 ## Ce qui doit figurer sur le devis et la facture
 
 Pour les travaux du bâtiment, [le devis préalable est obligatoire](https://entreprendre.service-public.gouv.fr/vosdroits/F31144) quel que soit le montant des travaux : aucun seuil ne dispense l'artisan de cette obligation, contrairement à d'autres activités. Il doit comporter la date, l'identité et l'adresse de l'entreprise, la nature exacte des travaux, le détail des prestations et produits avec prix unitaires et quantités, le taux horaire de main-d'œuvre, les frais de déplacement éventuels, le montant global HT et TTC avec le taux de TVA, et sa durée de validité. Le client n'est engagé qu'après avoir signé, avec la mention « bon pour travaux » ou « bon pour accord » : un devis non signé n'engage que l'artisan.
@@ -46,11 +53,11 @@ Une fois l'acompte versé, la facture correspondante suit les mêmes règles qu'
 
 ## Ce que ça change pour votre trésorerie
 
-Reprenons la rénovation de salle de bains, chantier de 3 semaines, avec acompte de 2 800 € fixé à la signature.
+Reprenons la rénovation de salle de bains, chantier de 3 semaines, avec un acompte de 2 800 € encaissé une fois le délai de 7 jours passé, juste avant l'achat des matériaux.
 
 | Semaine | Sans acompte | Avec acompte de 2 800 € |
 | --- | --- | --- |
-| 1 (signature + achat matériaux) | -2 800 € (avance de l'artisan) | 0 € (acompte reçu, matériaux payés) |
+| 1 (achat des matériaux) | -2 800 € (avance de l'artisan) | 0 € (acompte reçu, matériaux payés) |
 | 2 (chantier en cours) | -2 800 € (point bas) | 0 € |
 | 3 (fin de chantier, facture de solde 3 600 € encaissée) | +800 € | +3 600 € |
 
@@ -87,4 +94,5 @@ Pour des travaux du bâtiment, le devis écrit est obligatoire quel que soit le 
 ## Sources
 
 - [Acompte, avance, arrhes et avoir](https://www.service-public.gouv.fr/particuliers/vosdroits/F31187)
+- [Démarchage à domicile : règles à respecter](https://entreprendre.service-public.gouv.fr/vosdroits/F23224)
 - [Devis obligatoire : activités concernées](https://entreprendre.service-public.gouv.fr/vosdroits/F31144)
