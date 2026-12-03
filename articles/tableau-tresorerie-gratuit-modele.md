@@ -1,21 +1,23 @@
 ---
-title: "Tableau de trésorerie gratuit : modèle et limites"
-description: "Le modèle gratuit de tableau de trésorerie à recopier : les huit colonnes essentielles, un exemple chiffré et ses limites face à un compte réel."
+title: "Tableau de trésorerie excel : modèle gratuit"
+description: "Le modèle gratuit de tableau de trésorerie excel à recopier : les huit colonnes essentielles, un exemple chiffré et ses limites face à un compte réel."
 slug: "tableau-tresorerie-gratuit-modele"
 date: "2026-09-16"
-updated: "2026-10-27"
+updated: "2026-12-03"
 author: "L'équipe Flunea"
+rubrique: "Piloter sa trésorerie"
+sous_rubrique: "Tableaux et modèles"
 keywords:
+  - "tableau de trésorerie excel"
   - "tableau de trésorerie gratuit"
   - "modèle trésorerie"
   - "colonnes trésorerie"
-  - "gestion cash"
   - "prévision trésorerie"
 cover: ""
 draft: false
 ---
 
-Un tableau de trésorerie gratuit doit contenir au minimum huit colonnes : date, solde d'ouverture, encaissements et décaissements prévus, encaissements et décaissements réels, solde de clôture et écart prévision-réel. Recopié sous Excel ou Google Sheets, il vous alerte sur votre solde à venir, mais seulement si vous le mettez à jour chaque semaine.
+Un tableau de trésorerie excel gratuit doit contenir au minimum huit colonnes : date, solde d'ouverture, encaissements et décaissements prévus, encaissements et décaissements réels, solde de clôture et écart prévision-réel. Recopié sous Excel ou Google Sheets, il vous alerte sur votre solde à venir, mais seulement si vous le mettez à jour chaque semaine.
 
 > **En bref**
 > - Huit colonnes suffisent : date, solde d'ouverture, prévu et réel pour les encaissements et décaissements, solde de clôture, écart.
@@ -41,7 +43,7 @@ Un tableau de trésorerie n'a pas besoin d'être compliqué pour être utile. Il
 
 C'est la logique que décrit [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/plan-tresorerie-projet) pour le plan de trésorerie d'un projet de création : une projection mensuelle des encaissements et décaissements, avec un solde qui « doit rester positif chaque mois ». La même structure s'applique à une entreprise déjà en activité, sur un rythme hebdomadaire ou mensuel.
 
-## Modèle à recopier sous Excel ou Google Sheets
+## Modèle de tableau de trésorerie excel à recopier
 
 Copiez le tableau suivant dans votre feuille de calcul, en commençant en cellule A1. Les colonnes A à H reprennent, dans l'ordre, celles listées plus haut.
 
@@ -75,6 +77,8 @@ Aucun de ces trois écarts ne dépasse 600 € pris isolément. Mais faute d'avo
 
 Quand la saisie manuelle devient le principal frein à la fiabilité du tableau, l'étape suivante est d'automatiser la collecte des mouvements bancaires plutôt que les colonnes elles-mêmes. Un logiciel de trésorerie prévisionnelle connecté à vos comptes en lecture seule importe chaque opération, la classe et reconstruit le solde de clôture et le point bas tous les jours, sans ressaisie.
 
+Le même calcul, étendu sur douze mois plutôt que sur trois, donne un plan de trésorerie sur 12 mois : la structure ne change pas, seul l'horizon s'allonge pour repérer le point bas de l'année avant qu'il ne tombe sur le relevé bancaire.
+
 Flunea reprend exactement cette logique de colonnes, encaissements, décaissements, solde, écart, mais la remplit automatiquement à partir de vos relevés bancaires. Vous gardez le tableau que vous connaissez, sans la case que vous auriez oublié de remplir ce mois-ci.
 
 ## Questions fréquentes
@@ -85,7 +89,7 @@ Au minimum huit colonnes : date, solde d'ouverture, encaissements prévus et ré
 
 ### À quelle fréquence mettre à jour le tableau ?
 
-Chaque semaine si votre solde descend parfois sous un mois de charges fixes, chaque mois sinon : c'est la fourchette que recommande [Bpifrance Création](https://bpifrance-creation.fr/moments-de-vie/comment-gerer-piloter-au-mieux-mon-entreprise) pour le suivi des tableaux de bord d'une TPE.
+Chaque semaine si votre solde descend parfois sous un mois de charges fixes, chaque mois sinon : [Bpifrance Création](https://bpifrance-creation.fr/moments-de-vie/comment-gerer-piloter-au-mieux-mon-entreprise) recommande un suivi régulier des indicateurs, chaque semaine ou chaque mois selon les besoins, pour repérer les écarts avec les prévisions.
 
 ### Tableau de trésorerie ou compte de résultat : quelle différence ?
 
