@@ -485,6 +485,52 @@ Vérifié le 2026-12-02.
 - La garantie couvre 10 ans à partir du lendemain de la réception des travaux, pour les dommages graves qui menacent la solidité de la construction ou la rendent impropre à sa destination.
 - Le défaut d'assurance décennale est puni de 6 mois d'emprisonnement et/ou d'une amende de 75 000 €, sauf pour le particulier qui construit pour lui-même ou sa famille, et les personnes morales de droit public.
 
+## Taux de TVA pour les travaux de rénovation d'un logement : cas des chaudières et pompes à chaleur (Service Public Entreprendre)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23568
+Vérifié le 2026-12-04.
+
+- Pour un logement achevé depuis plus de 2 ans, une chaudière fonctionnant aux énergies fossiles (fioul ou gaz, y compris à haute performance) est taxée au taux normal de 20 % depuis le 1er mars 2025 : le taux réduit ne s'applique plus.
+- Une pompe à chaleur utilisant une source d'énergie renouvelable, sous réserve des critères de performance et de durabilité du Code général des impôts, reste au taux réduit de 5,5 % (rénovation énergétique).
+- Le client doit certifier sur le devis ou la facture que les conditions du taux réduit sont remplies ; en cas d'erreur de sa part, il peut devoir rembourser la taxe manquante.
+
+## Fascicule de résultats sectoriels 2023 — Travaux de construction spécialisés, NAF 43 (Banque de France, Observatoire des Entreprises)
+
+https://www.banque-france.fr/system/files/2024-12/fascicule-sectoriel-construction-special-43-2023.pdf
+Vérifié le 2026-12-04.
+
+- Secteur 43 (travaux de construction spécialisés, qui regroupe plomberie, chauffage, électricité et les autres corps de métier du bâtiment) : 36 654 entreprises retenues sur l'exercice 2022-2023, 743 307 salariés, 156,2 Md€ de chiffre d'affaires et 57,7 Md€ de valeur ajoutée.
+- Taux de marge (excédent brut d'exploitation / valeur ajoutée) en 2023 : médiane à 17,3 %, premier quartile à 8,6 %, troisième quartile à 28,7 %.
+- Délai net de règlement des clients en 2023 : médiane à 59,0 jours de chiffre d'affaires TTC (calcul : créances clients moins avances reçues, rapporté au CA TTC) ; délai net de règlement aux fournisseurs : médiane à 50,6 jours.
+- Ce sont des données de secteur (division NAF 43 entière), pas une statistique propre aux seuls plombiers-chauffagistes : à présenter comme un ordre de grandeur, jamais comme la marge du métier.
+
+## Comment se lancer en plomberie-chauffage ? (Bpifrance Création)
+
+https://bpifrance-creation.fr/entrepreneur/actualites/comment-se-lancer-plomberie-chauffage
+Vérifié le 2026-12-04.
+
+- Le secteur de la plomberie-chauffage représentait près de 34 Md€ de chiffre d'affaires en 2023 en France.
+- Environ 46 000 entreprises sont spécialisées dans l'installation d'eau et de gaz, et plus de 25 000 dans les équipements thermiques et de climatisation ; les créations progressent dans les deux domaines.
+- Ces chiffres sont cités par la page sans renvoyer à une source primaire précise (ils proviennent du dossier Projecteurs « Plombier-chauffagiste » de Bpifrance Création, vendu séparément).
+
+## Plombier-chauffagiste : réglementation (Bpifrance Création)
+
+https://bpifrance-creation.fr/activites-reglementees/plombier-chauffagiste
+Vérifié le 2026-12-04.
+
+- Qualification requise : diplôme de niveau CAP, BEP ou équivalent, ou 3 ans d'expérience professionnelle effective ; possibilité d'exercer sous le contrôle permanent d'une personne qualifiée.
+- Une certification « Professionnel du Gaz (PG) » est nécessaire pour intervenir sur des installations de gaz.
+- Le devis détaillé doit indiquer la durée de validité de l'offre, le décompte détaillé des prestations et produits (prix unitaire, quantité), les frais de déplacement et le taux horaire de main-d'œuvre TTC.
+
+## Offre intégrée pour les pompes à chaleur (Service Public)
+
+https://www.service-public.gouv.fr/particuliers/actualites/A19085
+Vérifié le 2026-12-04.
+
+- Dispositif disponible depuis le 17 novembre 2026 (pré-commandes possibles depuis le 1er octobre 2026) : remplacement d'un chauffage fossile par une pompe à chaleur air/eau fabriquée en France ou en Europe, avec demande des aides disponibles incluse et une offre d'électricité à prix fixe pendant 3 ans.
+- Montant moyen de l'aide selon le Gouvernement : 9 800 € par ménage (moyenne, pas un montant fixe).
+- Le reste à charge après aides est financé par une solution de mensualisation qui démarre après l'installation ; la page ne précise pas le délai exact de versement de l'aide elle-même.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
