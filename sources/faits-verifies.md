@@ -531,6 +531,24 @@ Vérifié le 2026-12-04.
 - Montant moyen de l'aide selon le Gouvernement : 9 800 € par ménage (moyenne, pas un montant fixe).
 - Le reste à charge après aides est financé par une solution de mensualisation qui démarre après l'installation ; la page ne précise pas le délai exact de versement de l'aide elle-même.
 
+## Peintre en bâtiment : réglementation (Bpifrance Création)
+
+https://bpifrance-creation.fr/activites-reglementees/peintre-batiment
+Vérifié le 2026-12-07.
+
+- Qualification requise : justifier d'une qualification professionnelle (CAP, brevet professionnel ou diplôme de niveau équivalent) ou exercer sous le contrôle effectif et permanent d'une personne qualifiée.
+- Le devis détaillé obligatoire doit mentionner la nature exacte des travaux, le détail des quantités et des prix, les frais de déplacement, le total HT et TTC avec le taux de TVA, la durée de validité et le caractère payant ou gratuit du devis.
+- L'artisan doit souscrire une responsabilité civile professionnelle couvrant les dommages causés au client ou à des tiers, et une assurance décennale avant l'ouverture du chantier lorsque les travaux relèvent de cette garantie.
+
+## Peintre en bâtiment : conditions d'accès et d'exercice en France (Service Public Entreprendre)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F39038
+Vérifié le 2026-12-07.
+
+- Diplômes donnant accès au métier : CAP, brevet professionnel (BP), ou diplôme/titre de niveau égal ou supérieur enregistré au RNCP.
+- Sans diplôme, 3 années d'expérience professionnelle effective (dirigeant, indépendant ou salarié) en France, dans l'UE ou l'EEE donnent droit à une attestation de qualification délivrée par la chambre de métiers et de l'artisanat.
+- Exercer sans qualification est puni d'une amende de 7 500 € ; l'usurpation du titre est punie d'un an d'emprisonnement et de 15 000 € d'amende.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.

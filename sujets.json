@@ -621,7 +621,8 @@
       "intention": "info",
       "angle": "Du chiffre d'affaires à ce qui reste vraiment pour vivre : heures facturées contre heures travaillées, déplacements, préparation des supports, cotisations, creux d'hiver sur les façades. Un exemple de mois complet.",
       "priorite": 11,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-07",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
