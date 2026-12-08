@@ -3,7 +3,7 @@ title: "Procédure simplifiée de recouvrement : décret paru"
 description: "Le décret d'application de la procédure simplifiée de recouvrement des créances commerciales est paru. Ce qu'il prévoit et à partir de quand."
 slug: "procedure-simplifiee-recouvrement-creances"
 date: "2026-09-28"
-updated: "2026-11-05"
+updated: "2026-12-08"
 author: "L'équipe Flunea"
 rubrique: "Encaisser et relancer"
 sous_rubrique: "Relances et recouvrement"
@@ -24,13 +24,13 @@ Le décret d'application de la procédure simplifiée de recouvrement des créan
 > - Elle entrera en vigueur à une date fixée par arrêté, au plus tard le 31 décembre 2026 : elle n'est pas encore utilisable.
 > - Le débiteur garde un mois pour contester après le commandement de payer, puis un mois d'opposition après le titre exécutoire.
 
-Un plombier facture 4 800 € de travaux à une entreprise générale en mars. La facture n'est pas contestée : le client ne discute ni le montant ni la prestation, il ne paie simplement pas. Jusqu'ici, l'artisan avait deux options, toutes deux lentes ou coûteuses : relancer indéfiniment, ou saisir le tribunal de commerce pour une injonction de payer. La nouvelle procédure promet une troisième voie, plus rapide. Depuis fin octobre 2026, elle a enfin un mode d'emploi écrit — reste à savoir, pour chaque dirigeant, à partir de quand il pourra réellement s'en servir.
+Un plombier facture 4 800 € de travaux à une entreprise générale en mars. La facture n'est pas contestée : le client ne discute ni le montant ni la prestation, il ne paie simplement pas. Jusqu'ici, l'artisan avait deux options, toutes deux lentes ou coûteuses : relancer indéfiniment, ou saisir le tribunal de commerce pour une injonction de payer. La nouvelle procédure promet une troisième voie, plus rapide. Son décret d'application est paru depuis fin octobre, mais début décembre 2026, elle n'a toujours pas de date de départ officielle.
 
-## Le décret est paru, l'arrêté de mise en œuvre non
+## Le décret est paru, l'arrêté de mise en œuvre toujours pas
 
 La [loi n° 2026-307 du 23 avril 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053934457) avait créé une procédure de recouvrement confiée à un commissaire de justice plutôt qu'à un juge, sans plafond de montant, pour les factures commerciales incontestées. Elle renvoyait ses modalités concrètes à un décret en Conseil d'État. C'est désormais fait : le [décret n° 2026-967 du 20 octobre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002571) insère les nouveaux articles R. 126-1 à R. 126-13 dans le code des procédures civiles d'exécution.
 
-Le texte fixe le commissaire de justice compétent (celui du ressort de la cour d'appel du lieu où demeure le débiteur), le contenu obligatoire du commandement de payer et du procès-verbal de non-contestation, et les conditions dans lesquelles le greffe délivre le titre exécutoire. Mais le décret précise lui-même qu'il entre en vigueur « à une date fixée par arrêté du ministre de la justice et au plus tard le 31 décembre 2026 ». Tant que cet arrêté n'est pas publié, aucun commissaire de justice ne peut délivrer de commandement de payer sur ce fondement.
+Le texte fixe le commissaire de justice compétent (celui du ressort de la cour d'appel du lieu où demeure le débiteur), le contenu obligatoire du commandement de payer et du procès-verbal de non-contestation, et les conditions dans lesquelles le greffe délivre le titre exécutoire. Mais le décret précise lui-même qu'il entre en vigueur « à une date fixée par arrêté du ministre de la justice et au plus tard le 31 décembre 2026 ». Le [texte du décret, relu le 08/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002571), ne mentionne toujours aucun arrêté publié : il reste moins de trois semaines, à cette date, pour que le ministère fixe le point de départ réel de la procédure. Tant que cet arrêté n'est pas publié, aucun commissaire de justice ne peut délivrer de commandement de payer sur ce fondement.
 
 ## Les conditions pour utiliser la procédure
 
@@ -58,7 +58,7 @@ La procédure simplifiée retarde l'intervention du juge tant que la créance n'
 
 ## Ce que ça change pour votre trésorerie
 
-Le plombier de notre exemple ne peut encore rien faire de différent aujourd'hui : il doit attendre l'arrêté qui déclenchera la procédure. Mais une fois celle-ci ouverte, le calendrier devient prévisible, ce qu'une relance client impayé classique ne garantit jamais.
+Le plombier de notre exemple ne peut toujours rien faire de différent début décembre 2026 : il doit attendre l'arrêté qui déclenchera la procédure. Mais une fois celle-ci ouverte, le calendrier devient prévisible, ce qu'une relance client impayé classique ne garantit jamais.
 
 | Étape | Délai maximal | Effet sur la trésorerie |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ En attendant l'arrêté, les leviers qui fonctionnent restent ceux de toujours :
 
 ### La procédure simplifiée de recouvrement est-elle déjà utilisable ?
 
-Non. Le décret n° 2026-967 du 20 octobre 2026 en fixe les modalités, mais le texte entre en vigueur à une date fixée par arrêté du ministre de la Justice, au plus tard le 31 décembre 2026. Tant que cet arrêté n'est pas publié, aucun commissaire de justice ne peut délivrer de commandement de payer sur ce fondement.
+Non, toujours pas au 8 décembre 2026. Le décret n° 2026-967 du 20 octobre 2026 en fixe les modalités, mais le texte entre en vigueur à une date fixée par arrêté du ministre de la Justice, au plus tard le 31 décembre 2026. Tant que cet arrêté n'est pas publié, aucun commissaire de justice ne peut délivrer de commandement de payer sur ce fondement.
 
 ### Quelles créances sont concernées par cette procédure ?
 
