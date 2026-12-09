@@ -549,6 +549,17 @@ Vérifié le 2026-12-07.
 - Sans diplôme, 3 années d'expérience professionnelle effective (dirigeant, indépendant ou salarié) en France, dans l'UE ou l'EEE donnent droit à une attestation de qualification délivrée par la chambre de métiers et de l'artisanat.
 - Exercer sans qualification est puni d'une amende de 7 500 € ; l'usurpation du titre est punie d'un an d'emprisonnement et de 15 000 € d'amende.
 
+## Électricien : réglementation (Bpifrance Création et Service Public Entreprendre)
+
+https://bpifrance-creation.fr/activites-reglementees/electricien
+https://entreprendre.service-public.gouv.fr/vosdroits/F38552
+Vérifié le 2026-12-09.
+
+- Qualification requise : CAP, BEP ou diplôme/titre de niveau égal ou supérieur enregistré au RNCP, ou à défaut 3 années d'expérience professionnelle effective (France, UE ou EEE) avec attestation de qualification délivrée par la chambre de métiers et de l'artisanat (CMA).
+- Exercer sans cette qualification est puni d'une amende de 7 500 € ; l'usurpation du titre est punie d'un an d'emprisonnement et de 15 000 € d'amende.
+- Assurances obligatoires : responsabilité civile décennale avant l'ouverture du chantier (travaux relevant de cette garantie) et responsabilité civile professionnelle pour les dommages causés aux clients ou aux tiers.
+- Le devis doit détailler les prestations et produits (prix unitaire, quantité) avant le prix global, comme pour les autres métiers du bâtiment.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
