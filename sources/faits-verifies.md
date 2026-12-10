@@ -560,6 +560,16 @@ Vérifié le 2026-12-09.
 - Assurances obligatoires : responsabilité civile décennale avant l'ouverture du chantier (travaux relevant de cette garantie) et responsabilité civile professionnelle pour les dommages causés aux clients ou aux tiers.
 - Le devis doit détailler les prestations et produits (prix unitaire, quantité) avant le prix global, comme pour les autres métiers du bâtiment.
 
+## Bon à payer et délais cachés dans les marchés de travaux (Observatoire des délais de paiement, Banque de France, novembre 2024)
+
+https://www.banque-france.fr/system/files/2024-11/Guide_Bonnes_pratiques_ODP_V6.pdf
+Vérifié le 2026-12-10.
+
+- Le « bon à payer » est le document par lequel le client formalise que la marchandise ou la prestation est conforme, dès son arrivée ou sa réalisation, pour accélérer le traitement de la facture.
+- Dans le secteur de la construction, la vérification de la conformité passe le plus souvent par la maîtrise d'œuvre. Le guide cite comme pratiques créant des « délais de paiement cachés » : une date limite d'envoi de la demande de paiement sous peine de report au mois suivant, des échéanciers empêchant de facturer dès les travaux réalisés, des retenues financières non prévues au contrat, et des exigences de vérification des maîtres d'œuvre non contractuelles qui allongent les délais légaux ou contractuels.
+- Dans les marchés de travaux, certains maîtres d'ouvrage retardent le paiement du solde par des procédures de validation complexes, ajoutant une « retenue » en plus de celles déjà prévues au contrat ; des entreprises attendent parfois une année entière le paiement de leur décompte général et définitif (DGD), sans moyen de pression réel.
+- Sur les marchés privés, la contractualisation des normes AFNOR NF P03-001 (bâtiment) ou NF P03-002 (génie civil), qui fixent une procédure de paiement pour les décomptes mensuels et définitifs, est citée comme une bonne pratique.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.

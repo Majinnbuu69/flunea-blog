@@ -1,25 +1,28 @@
 ---
-title: "Trésorerie BTP : anticiper les décalages de paiement"
-description: "Retenue de garantie, situations mensuelles, sous-traitance : pourquoi la trésorerie du BTP se tend même quand les chantiers sont rentables, et comment l'anticiper."
+title: "Gestion de trésorerie BTP : 5 décalages à anticiper"
+description: "Gestion de trésorerie BTP : retenue de garantie, situations mensuelles, bon à payer et sous-traitance. Comment anticiper chaque décalage de paiement."
 slug: "tresorerie-artisans-btp-decalages-paiement"
 date: "2026-09-14"
-updated: "2026-10-20"
+updated: "2026-12-10"
 author: "L'équipe Flunea"
+rubrique: "Par métier"
+sous_rubrique: "BTP et artisans"
 keywords:
+  - "gestion de trésorerie BTP"
   - "trésorerie BTP"
-  - "artisan bâtiment"
+  - "bon à payer BTP"
   - "retenue de garantie"
   - "situation de travaux"
 cover: ""
 draft: false
 ---
 
-Dans le bâtiment, la trésorerie n'a presque rien à voir avec la rentabilité : un chantier qui dégage une marge confortable peut vous mettre en difficulté pendant quatre mois, le temps que les situations mensuelles soient payées et que la retenue de garantie reste bloquée. Ce n'est pas un problème de gestion, c'est la structure même du métier.
+La gestion de trésorerie BTP consiste à anticiper cinq décalages propres au secteur, pas seulement à suivre la rentabilité du chantier : un chantier qui dégage une marge confortable peut quand même mettre une entreprise en difficulté pendant quatre mois, le temps que les situations mensuelles soient payées, que la retenue de garantie reste bloquée, et que le bon à payer du maître d'œuvre retarde le règlement final.
 
 > **En bref**
 > - La retenue de garantie plafonne à 5 % du marché et reste bloquée un an après la réception.
 > - Entre travaux réalisés et argent encaissé, 60 à 75 jours s'écoulent souvent sur les situations mensuelles.
-> - Facturer chaque mois plutôt qu'en deux fois réduit le point bas d'environ 20 000 €.
+> - Un bon à payer non prévu au contrat, exigé par certains maîtres d'ouvrage, ajoute un délai de paiement caché.
 
 Vous achetez les matériaux et payez les compagnons au début, vous facturez au milieu, vous êtes payé à la fin — et une partie du règlement n'arrive qu'un an plus tard. Entre les deux, c'est votre trésorerie qui finance le chantier.
 
@@ -32,6 +35,8 @@ Sur un chantier de rénovation de 40 000 €, il n'est pas rare d'engager 12 000
 ### 2. Les situations de travaux créent un mois blanc
 
 Le principe des situations mensuelles est sain : vous facturez l'avancement, vous n'attendez pas la fin. Mais le circuit est long : relevé d'avancement, validation du maître d'œuvre, émission de la situation, puis délai de paiement. Entre les travaux réalisés en mars et l'argent sur le compte, il s'écoule fréquemment 60 à 75 jours.
+
+Ce circuit repose souvent sur un bon à payer : le document par lequel le client formalise que la prestation est conforme, pour accélérer le traitement de la facture une fois les travaux vérifiés, selon le [guide de l'Observatoire des délais de paiement](https://www.banque-france.fr/system/files/2024-11/Guide_Bonnes_pratiques_ODP_V6.pdf). Dans le bâtiment, cette vérification passe le plus souvent par le maître d'œuvre, et certains maîtres d'ouvrage y ajoutent des exigences non prévues au contrat : une date limite d'envoi de la demande de paiement sous peine de report au mois suivant, ou un contrôle qui allonge le délai au-delà de ce que prévoit le marché. Le même guide nomme ces pratiques des délais de paiement cachés.
 
 ### 3. La retenue de garantie immobilise 5 % de votre chiffre d'affaires
 
@@ -72,7 +77,7 @@ Prenez un chantier de 60 000 €, réalisé en trois mois, avec 20 000 € de co
 
 Le point bas passe de -42 000 € à -20 000 € : 22 000 € de trésorerie que vous n'avez pas besoin d'emprunter, simplement en changeant le rythme de facturation.
 
-## Trois leviers concrets, par ordre d'efficacité
+## Quatre leviers concrets, par ordre d'efficacité
 
 ### Facturer plus souvent, pas plus cher
 
@@ -88,6 +93,10 @@ Sur les marchés privés, un acompte de 30 % à la commande est une pratique nor
 
 Vous payez vos matériaux à 30 jours et vous êtes payé à 60 : vous financez la différence. Négociez 45 ou 60 jours sur vos fournisseurs principaux, en échange d'un volume concentré chez eux. D'après [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/piloter-lentreprise/relations-commerciales/comment-choisir-vos-fournisseurs), ce type de négociation facilite la gestion de la trésorerie, même si les délais restent souvent peu négociables la première année de collaboration avec un fournisseur.
 
+### Verrouiller le circuit de paiement avant de signer
+
+Un bon à payer discrétionnaire, ajouté par le maître d'ouvrage sans base contractuelle, se négocie avant le chantier, jamais pendant un litige. Sur les marchés privés, faire figurer dans le contrat les normes AFNOR NF P03-001 (bâtiment) ou NF P03-002 (génie civil), qui fixent une procédure de paiement pour les décomptes mensuels et le décompte final, est cité comme une bonne pratique par le même [guide de l'Observatoire des délais de paiement](https://www.banque-france.fr/system/files/2024-11/Guide_Bonnes_pratiques_ODP_V6.pdf) : cela borne le délai de validation au lieu de le laisser à la discrétion du client. Sans cette clause, certaines entreprises attendent jusqu'à un an le paiement de leur décompte général et définitif, sans moyen de pression réel. Une ligne dans le contrat coûte moins qu'une relance tardive sur un solde de chantier.
+
 ## Ce qu'il faut voir sur un seul écran
 
 Pour une entreprise du bâtiment, un suivi utile tient en quatre indicateurs : le solde disponible aujourd'hui, découvert non compris ; le point bas des 90 prochains jours et sa date, salaires, TVA et fournisseurs inclus ; l'encours client, facturé non payé depuis combien de jours ; et le hors-bilan, soit le réalisé non facturé additionné aux retenues de garantie à libérer.
@@ -100,7 +109,7 @@ Dans beaucoup de métiers du bâtiment, l'activité chute en décembre-janvier a
 
 Il se prépare en septembre, pas en décembre : réserve sur les mois pleins, investissements non urgents décalés, ligne de trésorerie négociée **avant** d'en avoir besoin. Une demande appuyée sur une prévision chiffrée obtient de meilleures conditions qu'un appel en urgence.
 
-Le bâtiment ne souffre pas d'un problème de marge, mais d'un problème de calendrier. Les décalages sont connus, récurrents et mesurables : ils peuvent donc être anticipés. C'est ce que suit Flunea au quotidien : comptes synchronisés, échéances et retenues de garantie listées, point bas affiché en permanence avec sa date, pour que les décisions de chantier soient prises avec la trésorerie sous les yeux.
+La marge d'un plombier-chauffagiste ou le taux horaire d'un électricien ne disent rien de ce calendrier : deux chantiers à la même marge peuvent connaître des trésoreries opposées selon leur rythme de facturation. Le bâtiment ne souffre pas d'un problème de marge, mais d'un problème de calendrier. Les décalages sont connus, récurrents et mesurables : ils peuvent donc être anticipés. C'est ce que suit Flunea au quotidien : comptes synchronisés, échéances et retenues de garantie listées, point bas affiché en permanence avec sa date, pour que les décisions de chantier soient prises avec la trésorerie sous les yeux.
 
 ## Questions fréquentes
 
@@ -120,8 +129,13 @@ Par défaut, 30 jours après la réception des travaux ou de la facture. Un cont
 
 En facturant par situation mensuelle le jour où l'avancement est constaté, en demandant un acompte à chaque commande et en suivant, chantier par chantier, le réalisé non facturé. Ce dernier chiffre représente souvent un mois et demi de chiffre d'affaires : c'est la trésorerie la plus rapide à récupérer.
 
+### Qu'est-ce qu'un bon à payer dans un marché de travaux ?
+
+C'est le document par lequel le client confirme que les travaux sont conformes, pour déclencher le traitement de la facture. Dans le bâtiment, sans clause contractuelle qui en borne le délai, certains maîtres d'ouvrage s'en servent pour retarder le paiement au-delà des délais légaux.
+
 ## Sources
 
 - [Loi n° 71-584 du 16 juillet 1971 sur les retenues de garantie (Légifrance)](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000687670)
 - [Délais de paiement entre professionnels et pénalités de retard (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/vosdroits/F23211)
 - [Comment choisir vos fournisseurs ? (Bpifrance Création)](https://bpifrance-creation.fr/encyclopedie/piloter-lentreprise/relations-commerciales/comment-choisir-vos-fournisseurs)
+- [Guide des bonnes pratiques de l'Observatoire des délais de paiement (Banque de France, novembre 2024)](https://www.banque-france.fr/system/files/2024-11/Guide_Bonnes_pratiques_ODP_V6.pdf)
