@@ -760,10 +760,11 @@
       "intention": "info",
       "angle": "Série questions, lot 1.",
       "priorite": 100,
-      "statut": "publie",
+      "statut": "retire",
       "publie_le": "2026-12-10",
       "rubrique": "Encaisser et relancer",
-      "sous_rubrique": "Facturation"
+      "sous_rubrique": "Facturation",
+      "note": "Retiré le 10/12/2026 à la demande d'Emir (2e relecture 6/10, recoupe comment-calculer-penalites-de-retard). Ne pas réécrire."
     },
     {
       "slug": "retard-paiement-tva",
