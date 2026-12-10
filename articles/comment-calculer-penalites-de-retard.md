@@ -106,7 +106,7 @@ Oublier de dater le taux. Le taux de la BCE est revu au 1er janvier et au 1er ju
 
 Attendre six mois pour réclamer. Plus la demande arrive tard, plus elle ressemble à une punition et moins elle a de chances d'être payée. Une mise en demeure de payer qui reprend le calcul arrête la discussion.
 
-Le tableau du plaquiste, c'est exactement ce que fait Flunea : à partir de vos comptes bancaires connectés en lecture seule, ou d'un relevé CSV, le logiciel classe les opérations et projette le solde des semaines à venir, avec le point bas et sa date. Il ne calcule pas les pénalités et ne relance personne ; il vous montre trois semaines à l'avance ce qu'un retard va coûter au compte.
+Ce type de tableau, c'est ce que construit Flunea : à partir de vos comptes bancaires connectés en lecture seule, ou d'un relevé CSV, le logiciel classe les opérations et projette le solde des semaines à venir, avec le point bas et sa date. Il ne calcule pas les pénalités et ne relance personne ; il vous montre trois semaines à l'avance ce qu'un retard va coûter au compte.
 
 ## Questions fréquentes
 

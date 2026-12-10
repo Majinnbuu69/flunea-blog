@@ -78,7 +78,7 @@ Calculez le solde de mai 2027 : votre TVA réelle de 2026 moins les acomptes de 
 
 Estimez la TVA de votre premier trimestre 2027 à partir des devis signés pour janvier à mars et des achats prévus. Pour beaucoup d'artisans du bâtiment, ce sera un petit montant ; pour un artisan qui finit de gros chantiers d'automne en janvier, il peut être plus lourd qu'on ne croit.
 
-Si vous travaillez surtout en sous-traitance, demandez à votre comptable si l'option mensuelle vous fait récupérer votre crédit de TVA plus vite. La demande s'applique au trimestre suivant : la faire en décembre ou en mars n'a pas le même effet.
+Si vous travaillez surtout en sous-traitance, demandez à votre comptable si l'option mensuelle a un intérêt pour votre crédit de TVA. La demande s'applique au trimestre suivant : faite en janvier ou en mars 2027, elle s'applique en avril.
 
 Ces dates et ces montants n'ont d'intérêt que placés à côté de votre solde réel. Flunea relie vos comptes bancaires en lecture seule, classe les opérations et projette le solde des semaines à venir avec la date du point bas : une fois les échéances d'avril et de mai ajoutées, vous voyez si la saison de printemps tient. Le logiciel ne fait aucune déclaration de TVA.
 
@@ -90,7 +90,7 @@ Non. Selon les impôts, le passage est automatique au 1er janvier 2027, sans dé
 
 ### Un sous-traitant du BTP a-t-il intérêt à passer au mensuel ?
 
-Souvent, s'il travaille surtout en autoliquidation : il facture sans TVA mais en paie sur ses achats, ce qui crée un crédit de TVA. Des déclarations mensuelles le constatent douze fois par an au lieu de quatre. Faites valider ce choix par votre expert-comptable avant d'envoyer la demande.
+Ça peut l'être s'il travaille surtout en autoliquidation : il facture sans TVA mais en paie sur ses achats, ce qui peut créer un crédit de TVA. Constater ce crédit n'est pas être remboursé : les règles de remboursement sont à vérifier avec votre comptable. Faites valider ce choix par votre expert-comptable avant d'envoyer la demande.
 
 ### Quand se dépose la dernière déclaration annuelle de TVA ?
 
