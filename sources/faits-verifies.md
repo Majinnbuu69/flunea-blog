@@ -570,6 +570,47 @@ Vérifié le 2026-12-10.
 - Dans les marchés de travaux, certains maîtres d'ouvrage retardent le paiement du solde par des procédures de validation complexes, ajoutant une « retenue » en plus de celles déjà prévues au contrat ; des entreprises attendent parfois une année entière le paiement de leur décompte général et définitif (DGD), sans moyen de pression réel.
 - Sur les marchés privés, la contractualisation des normes AFNOR NF P03-001 (bâtiment) ou NF P03-002 (génie civil), qui fixent une procédure de paiement pour les décomptes mensuels et définitifs, est citée comme une bonne pratique.
 
+## Pénalités de retard et indemnité de 40 € : précisions (Service Public Entreprendre, fiches F23211 et F31808)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23211
+https://entreprendre.service-public.gouv.fr/vosdroits/F31808
+Vérifié le 2026-12-10 (F23211 « vérifiée le 07 août 2026 », F31808 « vérifiée le 11 août 2026 »).
+
+- Les pénalités s'appliquent pour chaque jour de retard et sont calculées à partir du lendemain de la date de règlement indiquée sur la facture, sans rappel ni mise en demeure.
+- 2e semestre 2026 : taux de refinancement BCE de 2,40 % au 1er juillet, soit un taux de pénalités recommandé de 12,40 % ; plancher 3 fois le taux d'intérêt légal = 8,25 %. Taux du 1er semestre 2027 : pas encore publiés au 10/12/2026.
+- La page ne précise ni la base de calcul (HT ou TTC) ni la convention de jours : ne pas l'affirmer.
+- Indemnité de 40 € : due pour chaque facture payée en retard, une seule fois, même en cas de paiement partiel ; non soumise à la TVA ; uniquement pour des actes de commerce. Si les frais réels sont supérieurs, indemnisation complémentaire sur justificatifs, qui ne doit pas figurer sur les factures ni dans les CGV.
+- F31808 : la mention de l'indemnité de 40 € est obligatoire sur la facture ; elle « ne peut être réclamée que par un client professionnel » (jamais à un particulier).
+
+## Taux de l'intérêt légal (Service Public, fiche F20688)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F20688
+Vérifié le 2026-12-10 (page « vérifiée le 01 juillet 2026 »).
+
+- 2e semestre 2026 : 6,84 % quand le créancier est un particulier n'agissant pas pour des besoins professionnels ; 2,75 % dans les autres cas (notamment créancier professionnel).
+- 1er semestre 2026 : 6,67 % et 2,62 %.
+
+## Délai de paiement des cotisations : employeur et micro-entrepreneur (Service Public Entreprendre, F38100 et F38674)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38100
+https://entreprendre.service-public.gouv.fr/vosdroits/F38674
+Vérifié le 2026-12-10 (pages « vérifiées le 15 juillet 2026 »).
+
+- Employeur : conditions = déclarations sociales (DSN) déposées et totalité de la part salariale payée. Demande en ligne (réponse sous 48 heures) ou par téléphone ou courrier (sous 15 jours). Délai accordé automatiquement si les critères du délai automatisé sont réunis, sinon examen par un gestionnaire ; renégociation possible. Le délai « ne peut pas dépasser 12 mois ».
+- Micro-entrepreneur : être à jour de ses déclarations de chiffre d'affaires ; demande via la messagerie d'autoentrepreneur.urssaf.fr, motif « une demande de délai de paiement » ; réponse sous 48 heures en ligne, 15 jours par téléphone ou courrier ; la demande de délai vaut demande de remise des majorations.
+- Le taux des majorations de retard URSSAF n'a été trouvé sur aucune page ouverte (urssaf.fr injoignable le 10/12/2026) : ne pas le chiffrer sans source.
+
+## Calendrier fiscal 2027 : TVA au régime réel normal (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-04
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05
+Vérifié le 2026-12-10.
+
+- Avril 2027 : « entre les 15 et 26 avril 2027 », dépôt et paiement de la déclaration mensuelle ou trimestrielle de TVA, à la date figurant dans l'espace professionnel.
+- Mai 2027 : entre les 18 et 24 mai 2027, dépôt et paiement de la déclaration mensuelle.
+- La page « dates limites de transmission des CA3 » (https://www.impots.gouv.fr/le-regime-reel-normal-dates-limites-de-transmission-des-ca3) répartit les dates selon le département, la forme juridique et le SIREN, mais les jours exacts n'ont pas pu être lus : renvoyer à l'espace professionnel.
+- Complément à la fiche « Fin du régime simplifié » : l'option pour des déclarations mensuelles se demande par la messagerie sécurisée et s'applique au premier jour du trimestre civil suivant ; en cas de dépassement des seuils, passage d'office au mensuel.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
