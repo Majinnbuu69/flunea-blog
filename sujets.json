@@ -810,10 +810,11 @@
       "intention": "info",
       "angle": "Déclaration mensuelle ou trimestrielle, dates limites, choix de la périodicité selon la régularité du chiffre d'affaires, et méthode du pourcentage mis de côté à chaque encaissement.",
       "priorite": 101,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-11 (série questions) : même intention que l'article tresorerie-auto-entrepreneur, qui donne déjà les dates de déclaration mensuelle et trimestrielle et la méthode du pourcentage mis de côté avec un tableau. Seul le choix de la périodicité serait neuf : à fusionner dans cet article plutôt qu'une page à part."
     },
     {
       "slug": "cotisations-urssaf-mensuelles-independant",
@@ -834,10 +835,11 @@
       "intention": "info",
       "angle": "Cotisations provisionnelles puis définitives : pourquoi une bonne année se paie l'année d'après, comment estimer la régularisation et la provisionner mois par mois.",
       "priorite": 102,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "moduler-cotisations-urssaf-revenu-baisse",
@@ -906,10 +908,11 @@
       "intention": "howto",
       "angle": "Délai de paiement au SIE pour toutes les dettes fiscales : dossier à monter, échéancier à proposer, garanties, intérêts qui courent. Ne pas refaire l'article retard-paiement-tva : ici le dossier pas à pas.",
       "priorite": 103,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-11 (série questions) : recoupe retard-paiement-tva, qui contient déjà la section sur le délai de paiement au SIE et une FAQ « Peut-on payer la TVA en plusieurs fois ? » ; une seule page officielle (impots.gouv.fr/professionnel/delais-de-paiement) disponible, contenu trop proche. Le dossier pas à pas est aussi traité dans etaler-impot-societes (même procédure)."
     },
     {
       "slug": "tva-trimestrielle-quand-payer",
@@ -990,10 +993,11 @@
       "intention": "info",
       "angle": "Règles des taux réduits depuis faits-verifies (rénovation, chaudières, pompes à chaleur), attestation du client, risque de redressement si erreur : coût chiffré d'un taux mal appliqué.",
       "priorite": 104,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "quand-payer-cfe",
@@ -1062,10 +1066,11 @@
       "intention": "howto",
       "angle": "Difficultés passagères : délai via l'espace professionnel, intérêts qui courent, garanties, CCSF si dettes multiples ; exemple chiffré d'un solde d'IS de 9 000 €.",
       "priorite": 105,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Échéanciers",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-11 puis écarté : 2e relecture À CORRIGER (7/10). À reprendre : la page « délais de paiement » dit que le comptable PEUT mettre fin au plan (pas automatique) ; date du solde à présenter avec la règle BOFiP (15 du 4e mois après clôture) et la date de l'espace professionnel (calendrier mai 2027 : rubrique « à partir du 18 mai ») ; trop de recoupement avec retard-paiement-tva (mêmes règles du délai au SIE) ; question de la majoration de 5 % pendant un plan non tranchée par les pages ouvertes. Sources vérifiées le 2026-12-11 dans faits-verifies.md."
     },
     {
       "slug": "prelevement-source-independant",

@@ -631,6 +631,47 @@ Vérifié le 2026-12-11 (page « vérifiée le 22 octobre 2026 »).
 - L'employeur avance l'indemnité sur la paie, puis se fait rembourser par la caisse de congés payés et d'intempéries du BTP : 10 % pour les 6 premières heures indemnisées après l'heure de carence, puis 85 % (masse salariale élevée) ou 90 % (masse salariale plus faible) à partir de la 7e heure ; 80 % en cas d'arrêt pour canicule.
 - L'employeur doit décider l'arrêt après consultation du CSE s'il existe, déclarer l'arrêt provisoire à la caisse de congés payés du BTP, puis transmettre la déclaration définitive et la demande de remboursement dans le mois suivant la reprise du travail.
 
+## Cotisations des commerçants et artisans : calendrier de la régularisation (Service Public Entreprendre, F33351)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F33351
+Vérifié le 2026-12-11 (page « vérifiée le 08 octobre 2026 »).
+
+- Les cotisations versées en 2026 sont calculées sur le revenu professionnel de 2025, déclaré en avril-juin 2026 ; ce revenu sert aussi à régulariser les cotisations de 2025. Le revenu de 2026, déclaré en 2027, réajustera les cotisations versées en 2026. (En début d'année, avant la déclaration, la base reste le revenu N-2 : voir la fiche Bpifrance « principes de calcul ».)
+- Dans les 15 jours qui suivent sa déclaration de revenus, l'indépendant reçoit un échéancier qui détaille la régularisation, l'ajustement des provisionnelles et les provisionnelles de l'année suivante. La page ne précise pas comment un complément est réparti ni comment un trop-versé est rendu (hors cessation d'activité : remboursement sous 30 jours).
+- Réforme de l'assiette à partir d'avril 2026 : revenu professionnel diminué de certaines charges (hors cotisations et contributions sociales), puis abattement forfaitaire de 26 %.
+- Prélèvement mensuel le 5 par défaut, ou le 20 sur choix dans l'espace en ligne (modifiable une fois par an). Option trimestrielle (5 février, 5 mai, 5 août, 5 novembre) à demander au plus tard le 1er décembre pour l'année suivante. La CFP est versée en une fois à l'échéance de novembre. Paiement dématérialisé (carte bancaire possible sous 1 000 €).
+
+## Justification du taux réduit de TVA pour travaux : certification du client (BOFiP, BOI-TVA-LIQ-30-20-90-40)
+
+https://bofip.impots.gouv.fr/bofip/1742-PGP.html
+Vérifié le 2026-12-11 (version en vigueur depuis le 09/09/2026).
+
+- Le preneur certifie sur le devis ou la facture que les conditions du taux réduit sont remplies (§ 60). Sans certification, le taux normal s'applique à l'ensemble des prestations réalisées (§ 130). Le prestataire conserve le devis, la facture ou le marché à l'appui de sa comptabilité (§ 110).
+- Si les mentions sont inexactes du fait du client, le complément de taxe est notifié au prestataire, redevable légal, et le client est solidairement tenu de le payer (§ 220).
+- Le prestataire reste seul débiteur des compléments, notamment s'il a appliqué le taux réduit à des équipements exclus ou ne peut pas produire la certification (§ 230).
+- Complément F23568 (vérifié le même jour, page « vérifiée le 21 février 2026 ») : les produits d'isolation à 5,5 % doivent respecter les prescriptions techniques du CGI ; travaux augmentant de plus de 10 % la surface de plancher de locaux existants = 20 % ; taux de 2,1 % en Guadeloupe, Martinique et à La Réunion ; le client garde son exemplaire jusqu'au 31 décembre de la 5e année suivant les travaux (10 %) ou la facture (5,5 %).
+
+## Délais de paiement des impôts professionnels et paiement du solde d'IS (impots.gouv.fr et BOFiP)
+
+https://www.impots.gouv.fr/professionnel/delais-de-paiement
+https://www.impots.gouv.fr/professionnel/questions/jai-des-difficultes-passageres-pour-payer-mon-solde-dimpot-sur-les-societes
+https://bofip.impots.gouv.fr/bofip/3560-PGP.html/identifiant=BOI-IS-DECLA-20-20-20131216
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05
+Vérifié le 2026-12-11.
+
+- Délais de paiement : demande sans condition de forme, par l'entrepreneur individuel ou le représentant légal, au centre des finances publiques dont il dépend ; octroi non systématique. Les intérêts de retard ne peuvent pas faire l'objet d'une remise : liquidés à l'issue du plan et payés en totalité. En cas de non-respect, le comptable peut mettre fin au plan (sommes restantes exigibles) ; le respect du plan suspend les poursuites.
+- Solde d'IS en difficulté : demande par la messagerie sécurisée de l'espace professionnel (formulaire de délai de paiement IS), avec justificatifs ; plan accordé à titre exceptionnel, intérêts de retard dus, garanties en général demandées, déclarations et paiements courants à tenir.
+- BOFiP (version en vigueur depuis le 16/12/2013) : solde d'IS payé au plus tard le 15 du 4e mois suivant la clôture (15 mai de l'année suivante si aucun exercice n'est clos dans l'année) ; majoration de 5 % (art. 1731 CGI) et intérêt de retard sur les sommes non réglées ; excédent restitué dans les 30 jours du dépôt du relevé de solde, après imputation sur d'autres impôts directs.
+- Calendrier fiscal mai 2027 : rubrique « à partir du 18 mai 2027 », « date limite de télépaiement du solde de l'IS » (relevé n° 2572) pour un exercice clos le 31 décembre 2026 ou le 31 janvier 2027. Renvoyer aussi à la date affichée dans l'espace professionnel.
+
+## CCSF et CODEFI (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/accompagnement-individualise-en-cas-de-difficultes-economiques-et-financieres
+Vérifié le 2026-12-11.
+
+- CCSF : plans de règlement échelonné des dettes fiscales et sociales (part patronale), sous réserve d'être à jour de ses obligations déclaratives et d'avoir payé la part salariale ; dossier déposé au secrétariat de la CCSF du ressort du siège social (DDFiP). Les remises ne peuvent porter ni sur la TVA ni sur les droits d'enregistrement.
+- CODEFI : présidé par le préfet, ouvert à toutes les entreprises de moins de 400 salariés (sauf situation manifestement compromise) ; saisine auprès du secrétaire permanent à la DDFiP ou du commissaire aux restructurations de la région.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
