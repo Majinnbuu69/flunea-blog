@@ -1,98 +1,115 @@
 ---
-title: "Facturation électronique TPE 2027 : ce qui change"
-description: "Facturation électronique TPE 2027 : calendrier officiel, réception dès 2026, statut « encaissée » à transmettre, et l'effet sur le suivi de vos paiements."
+title: "Facture électronique obligatoire : dates et règles"
+description: "Facture électronique obligatoire : réception depuis septembre 2026, émission en 2027 pour les TPE, sanctions et effet sur le suivi des encaissements."
 slug: "facturation-electronique-tpe-2027"
 date: "2026-11-13"
-updated: "2026-11-13"
+updated: "2026-12-11"
 author: "L'équipe Flunea"
 rubrique: "Encaisser et relancer"
 sous_rubrique: "Facturation"
 keywords:
-  - "facturation électronique TPE 2027"
+  - "facture électronique obligatoire"
   - "facturation électronique obligatoire"
-  - "calendrier facturation électronique"
+  - "date obligation facture électronique"
+  - "facturation électronique TPE 2027"
   - "statut encaissée facture électronique"
   - "e-reporting TPE"
 cover: ""
 draft: false
 ---
 
-Depuis le 1er septembre 2026, une TPE doit déjà être en mesure de recevoir une facture électronique. À partir du 1er septembre 2027, elle devra elle-même émettre ses factures via une plateforme agréée, avec un détail nouveau : déclarer la date et le montant de chaque encaissement, taux de TVA par taux de TVA.
+La facture électronique est obligatoire en deux temps. Depuis le 1er septembre 2026, toutes les entreprises, TPE et micro-entrepreneurs compris, doivent pouvoir en recevoir via une plateforme agréée. L'émission dépend de la taille : obligatoire depuis le 1er septembre 2026 pour les grandes entreprises et les ETI, elle le sera au 1er septembre 2027 pour les PME et les micro-entreprises.
 
 > **En bref**
 > - Réception obligatoire pour toutes les entreprises depuis le 1er septembre 2026.
 > - Émission obligatoire pour les PME et micro-entreprises au 1er septembre 2027.
-> - Nouveauté qui touche la trésorerie : transmettre la date et le montant de chaque paiement reçu.
+> - Nouveauté qui touche la trésorerie : transmettre la date et le montant de certains paiements reçus.
 
-Une menuiserie de six salariés facture encore par mail, PDF en pièce jointe, parfois une facture papier remise en main propre sur un chantier. Le gérant suit ses impayés dans un tableau, à la main, quand il a le temps. Dans moins d'un an, chacune de ses factures devra passer par une plateforme agréée, et chaque paiement reçu devra y être signalé avec sa date exacte. Ce n'est pas qu'un changement de logiciel : c'est un changement de ce que l'administration, et donc le dirigeant lui-même, sait de l'état réel de ses encaissements.
+Une menuiserie de six salariés facture encore par mail, PDF en pièce jointe, parfois une facture papier remise en main propre sur un chantier. Dans moins d'un an, chacune de ses factures à des clients professionnels devra passer par une plateforme agréée, et une partie des paiements reçus devra y être signalée avec sa date exacte.
 
-## Un calendrier en deux temps, pas une échéance unique
+## Date d'obligation de la facture électronique : un calendrier en deux temps
 
-La réforme distingue la réception et l'émission, selon la [fiche « Facturation - numérique » de Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/actualites/A15683), et ce calendrier concerne les opérations entre entreprises établies en France et assujetties à la TVA, Guadeloupe, Martinique et La Réunion incluses.
+La réforme distingue la réception et l'émission, selon la [fiche « Facturation - numérique » de Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/actualites/A15683), et ce calendrier concerne les opérations entre entreprises établies en France et assujetties à la TVA (acomptes compris), Guadeloupe, Martinique et La Réunion incluses. La [page « Je découvre la facturation électronique » des impôts](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique) confirme les mêmes dates et précise que l'e-reporting, la transmission des données de transaction, suit le même calendrier.
 
 | Obligation | Grandes entreprises et ETI | PME et micro-entreprises |
 |---|---|---|
 | Recevoir une facture électronique | 1er septembre 2026 | 1er septembre 2026 |
 | Émettre une facture électronique | 1er septembre 2026 | 1er septembre 2027 |
 | Nouvelles mentions obligatoires | 1er septembre 2026 | 1er septembre 2027 |
+| E-reporting | 1er septembre 2026 | 1er septembre 2027 |
 
-Une TPE est déjà, depuis plus d'un an, dans la case « doit pouvoir recevoir ». La deadline qui approche réellement est celle de l'émission : le 1er septembre 2027. Ce qui se joue d'ici là, c'est le choix d'une plateforme agréée et l'adaptation de ses habitudes de facturation, pas un format de fichier à télécharger la veille.
+Une TPE doit donc pouvoir recevoir depuis un peu plus de trois mois ; l'échéance qui approche est celle de l'émission, le 1er septembre 2027.
+
+Quatre nouvelles mentions s'ajoutent selon Service Public : le numéro SIREN du client, l'adresse de livraison si elle diffère de l'adresse de facturation, la nature de l'opération (livraison de biens, prestation de services, ou les deux), et la mention du paiement de la TVA d'après les débits lorsque l'entreprise a choisi cette option.
 
 ## Le fichier PDF ne suffira plus : ce qu'impose la plateforme
 
-Une facture électronique n'est pas un PDF envoyé par mail : elle doit transiter par une plateforme de dématérialisation, selon la même fiche de Service Public Entreprendre. Le choix de cette plateforme devient donc, pour une TPE qui facture encore par mail ou sur un logiciel de facturation non connecté, une décision à anticiper plutôt qu'à subir en août 2027.
+Une facture électronique n'est pas un PDF envoyé par mail. Selon la page des impôts déjà citée, elle doit respecter un format donné (UBL, CII, ou un format mixte qui associe des données structurées et une image de la facture), porter les mentions obligatoires dans des champs dédiés, et transiter par une plateforme agréée. Une facture papier scannée, un PDF simple ou un document envoyé par mail « ne sera plus conforme à la réglementation ».
 
-Ce choix dépasse la simple conformité : la plateforme retenue conditionne aussi ce que le dirigeant voit, et à quelle vitesse, de l'état de ses factures. Une menuiserie qui change d'outil au dernier moment perd souvent plusieurs semaines de visibilité sur ses encours pendant la bascule.
+Les plateformes agréées sont des entreprises privées partenaires de l'administration, qui émettent, reçoivent et transmettent les données. Une entreprise peut choisir une plateforme différente de celle de son fournisseur ou de son client. Pour une TPE qui facture encore par mail, ce choix est à anticiper plutôt qu'à subir en août 2027.
 
-## Le vrai changement : déclarer chaque encaissement
+## Micro-entrepreneurs et sanctions
 
-Le point qui touche directement la trésorerie n'est pas le format du fichier, mais une obligation que confirme la [page de l'administration fiscale consacrée à la réforme](https://www.impots.gouv.fr/japprofondis-mes-connaissances-sur-la-reforme) : pour les prestations de services soumises à la TVA sur encaissement, l'entreprise doit transmettre le **statut « encaissée »** de chaque facture, avec la date du paiement et le montant encaissé, ventilé par taux de TVA.
+Les micro-entrepreneurs ne sont pas exclus. La [réponse des impôts aux entreprises qui facturent sans TVA](https://www.impots.gouv.fr/professionnel/questions/je-nemets-pas-de-facture-ou-je-facture-sans-tva-suis-je-concerne-par-la) est nette : un franchisé en base ou un micro-entrepreneur qui délivre des factures sans TVA est aussi concerné.
 
-Concrètement, un artisan ou un prestataire de services ne pourra plus se contenter de savoir, de mémoire, qu'un client a « à peu près payé la semaine dernière ». Chaque paiement devra être rattaché à une date précise et à un montant exact, transmis à la plateforme. Cette donnée alimente d'abord la déclaration de TVA de l'entreprise elle-même : c'est une contrainte administrative avant d'être un outil de pilotage.
+Côté sanctions, la [loi de finances pour 2026, présentée par Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/actualites/A18802), a durci les montants à partir du 1er septembre 2026 :
+
+- une facture non émise au format électronique coûte 50 € d'amende, dans la limite de 15 000 € par année civile ;
+- ne pas recourir à une plateforme agréée pour recevoir ses factures entraîne une mise en demeure de 3 mois, puis 500 € d'amende, puis 1 000 € tous les trois mois tant que la situation n'est pas régularisée ;
+- un manquement à l'e-reporting coûte 500 € par transmission, plafonné à 15 000 € par an, y compris pour les informations de paiement des prestations de services.
+
+Une première infraction réparée vite échappe à l'amende, sous conditions (voir la FAQ).
+
+## Le vrai changement : déclarer certains encaissements
+
+Le point qui touche directement la trésorerie n'est pas le format du fichier, mais une obligation que confirme la [page de l'administration fiscale consacrée à la réforme](https://www.impots.gouv.fr/japprofondis-mes-connaissances-sur-la-reforme) : pour les prestations de services soumises à la TVA sur les encaissements (sans option pour la TVA sur les débits ni autoliquidation), l'entreprise doit transmettre le **statut « encaissée »** de chaque facture, avec la date du paiement et le montant encaissé, ventilé par taux de TVA.
+
+Un prestataire concerné ne pourra plus se contenter de savoir, de mémoire, qu'un client a « à peu près payé la semaine dernière ». Chaque paiement devra être rattaché à une date précise et à un montant exact, transmis à la plateforme. Une entreprise qui vend surtout des biens, ou qui a opté pour la TVA sur les débits, n'est pas visée par ce statut.
 
 ## Ce que ça change pour votre trésorerie
 
-Reprenons la menuiserie de six salariés. Elle facture 40 chantiers par an, pour un montant moyen de 4 500 € chacun, payés pour moitié par des particuliers et pour moitié par des professionnels du BTP qui règlent souvent avec retard.
+Reprenons la menuiserie de six salariés, à titre d'exemple. Elle facture 40 chantiers par an, pour un montant moyen de 4 500 € chacun, payés pour moitié par des particuliers et pour moitié par des clients professionnels (agences immobilières, commerces, bureaux) qui règlent souvent avec retard. Ses travaux pour ces clients ne relèvent pas de la sous-traitance du bâtiment : celle-ci est autoliquidée et la page des impôts l'exclut du statut « encaissée ».
 
-| Avant 2027 | À partir du 1er septembre 2027 |
+| Avant septembre 2027 | À partir du 1er septembre 2027 |
 |---|---|
-| Le gérant note les paiements reçus dans un tableau tenu à jour « quand il a le temps » | Chaque paiement doit être déclaré à la plateforme avec sa date et son montant exact |
-| Un client professionnel qui paie en trois fois est suivi de mémoire, avec des oublis | Trois encaissements partiels, trois dates, trois montants, obligatoirement enregistrés |
-| Le point bas de trésorerie se calcule sur des encaissements supposés | Le point bas peut se recaler sur des encaissements réellement déclarés, facture par facture |
+| Le gérant note les paiements reçus dans un tableau tenu à jour « quand il a le temps » | Pour les prestations concernées, chaque paiement est transmis à la plateforme avec sa date et son montant exact |
+| Un client professionnel qui paie en trois fois est suivi de mémoire, avec des oublis | Trois encaissements partiels, trois dates, trois montants, enregistrés |
+| Le point bas de trésorerie se calcule sur des encaissements supposés | Le point bas peut se recaler sur des encaissements réellement constatés, facture par facture |
 
-L'obligation qui pèse sur la déclaration de TVA a un effet de bord utile : elle force à savoir, facture par facture, qui a payé et quand. Une entreprise qui attend septembre 2027 pour s'en préoccuper découvrira cette discipline en même temps que sa première déclaration sous le nouveau régime, au moment le plus mauvais pour apprendre un nouvel outil. Une entreprise qui choisit sa plateforme dès maintenant peut au contraire s'en servir, dès 2026, pour fiabiliser le suivi de ses encaissements avant que la loi ne l'y oblige.
+Sur l'année, les 20 chantiers des clients professionnels représentent 90 000 € facturés dans cet exemple. Si un tiers d'entre eux paient avec trois semaines de retard, ce sont environ 30 000 € qui arrivent plus tard que prévu dans le plan de trésorerie. L'obligation de suivre les paiements a un effet de bord utile : elle force à savoir, facture par facture, qui a payé et quand. Choisir sa plateforme dès maintenant permet de fiabiliser ce suivi avant l'obligation.
 
 ## Se préparer sans attendre l'été 2027
 
-Trois choses peuvent se régler avant la fin de l'obligation de réception, déjà en vigueur : vérifier que le logiciel comptable ou de facturation actuel reçoit bien les factures au format imposé, se renseigner auprès de son expert-comptable sur les plateformes agréées compatibles avec son activité, et profiter du délai restant pour tester la déclaration des encaissements sur quelques factures plutôt que sur l'ensemble du portefeuille client le jour J.
+Trois choses peuvent se régler dès maintenant : vérifier que la plateforme choisie pour la réception, déjà obligatoire, saura aussi émettre vos factures en 2027 ; se renseigner auprès de son expert-comptable sur les plateformes agréées compatibles avec son activité ; et profiter du délai restant pour tester l'émission et le suivi des encaissements sur quelques factures plutôt que sur l'ensemble du portefeuille client le jour J.
 
-Le dirigeant qui attend le dernier mois perd le bénéfice du calendrier : il doit à la fois changer d'outil, apprendre une nouvelle discipline de déclaration, et continuer à encaisser plus vite ses factures pour ne pas se laisser distancer par ses propres retards clients pendant la bascule.
-
-Flunea ne gère pas la facturation ni l'émission de factures électroniques : il se connecte en lecture seule aux comptes bancaires, ou importe un relevé, pour classer les opérations et projeter le solde des semaines à venir, avec le point bas et sa date. Le jour où chaque encaissement sera déclaré facture par facture à une plateforme, cette discipline nouvelle rendra d'autant plus lisible ce que montre déjà un prévisionnel de trésorerie construit sur les mouvements bancaires réels.
+Flunea ne gère pas la facturation ni l'émission de factures électroniques : il se connecte en lecture seule aux comptes bancaires, ou importe un relevé, pour classer les opérations et projeter le solde des semaines à venir, avec le point bas et sa date. Le jour où vos encaissements seront suivis facture par facture sur une plateforme, cette discipline rendra d'autant plus lisible ce que montre déjà un prévisionnel de trésorerie construit sur les mouvements bancaires réels.
 
 ## Questions fréquentes
 
-### Une TPE doit-elle déjà recevoir des factures électroniques en 2026 ?
+### Une TPE doit-elle déjà recevoir des factures électroniques ?
 
-Oui. Depuis le 1er septembre 2026, toute entreprise doit être en mesure de recevoir une facture électronique, quelle que soit sa taille, selon Service Public Entreprendre.
+Oui. Depuis le 1er septembre 2026, toute entreprise doit être en mesure de recevoir une facture électronique, quelle que soit sa taille, ce qui suppose d'avoir choisi une plateforme agréée. Sans plateforme de réception, l'entreprise s'expose à une mise en demeure, puis à une amende de 500 €.
 
-### Quand une TPE devra-t-elle émettre ses propres factures électroniques ?
+### Quelle est la date d'obligation de la facture électronique pour une TPE ?
 
-Au 1er septembre 2027, en même temps que les autres PME et les micro-entreprises. Les grandes entreprises et les ETI y sont déjà soumises depuis le 1er septembre 2026.
+Le 1er septembre 2027 pour l'émission, en même temps que les autres PME et les micro-entreprises, avec les nouvelles mentions obligatoires et l'e-reporting. Les grandes entreprises et les ETI émettent déjà leurs factures électroniques depuis le 1er septembre 2026. La réception, elle, est obligatoire pour tous depuis cette même date.
 
 ### Qu'est-ce que le statut « encaissée » d'une facture électronique ?
 
-C'est l'information que l'entreprise doit transmettre à la plateforme lorsqu'un client règle une facture de prestation de services soumise à la TVA sur encaissement : la date du paiement et le montant encaissé, ventilé par taux de TVA.
+C'est l'information à transmettre à la plateforme lorsqu'un client règle une facture de prestation de services soumise à la TVA sur les encaissements : la date du paiement et le montant encaissé, ventilé par taux de TVA. Elle ne vise ni les ventes de biens ni les entreprises qui ont opté pour la TVA sur les débits.
 
-### Un auto-entrepreneur est-il concerné par cette réforme ?
+### Un auto-entrepreneur est-il concerné par la facture électronique obligatoire ?
 
-Oui, au même titre que les autres micro-entreprises : réception obligatoire depuis le 1er septembre 2026, émission et nouvelles mentions au 1er septembre 2027, pour les opérations avec d'autres entreprises assujetties à la TVA établies en France.
+Oui. Selon les impôts, un micro-entrepreneur ou un franchisé en base qui facture sans TVA est concerné : réception depuis le 1er septembre 2026, émission au 1er septembre 2027 pour ses ventes à d'autres entreprises. S'il ne vend qu'à des particuliers, il reste au minimum soumis à l'e-reporting de ces opérations.
 
-### Faut-il attendre 2027 pour choisir sa plateforme de facturation électronique ?
+### Quelle amende en cas de facture non électronique ?
 
-Non. Rien n'empêche de choisir sa plateforme agréée avant l'obligation, pour avoir le temps de l'adapter à son activité et de fiabiliser son suivi des encaissements avant que la déclaration ne devienne obligatoire.
+50 € par facture non émise au format électronique, dans la limite de 15 000 € par année civile, depuis le 1er septembre 2026. Une première infraction n'est pas sanctionnée si elle est réparée spontanément ou dans les trente jours suivant la demande de l'administration, sous conditions.
 
 ## Sources
 
 - [Facturation - numérique (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/actualites/A15683)
+- [Je découvre la facturation électronique (impots.gouv.fr)](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique)
+- [Je n'émets pas de facture, ou je facture sans TVA : suis-je concerné ? (impots.gouv.fr)](https://www.impots.gouv.fr/professionnel/questions/je-nemets-pas-de-facture-ou-je-facture-sans-tva-suis-je-concerne-par-la)
+- [Facturation électronique : les sanctions évoluent (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/actualites/A18802)
 - [J'approfondis mes connaissances sur la réforme (impots.gouv.fr)](https://www.impots.gouv.fr/japprofondis-mes-connaissances-sur-la-reforme)

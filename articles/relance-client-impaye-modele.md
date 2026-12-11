@@ -1,126 +1,154 @@
 ---
-title: "Relance client impayé : séquence J+1, J+8, J+30"
-description: "Relance client impayé : la séquence J+1, J+8, J+30 qui fait payer, avec trois modèles de mail prêts à copier et la mise en demeure."
+title: "Relance facture impayée : 3 modèles prêts à copier"
+description: "Relance facture impayée : trois modèles de mail ou de lettre de relance à copier, du rappel courtois à J+1 à la dernière relance avant mise en demeure."
 slug: "relance-client-impaye-modele"
 date: "2026-09-22"
-updated: "2026-11-10"
+updated: "2026-12-11"
 author: "L'équipe Flunea"
 rubrique: "Encaisser et relancer"
 sous_rubrique: "Relances et recouvrement"
 keywords:
+  - "relance facture impayée"
+  - "mail relance facture impayée"
+  - "lettre de relance facture impayée"
+  - "relance impayé"
+  - "modèle relance client"
   - "relance client impayé"
-  - "modèle mail relance"
-  - "séquence de relance"
-  - "mise en demeure impayé"
-  - "pénalités de retard"
 cover: ""
 draft: false
 ---
 
-Une relance efficace suit un calendrier fixe plutôt qu'un rappel au hasard : un mail bref à J+1, une relance plus ferme à J+8, puis une mise en demeure à J+30 si rien n'a bougé. Cette séquence, avec un modèle de mail pour chaque étape, fait payer plus de clients avant que le dossier ne tombe dans le contentieux.
+Une relance de facture impayée marche quand elle suit un calendrier fixe : un rappel courtois à J+1, une relance ferme à J+8, puis une dernière relance à J+15 qui annonce la mise en demeure. Les trois modèles ci-dessous se copient tels quels, en mail ou en lettre de relance, en changeant seulement le numéro, la date et le montant.
 
 > **En bref**
-> - J+1 : un rappel factuel, sans reproche, qui montre que vous suivez votre trésorerie.
-> - J+8 : une relance qui nomme la conséquence concrète et propose une porte de sortie.
-> - J+30 : la mise en demeure, avec pénalités et indemnité forfaitaire de 40 € dues de plein droit.
+> - J+1 : un rappel factuel, sans reproche, qui montre que vous suivez vos encaissements.
+> - J+8 : une relance ferme qui demande une date de paiement précise.
+> - J+15 : la dernière relance, qui fixe un délai avant la mise en demeure.
 
-Le gérant d'un atelier de menuiserie regarde son tableau de bord : 2 500 € d'encaissement attendu depuis trois semaines, aucune trace de virement, et le prochain achat de bois qui devra se faire à crédit si l'argent ne rentre pas. Le problème n'est pas l'absence de facture, mais l'absence de rappel structuré.
+Le gérant d'un atelier de menuiserie regarde son compte : 2 500 € attendus depuis trois semaines, aucune trace de virement, et le prochain achat de bois qui devra se faire à crédit si l'argent ne rentre pas. Le problème n'est pas la facture, mais l'absence de relance structurée.
 
-## Première relance à J+1
+## La séquence de relance en trois temps
 
-Le jour suivant l'échéance, la plupart des dirigeants attendent que le client se souvienne. Attendre plus longtemps, c'est perdre du temps sans aucun gain : un mail bref, qui rappelle la date d'échéance, montre que vous suivez votre trésorerie de près.
+La relance n'a rien d'obligatoire. Selon [la fiche de Service Public Entreprendre sur la relance et la mise en demeure](https://entreprendre.service-public.gouv.fr/vosdroits/F38586), c'est la première étape, facultative, du recouvrement amiable : elle peut se faire par téléphone et/ou par écrit, et n'est pas un préalable obligatoire à une mise en demeure. Elle conseille aussi de prévenir votre service commercial, pour ne pas prendre de nouvelle commande du client, et de ne pas relancer en cas de litige.
 
-**Objet :** Facture n° 452 - paiement attendu le 15/04
+Hors litige, trois messages suffisent :
 
-Bonjour [Nom du client],
+| Étape | Quand | Ton | Objectif |
+| --- | --- | --- | --- |
+| Rappel courtois | J+1 après l'échéance | Neutre, factuel | Vérifier un oubli ou une facture égarée |
+| Relance ferme | J+8 | Direct | Obtenir une date de paiement |
+| Dernière relance | J+15 | Formel | Fixer un délai avant la mise en demeure |
 
-Notre facture du 15/03 d'un montant de 2 500 € est arrivée à échéance hier, le 15/04. Sauf erreur de notre part, nous n'avons pas encore reçu votre règlement : merci d'y procéder dès que possible.
+Doublez chaque mail d'un appel le lendemain.
 
-Cordialement,
-[Votre nom]
+## Les trois modèles prêts à copier
 
-Le ton reste professionnel, le message ne laisse aucune place à l'interprétation. Vous ne demandez pas d'excuse, vous indiquez un fait.
+### Modèle 1 : le rappel courtois à J+1
 
-## Relance à J+8
+Le lendemain de l'échéance, un mail bref et sans reproche débloque souvent un paiement oublié.
 
-Passé une semaine, le silence persiste. Le client a peut-être oublié, ou il traverse lui-même un creux de trésorerie. À ce stade, il faut nommer l'impact concret sur votre activité, sans devenir agressif.
+> **Objet :** Facture n° [numéro] - échéance du [date]
+>
+> Bonjour [Prénom Nom],
+>
+> Sauf erreur de notre part, la facture n° [numéro] du [date de facture], d'un montant de [montant] € TTC, arrivait à échéance hier, le [date d'échéance], et nous n'avons pas encore reçu son règlement.
+>
+> Vous la trouverez à nouveau en pièce jointe. Si le paiement est déjà parti, merci de ne pas tenir compte de ce message.
+>
+> Bien cordialement,
+> [Votre nom], [entreprise], [téléphone]
 
-**Objet :** Relance - facture n° 452 toujours impayée
+Joindre la facture coupe court à l'excuse de la facture jamais reçue.
 
-Bonjour [Nom du client],
+### Modèle 2 : la relance ferme à J+8
 
-Nous n'avons pas reçu le règlement de la facture de 2 500 € due le 15/04. Ce retard bloque le paiement de nos fournisseurs et pèse sur notre capacité à livrer vos prochains projets.
+Une semaine plus tard, le silence n'est plus un oubli. Ce mail de relance de facture impayée nomme le retard, demande une date et ouvre une porte de sortie.
 
-Nous vous serions reconnaissants de régler sous 48 h ou de nous indiquer un éventuel souci afin que nous puissions trouver une solution.
+> **Objet :** Relance - facture n° [numéro] impayée depuis 8 jours
+>
+> Bonjour [Prénom Nom],
+>
+> Malgré notre message du [date du rappel], la facture n° [numéro] de [montant] € TTC, échue le [date d'échéance], reste impayée à ce jour.
+>
+> Merci de procéder au règlement sous 48 heures, ou de m'indiquer par retour la date à laquelle il interviendra. Si une difficulté vous empêche de payer en une fois, appelez-moi : nous pouvons étudier un échéancier.
+>
+> Je reste joignable au [téléphone].
+>
+> Cordialement,
+> [Votre nom]
 
-Dans l'attente de votre retour,
-[Votre nom]
+Demander une date oblige le client à s'engager.
 
-Cette relance introduit une conséquence concrète tout en offrant une porte de sortie. Le client se sent pressé, mais le dialogue reste ouvert.
+### Modèle 3 : la dernière relance avant mise en demeure
 
-## Mise en demeure à J+30
+À J+15, le message rappelle les relances, chiffre ce qui court et annonce l'étape suivante. Entre professionnels, selon [la fiche Service Public sur les délais de paiement](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), qui s'appuie sur l'article L441-10 du Code de commerce, les pénalités de retard peuvent être appliquées sans rappel de paiement, et chaque facture payée en retard ouvre droit à une indemnité forfaitaire de 40 € pour frais de recouvrement. Le taux des pénalités ne peut pas descendre sous 3 fois le taux de l'intérêt légal ; faute de taux prévu dans vos conditions, on retient le taux de la BCE majoré de 10 points, soit 12,40 % pour le second semestre 2026.
 
-Un mois sans paiement : il faut alors rappeler vos droits, dans le cadre légal. Entre professionnels, deux montants sont dus automatiquement dès le lendemain de l'échéance, sans rappel préalable, selon l'[article L441-10 du Code de commerce](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392) : les pénalités de retard, à un taux qui ne peut être inférieur à trois fois le taux d'intérêt légal, et une indemnité forfaitaire de 40 € pour frais de recouvrement. Faute de taux fixé dans vos conditions générales, le taux recommandé (refinancement BCE majoré de 10 points) s'élève à 12,40 % pour le second semestre 2026, selon la fiche de [Service Public Entreprendre sur les délais de paiement](https://entreprendre.service-public.gouv.fr/vosdroits/F23211). Encore faut-il que ces mentions figurent sur vos factures.
+> **Objet :** Dernière relance avant mise en demeure - facture n° [numéro]
+>
+> Bonjour [Prénom Nom],
+>
+> Nos messages du [date 1] et du [date 2] sont restés sans réponse : la facture n° [numéro] de [montant] € TTC, échue le [date d'échéance], n'est toujours pas réglée.
+>
+> Nous vous rappelons que, conformément à nos conditions générales de vente, des pénalités de retard courent depuis le [lendemain de l'échéance], auxquelles s'ajoute l'indemnité forfaitaire de 40 € pour frais de recouvrement.
+>
+> Sans règlement au plus tard le [date, 8 jours plus tard], nous vous adresserons une mise en demeure par lettre recommandée et suspendrons toute nouvelle prestation.
+>
+> Cordialement,
+> [Votre nom], [fonction]
 
-**Objet :** Mise en demeure - facture n° 452 - 30 jours de retard
+Pour un client particulier, retirez la ligne sur l'indemnité de 40 € : elle ne s'applique qu'entre professionnels. Et ne bluffez pas : la mise en demeure annoncée part à la date dite.
 
-Bonjour [Nom du client],
+## Après la dernière relance
 
-Malgré nos relances du 16/04 et du 23/04, la facture n° 452 de 2 500 €, échue le 15/04, reste impayée.
+Si le délai passe sans paiement, place à la mise en demeure de payer : une lettre recommandée avec accusé de réception, rédigée en termes clairs et formels, qui a son propre modèle. Selon la fiche Service Public, elle met aussi un terme aux intérêts qui couraient depuis le défaut de paiement.
 
-Conformément à nos conditions générales de vente et à l'article L441-10 du Code de commerce, des pénalités de retard courent depuis le 16/04, auxquelles s'ajoute l'indemnité forfaitaire de 40 € pour frais de recouvrement.
-
-Nous vous mettons en demeure de régler cette somme sous 8 jours. À défaut, nous engagerons une procédure de recouvrement et suspendrons toute nouvelle prestation.
-
-Cordialement,
-[Votre nom]
-
-Envoyez ce dernier courrier en lettre recommandée avec accusé de réception : c'est lui qui fera foi si vous devez ensuite déposer une requête en [injonction de payer](https://entreprendre.service-public.gouv.fr/vosdroits/F38156) auprès du tribunal de commerce du lieu du débiteur, sans avocat obligatoire. Pour une créance commerciale incontestée, la procédure simplifiée de recouvrement des créances commerciales passe elle aussi par un commandement de payer avant toute saisine du juge, mais elle reste une voie distincte de l'injonction de payer classique.
+Ensuite vient le judiciaire. Pour l'[injonction de payer](https://entreprendre.service-public.gouv.fr/vosdroits/F38156), le tribunal de commerce du siège du débiteur est compétent si vous et votre client êtes commerçants ; face à un particulier, c'est le tribunal judiciaire.
 
 ## Ce qui marche, ce qui ne marche pas
 
-Des intervalles précis évitent les relances aléatoires qui donnent une impression de suivi désordonné. Le rappel à J+1 montre que vous êtes organisé, celui de J+8 crée un sentiment d'urgence, la mise en demeure à J+30 pose le cadre légal. Un appel téléphonique le lendemain de chaque mail change souvent la donne : il vérifie que le message a bien été reçu et permet d'obtenir une date de règlement précise. Consignez chaque échange, avec sa date et son canal : cette trace vous protège en cas de contentieux.
+Des intervalles fixes montrent que vous êtes organisé. Consignez chaque échange, avec sa date et son canal : cette trace vous protège si le dossier part au tribunal.
 
-À l'inverse, envoyer un seul rappel à J+15 puis disparaître ne crée jamais de pression, et un ton trop conciliant dès le premier mail laisse croire que la facture peut être remise à plus tard. Des formules floues comme « nous comptons sur votre diligence » diluent le message : les clients réagissent mieux à des chiffres précis, date, montant, pénalité. Ignorer les réponses du client, même lorsqu'il propose un échéancier, alimente la méfiance et transforme vite un simple retard en conflit.
+À l'inverse, un seul rappel tardif ne crée aucune pression, et les formules floues comme « nous comptons sur votre diligence » diluent le message : les clients réagissent à une date, un montant, une pénalité. Ignorer un client qui propose un échéancier transforme vite un retard en conflit.
 
 ## Ce que ça change pour votre trésorerie
 
 Reprenons l'atelier de menuiserie et sa facture de 2 500 € échue le 15/04, sur un compte dont le point bas prévisionnel tombe à 1 400 € mi-mai.
 
-| Semaine | Sans séquence de relance | Avec séquence J+1 / J+8 / J+30 |
+| Semaine | Sans relance structurée | Avec la séquence J+1 / J+8 / J+15 |
 | --- | --- | --- |
-| S1 (J+1) | Aucune relance, la facture attend | Mail de rappel envoyé, trace datée |
-| S2 (J+8) | Toujours aucune nouvelle | Relance + appel, date de règlement obtenue ou échéancier proposé |
-| S5 (J+30) | Les 2 500 € restent absents du prévisionnel, le point bas recule sous zéro | Mise en demeure envoyée ; à défaut de paiement, pénalités et 40 € d'indemnité s'ajoutent |
+| S1 (J+1) | Rien, la facture attend | Rappel courtois envoyé, facture jointe |
+| S2 (J+8) | Toujours aucune nouvelle | Relance ferme + appel, date de paiement obtenue ou échéancier proposé |
+| S3 (J+15) | Les 2 500 € glissent sans date | Dernière relance, délai fixé au 8 mai |
+| S5 | Point bas de mi-mai à -1 100 € (1 400 € moins les 2 500 € absents) si l'achat de bois est maintenu | Paiement reçu, ou mise en demeure partie et créance sortie de la prévision |
 
-Sans relance structurée, les 2 500 € attendus glissent de semaine en semaine sans date fiable, et le point bas de mi-mai passe de 1 400 € à -1 100 € si l'achat de bois est maintenu à crédit. Avec la séquence, l'atelier obtient soit un paiement avant J+30, soit une date ferme ou un échéancier qu'il peut intégrer à son prévisionnel plutôt que de deviner.
+Sans séquence, les 2 500 € restent dans la prévision à une date qui n'existe plus. Avec elle, l'atelier sait dès la troisième semaine s'il sera payé, et peut décaler l'achat de bois avant le découvert plutôt qu'après.
 
-Un tableau Excel suffit à consigner les dates d'envoi, mais il faut du temps pour le tenir à jour. Flunea actualise la trésorerie prévisionnelle à partir des opérations bancaires connectées : un paiement attendu qui n'arrive pas se voit tout de suite dans le prévisionnel, avec son effet sur le point bas des semaines suivantes.
+Flunea n'envoie aucune relance à votre place. Il projette la trésorerie à partir de vos opérations bancaires connectées en lecture seule : un paiement attendu qui n'arrive pas se voit dans le prévisionnel, avec son effet sur le point bas des semaines suivantes, ce qui dit quand déclencher la relance suivante.
 
 ## Questions fréquentes
 
-### Quels sont les délais de paiement légaux entre professionnels ?
+### Combien de relances avant une mise en demeure ?
 
-Sans accord particulier, 30 jours après la livraison ou l'exécution de la prestation. Le délai convenu ne peut pas dépasser 60 jours depuis la date de facture, ou 45 jours fin de mois si le contrat le prévoit. Au-delà, les pénalités de retard courent automatiquement, sans rappel.
+Deux ou trois suffisent. Un rappel courtois à J+1, une relance ferme à J+8 et une dernière relance à J+15 qui annonce la mise en demeure. La relance n'est pas obligatoire : vous pouvez envoyer directement une mise en demeure, mais la séquence fait souvent payer sans aller plus loin.
 
-### Quelles pénalités appliquer à une facture impayée ?
+### Faut-il envoyer une lettre de relance en recommandé ?
 
-Deux montants s'ajoutent, sans rappel préalable : des pénalités de retard au taux prévu par vos conditions générales, au minimum trois fois le taux d'intérêt légal (12,40 % pour le second semestre 2026 à défaut de taux fixé), et une indemnité forfaitaire de 40 € par facture pour frais de recouvrement.
+Non, pas pour les relances. Un mail daté suffit et laisse une trace. Le recommandé avec accusé de réception est réservé à la mise en demeure, qui doit être rédigée en termes clairs et formels. Pour un client qui ne lit pas ses mails, envoyez aussi le modèle 2 par lettre simple.
 
-### Quand envoyer une mise en demeure pour un impayé ?
+### Quelles pénalités réclamer dans une relance d'impayé ?
 
-Après deux relances restées sans réponse, en général vers 30 jours de retard. La mise en demeure part en lettre recommandée avec accusé de réception et fixe un dernier délai, souvent 8 jours. Elle prépare la suite : une requête en injonction de payer devant le tribunal de commerce.
+Entre professionnels, les pénalités de retard au taux de vos conditions générales, jamais moins de trois fois le taux d'intérêt légal (à défaut de taux prévu, 12,40 % au second semestre 2026), et 40 € d'indemnité forfaitaire par facture. Elles sont dues sans rappel ; la relance sert seulement à les annoncer.
 
 ### Faut-il relancer par mail ou par téléphone ?
 
-Les deux, dans cet ordre. Le mail laisse une trace datée, indispensable en cas de contentieux ; l'appel, passé le lendemain, vérifie que le message a été lu et obtient une date de règlement précise. C'est cette date, et non l'échéance d'origine, qui doit alimenter votre prévision de trésorerie.
+Les deux, dans cet ordre. Le mail laisse une trace datée, indispensable en cas de contentieux ; l'appel, passé le lendemain, vérifie que le message a été lu et obtient une date de paiement précise. C'est cette date, et non l'échéance d'origine, qui doit alimenter votre prévision de trésorerie.
 
-### Un seul rappel tardif suffit-il à faire payer un client ?
+### Peut-on relancer un client qui conteste la facture ?
 
-Non. Un rappel isolé à J+15, sans suite, ne crée aucune pression et laisse croire que la facture peut attendre. C'est la régularité des trois étapes, J+1, J+8, J+30, qui pousse le client à régler avant la mise en demeure.
+Non, réglez d'abord le litige. Service Public Entreprendre déconseille de relancer quand un désaccord existe sur la prestation. Échangez sur le point contesté, par écrit pour garder une trace, proposez un avoir partiel si le client a raison, puis relancez sur le montant non contesté.
 
 ## Sources
 
-- [Article L441-10 du Code de commerce (Légifrance)](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392)
+- [Recouvrement amiable : relance et mise en demeure de payer (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/vosdroits/F38586)
 - [Délais de paiement entre professionnels et pénalités de retard (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/vosdroits/F23211)
 - [Recouvrement judiciaire : injonction de payer (Service Public Entreprendre)](https://entreprendre.service-public.gouv.fr/vosdroits/F38156)

@@ -429,9 +429,10 @@
       "intention": "info",
       "angle": "Le seuil de rentabilité expliqué avec un exemple chiffré d'artisan : charges fixes, marge sur coûts variables, date à laquelle l'année devient rentable, et pourquoi être rentable ne veut pas dire avoir de la trésorerie.",
       "priorite": 54,
-      "statut": "a_faire",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
-      "sous_rubrique": "Rentabilité et charges"
+      "sous_rubrique": "Rentabilité et charges",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "acompte-tva-decembre",
@@ -884,10 +885,11 @@
       "intention": "info",
       "angle": "Uniquement avec des chiffres d'une page officielle (simulateur Urssaf, fiches RGDU) ouverte pendant la session ; sinon méthode de calcul sans chiffres inventés. Focus sur le décaissement mensuel réel, pas sur le coût annuel.",
       "priorite": 131,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Embaucher",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "remise-majorations-urssaf",
@@ -1006,10 +1008,11 @@
       "intention": "info",
       "angle": "Date d'échéance, acompte éventuel, avis dans l'espace professionnel, mensualisation ou prélèvement à l'échéance : le calendrier et le bon moyen de paiement.",
       "priorite": 176,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "payer-cfe-plusieurs-fois",
@@ -1151,10 +1154,11 @@
       "intention": "info",
       "angle": "Tribunal compétent, frais, délais d'opposition, exécution ; quand une facture vaut la procédure (seuil de rentabilité chiffré) ; renvoi vers la procédure simplifiée de recouvrement.",
       "priorite": 107,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "commissaire-de-justice-facture-impayee",
@@ -1187,10 +1191,11 @@
       "intention": "info",
       "angle": "Quand l'émettre, mentions, TVA, facture de solde qui déduit l'acompte ; ne pas refaire acompte-devis-artisan (ici la facture, pas le montant).",
       "priorite": 108,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "avoir-sur-facture",
@@ -1775,10 +1780,11 @@
       "intention": "howto",
       "angle": "Factures à émettre avant le 31, encours à relancer, achats à décaler ou avancer, rapprochement ; check-list chiffrée de décembre.",
       "priorite": 152,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Tableaux et modèles",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "prime-fin-annee-tresorerie",
@@ -1787,10 +1793,11 @@
       "intention": "info",
       "angle": "Obligatoire ou non selon contrat ou convention (à sourcer), coût chargé, alternatives ; décider avec la prévision de janvier-février.",
       "priorite": 154,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Embaucher",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-11"
     },
     {
       "slug": "soldes-hiver-tresorerie-commercant",
@@ -1827,6 +1834,30 @@
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Tableaux et modèles",
       "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "taux-de-marge-taux-de-marque",
+      "question": "Comment calculer son taux de marge et son taux de marque ?",
+      "mot_cle": "taux de marge",
+      "intention": "howto",
+      "angle": "Définitions, formules, tableau de conversion marge/marque/coefficient, piège HT/TTC (lot manuel du 11/12).",
+      "priorite": 187,
+      "statut": "publie",
+      "publie_le": "2026-12-11",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Prix et marge"
+    },
+    {
+      "slug": "impot-auto-entrepreneur",
+      "question": "Comment est calculé l'impôt d'un auto-entrepreneur ?",
+      "mot_cle": "impôt auto-entrepreneur",
+      "intention": "info",
+      "angle": "Barème avec abattement ou versement libératoire, conditions, 2042-C-PRO, provision mensuelle (lot manuel du 11/12).",
+      "priorite": 188,
+      "statut": "publie",
+      "publie_le": "2026-12-11",
+      "rubrique": "Par métier",
+      "sous_rubrique": "Indépendants et micro-entrepreneurs"
     }
   ]
 }
