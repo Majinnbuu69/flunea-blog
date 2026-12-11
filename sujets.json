@@ -648,7 +648,8 @@
       "intention": "info",
       "angle": "Béton, location d'engins et salaires payés avant la première situation de travaux. Calculer la marge brute d'un chantier de gros œuvre, l'effet d'une semaine d'intempéries, fixer l'acompte de départ.",
       "priorite": 13,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-11",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."

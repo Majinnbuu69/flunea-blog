@@ -611,6 +611,26 @@ Vérifié le 2026-12-10.
 - La page « dates limites de transmission des CA3 » (https://www.impots.gouv.fr/le-regime-reel-normal-dates-limites-de-transmission-des-ca3) répartit les dates selon le département, la forme juridique et le SIREN, mais les jours exacts n'ont pas pu être lus : renvoyer à l'espace professionnel.
 - Complément à la fiche « Fin du régime simplifié » : l'option pour des déclarations mensuelles se demande par la messagerie sécurisée et s'applique au premier jour du trimestre civil suivant ; en cas de dépassement des seuils, passage d'office au mensuel.
 
+## Fascicule de résultats sectoriels 2025 — Travaux de construction spécialisés, NAF 43 (Banque de France, Observatoire des Entreprises)
+
+https://www.banque-france.fr/system/files/2026-12/fascicule-sectoriel-construction-special-43-2025.pdf
+Vérifié le 2026-12-11.
+
+- Secteur 43 (travaux de construction spécialisés : maçonnerie, plomberie, chauffage, électricité et les autres corps de métier du bâtiment) : 25 220 entreprises retenues sur l'exercice 2024-2025, 663 995 salariés, 146,6 Md€ de chiffre d'affaires et 55,6 Md€ de valeur ajoutée.
+- Taux de marge (excédent brut d'exploitation / valeur ajoutée) en 2025 : médiane à 19,0 %, premier quartile à 10,0 %, troisième quartile à 30,4 % (19,4 % de médiane en 2024).
+- Délai net de règlement des clients en 2025 : médiane à 61,0 jours de chiffre d'affaires TTC ; délai net de règlement aux fournisseurs : médiane à 51,0 jours.
+- Ce sont des données de secteur (division NAF 43 entière), pas une statistique propre à la seule maçonnerie : à présenter comme un ordre de grandeur, jamais comme la marge du métier.
+
+## Recours au régime de chômage-intempéries pour les entreprises du BTP (Service Public Entreprendre)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F39855
+Vérifié le 2026-12-11 (page « vérifiée le 22 octobre 2026 »).
+
+- Conditions pour le salarié : au moins 200 heures travaillées dans le BTP au cours des 2 mois précédant l'arrêt, être présent sur le chantier au moment de l'arrêt, rester disponible pour l'employeur et reprendre le travail à la réouverture du chantier.
+- L'indemnité journalière est due à partir de la 2e heure perdue dans la semaine ou la période d'arrêt continue ; elle est plafonnée à 9 heures indemnisables par jour, 45 par semaine, et 55 jours indemnisés au maximum depuis le 1er janvier. Elle reste limitée à 75 % du salaire (la page ne précise pas la base exacte de calcul) et n'est pas soumise aux cotisations sociales.
+- L'employeur avance l'indemnité sur la paie, puis se fait rembourser par la caisse de congés payés et d'intempéries du BTP : 10 % pour les 6 premières heures indemnisées après l'heure de carence, puis 85 % (masse salariale élevée) ou 90 % (masse salariale plus faible) à partir de la 7e heure ; 80 % en cas d'arrêt pour canicule.
+- L'employeur doit décider l'arrêt après consultation du CSE s'il existe, déclarer l'arrêt provisoire à la caisse de congés payés du BTP, puis transmettre la déclaration définitive et la demande de remboursement dans le mois suivant la reprise du travail.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
