@@ -327,7 +327,7 @@ https://www.impots.gouv.fr/professionnel/le-versement-liberatoire
 Vérifié le 2026-11-06.
 
 - Taux appliqués au chiffre d'affaires HT, en plus des cotisations sociales forfaitaires : 1 % pour la vente ou la fourniture de logement, 1,7 % pour les prestations de services BIC, 2,2 % pour les professions libérales BNC.
-- Condition de revenu fiscal de référence (RFR) du foyer, apprécié en N-2, et condition de chiffre d'affaires de l'année précédente : 188 700 € maximum pour la vente ou la fourniture de logement, 77 700 € pour les prestations de services (BIC ou BNC). En cas d'activité mixte, les deux plafonds s'appliquent. Ce sont des plafonds propres au régime micro-fiscal, distincts des seuils de franchise de TVA (nettement plus bas : voir la fiche franchise en base de TVA).
+- Condition de revenu fiscal de référence (RFR) du foyer, apprécié en N-2, et condition de rester au régime micro. Plafonds du micro-BIC/micro-BNC pour 2026, 2027 et 2028 : 203 100 € (ventes de marchandises, denrées, fourniture de logement hors locations meublées), 83 600 € (prestations de services, professions libérales, meublés de longue durée), 15 000 € (meublés de tourisme non classés). Les anciens 188 700 € / 77 700 € sont PÉRIMÉS. Source : https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-sous-quelles-conditions-puis-je-opter-pour-l (vérifié le 2026-12-11). Ce sont des plafonds propres au régime micro-fiscal, distincts des seuils de franchise de TVA (nettement plus bas : voir la fiche franchise en base de TVA).
 
 ## Entrepreneur individuel (EI) : ce qu'il faut savoir (Service Public Entreprendre)
 

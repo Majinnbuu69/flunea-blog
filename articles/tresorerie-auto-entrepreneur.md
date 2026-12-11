@@ -3,7 +3,7 @@ title: "Trésorerie auto-entrepreneur : la règle à suivre"
 description: "Cotisations de 12,30 % à 25,60 % du chiffre d'affaires encaissé : la méthode pour stabiliser sa trésorerie auto-entrepreneur sans mauvaise surprise."
 slug: "tresorerie-auto-entrepreneur"
 date: "2026-11-06"
-updated: "2026-11-06"
+updated: "2026-12-11"
 author: "L'équipe Flunea"
 rubrique: "Par métier"
 sous_rubrique: "Indépendants et micro-entrepreneurs"
@@ -44,9 +44,9 @@ Pour Lucas, en prestations de services BNC non réglementées, avec versement li
 
 ## Deux seuils à ne pas confondre
 
-Le plafond de chiffre d'affaires du régime micro et le seuil de franchise de TVA sont deux limites distinctes, souvent mélangées. D'après [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/le-versement-liberatoire), le chiffre d'affaires de l'année précédente, pour rester éligible au versement libératoire, ne doit pas dépasser 188 700 € pour la vente ou la fourniture de logement, et 77 700 € pour les prestations de services, qu'elles relèvent du BIC ou du BNC. Ce sont des plafonds propres au régime micro-fiscal et au versement libératoire, pas des seuils de TVA.
+Le plafond de chiffre d'affaires du régime micro et le seuil de franchise de TVA sont deux limites distinctes, souvent mélangées. D'après [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-sous-quelles-conditions-puis-je-opter-pour-l), pour rester au régime micro (micro-BIC ou micro-BNC) en 2026, 2027 et 2028, le chiffre d'affaires annuel ne doit pas dépasser 203 100 € pour la vente de marchandises ou la fourniture de logement (hors locations meublées), et 83 600 € pour les prestations de services et les professions libérales. Le versement libératoire suppose de relever de ce régime. Ce sont des plafonds propres au régime micro-fiscal, pas des seuils de TVA.
 
-La franchise de TVA, elle, se déclenche plus bas. Selon [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/tva/franchise-base-tva), le seuil normal est de 85 000 € pour les ventes et l'hébergement, et de 37 500 € pour les autres prestations de services, avec des seuils majorés respectifs de 93 500 € et 41 250 € qui tolèrent un dépassement ponctuel l'année où il survient. Un auto-entrepreneur en services peut donc rester en micro-entreprise tout en devenant redevable de la TVA dès 37 500 € de chiffre d'affaires, bien avant d'approcher le plafond de 77 700 € qui menacerait son régime.
+La franchise de TVA, elle, se déclenche plus bas. Selon [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/tva/franchise-base-tva), le seuil normal est de 85 000 € pour les ventes et l'hébergement, et de 37 500 € pour les autres prestations de services, avec des seuils majorés respectifs de 93 500 € et 41 250 € qui tolèrent un dépassement ponctuel l'année où il survient. Un auto-entrepreneur en services peut donc rester en micro-entreprise tout en devenant redevable de la TVA dès 37 500 € de chiffre d'affaires, bien avant d'approcher le plafond de 83 600 € qui menacerait son régime.
 
 ## Ce que ça change pour votre trésorerie
 
@@ -79,11 +79,12 @@ Non, les deux prélèvements restent séparés. Le versement libératoire ajoute
 
 ### Puis-je dépasser le plafond de chiffre d'affaires une seule année sans sortir du régime micro ?
 
-Les plafonds du versement libératoire s'apprécient sur le chiffre d'affaires de l'année précédente, 188 700 € ou 77 700 € selon l'activité. Un dépassement doit être vérifié dès qu'il se produit, car les seuils de TVA se déclenchent, eux, à des montants plus bas.
+Les plafonds du régime micro pour 2026 à 2028 sont de 203 100 € pour la vente ou la fourniture de logement et de 83 600 € pour les services, selon impots.gouv.fr. Un dépassement doit être vérifié dès qu'il se produit, car les seuils de TVA se déclenchent, eux, à des montants plus bas.
 
 ## Sources
 
 - [Le régime social du micro-entrepreneur (Bpifrance Création)](https://bpifrance-creation.fr/encyclopedie/micro-entreprise-regime-auto-entrepreneur/fiscal-social-comptable/regime-social-du)
 - [Le régime micro-social (Bpifrance Création)](https://bpifrance-creation.fr/encyclopedie/statut-social-fiscal-lentrepreneur/regime-social-independants/regime-micro-social)
 - [Le versement libératoire (impots.gouv.fr)](https://www.impots.gouv.fr/professionnel/le-versement-liberatoire)
+- [Conditions d'option pour le versement libératoire (impots.gouv.fr)](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-sous-quelles-conditions-puis-je-opter-pour-l)
 - [La franchise en base de TVA (Bpifrance Création)](https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/tva/franchise-base-tva)
