@@ -1118,10 +1118,11 @@
       "intention": "info",
       "angle": "Paiement comptant par défaut (F38586), ce que le devis peut prévoir, acompte et solde à la réception ; comment écrire les conditions pour ne pas attendre 3 mois.",
       "priorite": 106,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Délais de paiement",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-12 puis écarté : 2e relecture À CORRIGER (8/10). À reprendre : FAQ « Sans clause écrite, vous ne pouvez pas réclamer de paiement d'étape après coup » sans source ; indemnité de 40 € à écrire « réclamée qu'à un client professionnel » ; mentionner l'exception des réparations urgentes à la règle des 7 jours (F23224) ; trop de recoupement avec acompte-devis-artisan (devis obligatoire, « bon pour travaux », règle des 7 jours et parade « commander après l'acompte ») ; varier la phrase sur Flunea. Sources F38586, F23224 vérifiées le 2026-12-12 dans faits-verifies.md."
     },
     {
       "slug": "penalites-retard-particulier",
@@ -1288,10 +1289,11 @@
       "intention": "howto",
       "angle": "Formule, exemple sur un trimestre, ne pas confondre DSO et retard moyen (Banque de France) ; ce que gagner 10 jours libère en euros.",
       "priorite": 109,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Notions clés",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-12 puis écarté : 2e relecture À CORRIGER (7/10). À reprendre : ne pas présenter le DSO comme « délai accordé + retard moyen » (les « seize jours de retard » sont faux) ; FAQ « il ne descend jamais sous le délai accordé » fausse (paiements comptant, CA en baisse) ; « un seul gros client fait varier le résultat de dix jours » sans source ; dans le tableau, un encaissement ponctuel de 11 740 € n'est pas un « DSO ramené à 36 jours » ; la section retard moyen / DSO recoupe balance-agee-clients ; phrase Flunea sur « ce que rapporterait une relance » hors périmètre."
     },
     {
       "slug": "cheque-impaye-client-que-faire",
@@ -1336,10 +1338,11 @@
       "intention": "info",
       "angle": "Ce que la banque regarde, caution du dirigeant, garantie Bpifrance si sourcée ; préparer le dossier. Ne pas refaire facilite-de-caisse-decouvert-ou-pret (comparatif).",
       "priorite": 110,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-12 (série questions) : aucune page officielle ouverte ne dit si une facilité de caisse exige une garantie (Bpifrance Création « crédits bancaires à court terme » ne parle de garanties que pour le crédit de campagne et la cession Dailly ; Service Public F22316 seulement pour l'emprunt). Impossible de répondre oui ou non en deux phrases sourcées ; le reste recouperait facilite-de-caisse-decouvert-ou-pret. À reprendre seulement avec une source officielle sur les garanties d'une facilité de caisse, ou à fusionner dans preparer-rendez-vous-banquier."
     },
     {
       "slug": "banque-supprimer-decouvert-professionnel",
@@ -1372,10 +1375,11 @@
       "intention": "howto",
       "angle": "Crédits court terme (faits-verifies Bpifrance Création, Service Public), dossier, plan de trésorerie à 13 semaines, durée et coût à comparer ; quand c'est le mauvais outil.",
       "priorite": 111,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-12 (série questions) : même intention que facilite-de-caisse-decouvert-ou-pret, qui a déjà la section « Prêt de trésorerie : quand le creux dépasse plusieurs semaines » et les FAQ « Combien de temps pour obtenir un prêt de trésorerie ? » et « Une banque peut-elle refuser un prêt de trésorerie ? », avec les mêmes sources (Bpifrance Création crédits court terme, F22316). Le dossier à préparer relève du sujet a_faire preparer-rendez-vous-banquier."
     },
     {
       "slug": "cession-dailly",
@@ -1456,10 +1460,11 @@
       "intention": "howto",
       "angle": "Pas de salaire : prélèvements libres sur le compte ; méthode du montant fixe mensuel après cotisations, impôt et réserve.",
       "priorite": 112,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rémunération du dirigeant",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-12"
     },
     {
       "slug": "salaire-sasu",

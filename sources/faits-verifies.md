@@ -672,6 +672,37 @@ Vérifié le 2026-12-11.
 - CCSF : plans de règlement échelonné des dettes fiscales et sociales (part patronale), sous réserve d'être à jour de ses obligations déclaratives et d'avoir payé la part salariale ; dossier déposé au secrétariat de la CCSF du ressort du siège social (DDFiP). Les remises ne peuvent porter ni sur la TVA ni sur les droits d'enregistrement.
 - CODEFI : présidé par le préfet, ouvert à toutes les entreprises de moins de 400 salariés (sauf situation manifestement compromise) ; saisine auprès du secrétaire permanent à la DDFiP ou du commissaire aux restructurations de la région.
 
+## Revenus du micro-entrepreneur (Service Public Entreprendre, F36249)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F36249
+Vérifié le 2026-12-12 (page « vérifiée le 1er janvier 2026 »).
+
+- « En tant que micro-entrepreneur, vous n'avez pas de salaire à proprement parler » : les revenus dépendent du bénéfice, ce qui reste du chiffre d'affaires une fois les charges déduites.
+- Deux options : se verser un montant fixe chaque mois ou recalculer sa rémunération chaque mois ; dans les deux cas, la trésorerie doit rester positive.
+- Le chiffre d'affaires déclaré est brut : aucune charge ni dépense n'en est déduite ; cotisations et impôt sont calculés automatiquement à la déclaration selon la nature de l'activité. La page ne donne aucun taux d'abattement.
+
+## Compte bancaire du micro-entrepreneur (Service Public Entreprendre, F35991)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F35991
+Vérifié le 2026-12-12 (page « vérifiée le 28 mai 2026 »).
+
+- Compte dédié à l'activité obligatoire dès que le chiffre d'affaires dépasse 10 000 € pendant 2 années consécutives ; obligatoire dès le départ pour une activité commerciale.
+- Ce compte peut être un compte courant personnel réservé à l'activité ; un compte professionnel n'est pas obligatoire. La page recommande d'ouvrir un compte dédié même sous le seuil. Aucun délai d'ouverture n'est fixé.
+
+## Démarchage à domicile et vente hors établissement (Service Public Entreprendre, F23224)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23224
+Vérifié le 2026-12-12 (page « vérifiée le 11 août 2026 »).
+
+- Contrat conclu hors établissement : aucun paiement (acompte, chèque, autorisation de prélèvement compris) avant l'expiration d'un délai de 7 jours après la signature ; la prestation ne peut pas commencer pendant ce délai. Sanction : jusqu'à 2 ans de prison et 150 000 € d'amende.
+- Droit de rétractation de 14 jours (pour une prestation, à compter du lendemain de la signature), prolongé de 12 mois si l'information sur la rétractation n'a pas été donnée.
+- Exception à l'interdiction de paiement notamment pour les travaux de réparation à réaliser en urgence au domicile du client, à sa demande.
+
+## Précisions vérifiées le 2026-12-12 (client particulier, facilité de caisse)
+
+- F38586 (https://entreprendre.service-public.gouv.fr/vosdroits/F38586) : pour un client particulier, « le paiement est généralement exigible immédiatement », « il n'y a pas de délai spécifique accordé » (paiement comptant). La page ne dit pas si un autre délai peut être convenu. F23211 ne traite que des relations entre professionnels.
+- Bpifrance Création, crédits bancaires à court terme (https://bpifrance-creation.fr/encyclopedie/financements/credits-a-court-terme/credits-bancaires-a-court-terme) : aucune garantie ni caution mentionnée pour la facilité de caisse ou le découvert autorisé ; la page dit seulement que les banques sont vigilantes sur la situation financière de l'entreprise.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
