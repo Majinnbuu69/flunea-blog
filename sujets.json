@@ -861,10 +861,11 @@
       "intention": "info",
       "angle": "Taux par activité (vente, prestations, libéral) depuis une page officielle ouverte, exemple sur 3 000 € encaissés, ce qui reste vraiment, et le versement libératoire en option.",
       "priorite": 115,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-13 (série questions) : même intention que tresorerie-auto-entrepreneur, dont le premier paragraphe et la première section donnent déjà les taux de cotisations par activité (12,30 % à 25,60 %) ; impot-auto-entrepreneur couvre le versement libératoire. À traiter plutôt en remise à niveau de tresorerie-auto-entrepreneur."
     },
     {
       "slug": "quand-payer-charges-sociales-salarie",
@@ -873,10 +874,11 @@
       "intention": "info",
       "angle": "Le 15 du mois suivant sous 50 salariés, le 5 au-delà : calendrier d'un employeur, le mois où salaires et charges se cumulent, et l'erreur de compter les salaires sans les charges.",
       "priorite": 116,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-13 puis écarté : 2e relecture À CORRIGER (7/10). À reprendre : exemple incohérent (deux salaires identiques, prélèvement URSSAF qui passe de 900 à 1 450 € au lieu d'environ le double) ; section sur le décalage d'un mois trop proche de chiffrer-une-embauche-tresorerie et cout-salarie-smic-employeur : resserrer sur le calendrier (dates F34059, option trimestrielle, DSN). Les lignes « 25 du mois » de F34059 concernent le régime agricole."
     },
     {
       "slug": "cout-salarie-smic-employeur",
@@ -1180,10 +1182,11 @@
       "intention": "compare",
       "angle": "Mention obligatoire « néant », calcul du taux annuel équivalent d'un escompte de 2 % à 30 jours, côté vendeur et côté acheteur : quand ça vaut mieux qu'un découvert.",
       "priorite": 118,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Délais de paiement",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-13 puis écarté : 2e relecture À CORRIGER (8/10, mineur). À reprendre : « le 15, URSSAF et TVA tombent ensemble » (TVA au réel normal entre le 15 et le 24-26) ; la mention d'escompte de F31808 n'est pas limitée aux factures entre professionnels ; 7 sections au lieu de 4 à 6 ; contradiction avec encaisser-plus-vite-factures (« 1 % revient souvent moins cher qu'un découvert ») à régler."
     },
     {
       "slug": "facture-acompte-obligatoire",
@@ -1326,10 +1329,11 @@
       "intention": "compare",
       "angle": "Différence juridique (faits-verifies), conséquence en cas d'annulation, lequel protège la trésorerie ; tableau comparatif. Ne pas refaire acompte-devis-artisan.",
       "priorite": 119,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-13 (série questions) : même intention que acompte-devis-artisan (mot-clé « acompte ou arrhes artisan », section « Acompte ou arrhes : la différence qui change tout », FAQ sur la différence)."
     },
     {
       "slug": "facilite-de-caisse-garanties",
@@ -1436,10 +1440,11 @@
       "intention": "info",
       "angle": "Seuil de cotation (faits-verifies), ce qui la dégrade (retards de paiement), comment la consulter ; pourquoi payer ses fournisseurs à l'heure protège son crédit.",
       "priorite": 120,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-13 puis écarté : 2e relecture À CORRIGER (7/10). À reprendre : ne pas dire que les retards fournisseurs dégradent la note d'une TPE sous 1,25 M€ (le chiffre de 1 290 ne précise pas la taille) ; l'indicateur dirigeant et la segmentation (1 à 6) sont distincts de la cotation ; aucune page ne dit que l'espace dirigeant en ligne affiche la cotation ; 7 sections. Faits utiles dans faits-verifies.md (2026-12-13). tresorerie-pme dit à tort que seules les entreprises au-delà de 1,25 M€ sont cotées."
     },
     {
       "slug": "combien-mois-charges-tresorerie",
@@ -1665,10 +1670,11 @@
       "intention": "howto",
       "angle": "Demande écrite, échéancier, limites légales des délais (L441-10) ; distinct de negocier-delais-fournisseurs : ici la dette déjà due, pas la négociation annuelle.",
       "priorite": 113,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Fournisseurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-13"
     },
     {
       "slug": "fournisseur-exiger-paiement-commande",
@@ -1749,10 +1755,11 @@
       "intention": "howto",
       "angle": "Ordre d'action : déclarer quand même, demander un délai au SIE, CCSF, remise des pénalités ; hub qui renvoie vers les articles TVA et IS sans les recopier.",
       "priorite": 117,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Échéanciers",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-13 (série questions) : recoupe retard-paiement-tva (section « Déclarer à l'heure, même sans pouvoir payer » : délai au SIE, remise gracieuse) et tresorerie-negative-que-faire (FAQ délai des impôts). Un hub ne serait publiable qu'avec un angle neuf : plusieurs dettes publiques à la fois, CCSF/CODEFI (page impots.gouv « accompagnement individualisé », vérifiée le 2026-12-13), remise possible sur les impôts directs comme la CFE."
     },
     {
       "slug": "loyer-commercial-impossible-payer",
@@ -1811,10 +1818,11 @@
       "intention": "howto",
       "angle": "Règles des soldes (faits-verifies), marge réduite, stock à écouler, paiement de la collection suivante ; tableau semaine par semaine. Ne pas recouper tresorerie-commerce-de-detail.",
       "priorite": 114,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Commerce",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-13 (série questions) : même intention que tresorerie-commerce-de-detail, qui a déjà la section « Les soldes : quatre semaines à préparer », un tableau semaine par semaine des soldes d'hiver et la FAQ « Peut-on solder un stock reçu juste avant les soldes ? »."
     },
     {
       "slug": "facturation-electronique-septembre-2027-que-faire",

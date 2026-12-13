@@ -703,6 +703,40 @@ Vérifié le 2026-12-12 (page « vérifiée le 11 août 2026 »).
 - F38586 (https://entreprendre.service-public.gouv.fr/vosdroits/F38586) : pour un client particulier, « le paiement est généralement exigible immédiatement », « il n'y a pas de délai spécifique accordé » (paiement comptant). La page ne dit pas si un autre délai peut être convenu. F23211 ne traite que des relations entre professionnels.
 - Bpifrance Création, crédits bancaires à court terme (https://bpifrance-creation.fr/encyclopedie/financements/credits-a-court-terme/credits-bancaires-a-court-terme) : aucune garantie ni caution mentionnée pour la facilité de caisse ou le découvert autorisé ; la page dit seulement que les banques sont vigilantes sur la situation financière de l'entreprise.
 
+## Déclaration sociale nominative : dates de dépôt et de paiement, pénalités (Service Public Entreprendre, F34059)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F34059
+Vérifié le 2026-12-13 (page « vérifiée le 04 mai 2026 »).
+
+- DSN au plus tard le 15 du mois qui suit la période de travail rémunérée sous 50 salariés, le 5 à partir de 50 salariés ; reportée au jour ouvrable suivant si l'échéance tombe un jour férié ou non ouvré (la page ne le dit pas pour le paiement).
+- Paiement des cotisations (régime général, effectif moyen de l'année précédente) : moins de 50 salariés, le 15 du mois M+1 quelle que soit la date de paie ; option trimestrielle pour les moins de 11 salariés, paiement le 15 du premier mois du trimestre suivant. 50 salariés et plus : salaires versés en M, paiement le 5 de M+1 ; salaires versés en M+1, paiement le 15 de M+1. Une ligne « 25 du mois » pour les 11 à 49 salariés est apparue dans une lecture du tableau mais contredit la règle générale : ne pas l'écrire sans relire le tableau.
+- Pénalités DSN : 60 € par salarié et par mois ou fraction de mois de retard (plafond de 6 008 € par entreprise et par an si retard de 5 jours ou moins) ; absence de transmission 20,02 € par salarié ; annulation possible si 4 conditions (aucune infraction sur 24 mois, pénalités inférieures à 4 005 €, cotisations réglées, DSN transmise). La page ne traite pas des sanctions d'un retard de paiement des cotisations.
+
+## Cotation Banque de France : fonctionnement et petites entreprises (Banque de France)
+
+https://www.banque-france.fr/fr/a-votre-service/entreprises/comprendre-cotation-indicateur-dirigeant
+https://www.banque-france.fr/system/files/2025-01/Fiche-Cotation.pdf
+https://www.banque-france.fr/en/node/27990
+https://www.banque-france.fr/fr/a-votre-service/entreprises/etre-accompagne-vie-entreprise
+Vérifié le 2026-12-13.
+
+- Cotation = cote d'activité (lettre, le plus souvent selon le chiffre d'affaires) + cote de crédit (chiffre) ; appréciation de la capacité à honorer ses engagements à 1 à 3 ans ; concerne les entreprises non financières industrielles et commerciales dont le siège est en France ou outre-mer ; actualisée une fois par an.
+- Lettres TPE (fiche, 01/2025) : J de 0,50 à 1,25 M€, K de 0,25 à 0,50 M€, L de 0,10 à 0,25 M€, M sous 0,10 M€, X = chiffre d'affaires inconnu ou trop ancien (exercice clos depuis plus de 23 mois). Cote de crédit de 1+ (excellente) à 8 (fortement compromise), P = défaillante ; 0 = pas de documentation comptable analysée et absence d'informations défavorables.
+- Sous 1,25 M€ de chiffre d'affaires, « la cotation reflète les informations recueillies auprès des greffes et de la Centrale des incidents de paiements » ; au-dessus, cotation « à dire d'expert » (plus de 300 000 entreprises par an).
+- Segmentation des entreprises cotées X0, J0, K0, L0, M0 : valeur de 1 à 6 ; variables : impayés (incidents de paiement sur effets de commerce cumulés sur un an, déclarés à la Centrale des incidents de paiement sur effets, contestations de créances exclues), données descriptives, endettement bancaire (Centrale des risques).
+- Accès : le dirigeant (communication systématique, gratuite, explications lors d'un entretien personnalisé auprès des implantations territoriales) et les adhérents FIBEN, qui ne peuvent pas diffuser l'information. Indicateur dirigeant fondé sur les décisions judiciaires.
+- Accompagnement : 102 correspondants TPE-PME, numéro 34 14 (8 h-18 h), accompagnement sans frais ; « Aucun prêt ne peut être accordé par la Banque de France ».
+- Guide ODP de novembre 2024 : « prise en compte désormais pérenne des comportements de paiement dans la cotation des entreprises par la Banque de France ».
+
+## CCSF, CODEFI et remises (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/accompagnement-individualise-en-cas-de-difficultes-economiques-et-financieres
+https://www.impots.gouv.fr/professionnel/remises-ou-moderations
+Vérifié le 2026-12-13.
+
+- Remises : peuvent porter sur la totalité des pénalités, quel que soit l'impôt ; les impôts directs (impôt sur le revenu, taxe foncière, CFE) peuvent être remis en tout ou partie ; jamais la TVA ni les droits d'enregistrement. Demande après la mise en recouvrement, sans sursis de paiement ; examinée d'abord sous l'angle d'un délai ; sans réponse sous 2 mois (4 mois si complexe), rejet implicite.
+- Délais de paiement (page « délais de paiement ») : les pénalités font partie des sommes échelonnables ; les intérêts de retard sont calculés à l'issue du plan et ne peuvent pas être remis ; le respect du plan suspend les poursuites ; en cas de non-respect, le comptable met fin au plan.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
