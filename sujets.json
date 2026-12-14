@@ -938,10 +938,11 @@
       "intention": "info",
       "angle": "Seuils et seuil majoré, TVA due dès la date du dépassement, refacturer ou absorber la TVA sur les devis en cours : exemple chiffré du mois du dépassement.",
       "priorite": 123,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-14 par la 2e relecture : proportion fausse (« un sixième de ses ventes de la période ») et paragraphes trop proches de quand-payer-tva-2027-artisan et tresorerie-auto-entrepreneur (fin du régime simplifié, cessation de la franchise). Faits F21746 ajoutés à faits-verifies.md ; vérifier les seuils 2027 avant de réécrire."
     },
     {
       "slug": "recuperer-tva-micro-entreprise",
@@ -1085,10 +1086,11 @@
       "intention": "howto",
       "angle": "Acomptes mensuels ou trimestriels sur les bénéfices, modulation, solde de l'année suivante ; même mécanique que l'URSSAF mais à ne pas confondre avec elle.",
       "priorite": 124,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-14"
     },
     {
       "slug": "versement-liberatoire-interessant",
@@ -1479,10 +1481,11 @@
       "intention": "howto",
       "angle": "Décision, fiche de paie, cotisations du président assimilé salarié (faits-verifies), calendrier des décaissements ; ne pas refaire remuneration-dirigeant-tpe-tresorerie (combien).",
       "priorite": 121,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rémunération du dirigeant",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-14 par la 2e relecture : conseil inversé sur la date de paie (se payer le 12 plutôt que le 31) et phrase F36065 sur la SAS à plusieurs associés appliquée à tort à la SASU. Faits vérifiés (F36240, Bpifrance SASU et rémunération) ajoutés à faits-verifies.md ; à réécrire."
     },
     {
       "slug": "remuneration-entreprise-individuelle",
@@ -1684,10 +1687,11 @@
       "intention": "info",
       "angle": "Liberté contractuelle dans la limite des délais légaux, cas des nouveaux clients et des clients en retard ; comment revenir à un délai à 30 jours.",
       "priorite": 122,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Fournisseurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-14"
     },
     {
       "slug": "leasing-ou-credit-materiel-professionnel",
@@ -1832,10 +1836,11 @@
       "intention": "howto",
       "angle": "Liste d'actions datées pour une TPE (plateforme agréée, réception, e-reporting) ; ne pas recopier facturation-electronique-tpe-2027 (ce qui change) : ici le plan d'action.",
       "priorite": 125,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Écarté le 2026-12-14 : intention déjà couverte par facturation-electronique-tpe-2027 (dates, plateforme agréée, statut encaissée, section « Se préparer sans attendre l'été 2027 »). Mieux vaut enrichir cet article en mode mise à jour qu'écrire un doublon."
     },
     {
       "slug": "budget-previsionnel-2027-une-heure",

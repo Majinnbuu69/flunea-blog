@@ -737,6 +737,51 @@ Vérifié le 2026-12-13.
 - Remises : peuvent porter sur la totalité des pénalités, quel que soit l'impôt ; les impôts directs (impôt sur le revenu, taxe foncière, CFE) peuvent être remis en tout ou partie ; jamais la TVA ni les droits d'enregistrement. Demande après la mise en recouvrement, sans sursis de paiement ; examinée d'abord sous l'angle d'un délai ; sans réponse sous 2 mois (4 mois si complexe), rejet implicite.
 - Délais de paiement (page « délais de paiement ») : les pénalités font partie des sommes échelonnables ; les intérêts de retard sont calculés à l'issue du plan et ne peuvent pas être remis ; le respect du plan suspend les poursuites ; en cas de non-respect, le comptable met fin au plan.
 
+## Franchise en base de TVA : seuils 2026 et dépassement (Service Public Entreprendre, F21746, et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F21746
+https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/tva/franchise-base-tva
+Vérifié le 2026-12-14 (F21746 « vérifiée le 01 janvier 2026 » ; page Bpifrance publiée en novembre 2025).
+
+- « Pour l'année 2026, les seuils de franchise en base de TVA française applicables restent inchangés » : 85 000 € (majoré 93 500 €) pour le commerce et l'hébergement ; 37 500 € (majoré 41 250 €) pour les prestations de services et les activités libérales hors avocats ; avocats 50 000 € / 55 000 € (activités réglementées) ou 35 000 € / 38 500 € ; auteurs 50 000 € / 55 000 € ou 35 000 € / 38 500 €. Aucun seuil 2027 sur la page au 14/12/2026.
+- Seuil normal dépassé (seuil majoré respecté) : TVA due dès le 1er janvier de l'année suivante. Seuil majoré dépassé : TVA due dès le jour du dépassement (Bpifrance : « pour les opérations intervenant à compter de la date de dépassement » ; avant 2025, premier jour du mois). Les factures émises à partir de cette date doivent indiquer le montant de la TVA.
+- Pendant la franchise, l'entreprise « ne peut pas déduire la TVA de ses achats » ; pour la déduire, il faut opter pour le régime réel de TVA. La mention « TVA non applicable - article 293 B du CGI » est obligatoire sur chaque facture en franchise.
+
+## Délai de paiement plus court et conditions particulières (Service Public Entreprendre, F23211 et F33527)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23211
+https://entreprendre.service-public.gouv.fr/vosdroits/F33527
+Vérifié le 2026-12-14 (F23211 « vérifiée le 07 août 2026 », F33527 « vérifiée le 01 juillet 2026 »).
+
+- F23211 : « Le fournisseur et l'acheteur peuvent toutefois convenir d'un délai de paiement différent du délai de 30 jours », y compris inférieur à 30 jours (« par exemple, paiement comptant au moment de la livraison ou de la réalisation de la prestation de services »). Le délai doit figurer sur la facture et dans les CGV. La page ne parle pas du paiement à la commande.
+- F23211 prévoit aussi des délais maximaux propres à certains produits (selon la relecture du 14/12/2026 : 20 jours après livraison pour la viande fraîche, 30 jours pour les denrées périssables) : relire la page avant tout exemple dans l'alimentaire.
+- F33527 : les CGV ne sont pas obligatoires entre professionnels, mais doivent être communiquées à un client professionnel qui les demande. Sans délai indiqué, paiement le 30e jour suivant la réception du bien ou l'exécution de la prestation. Les CGV peuvent être négociées et deviennent alors des « conditions particulières de vente applicables à un client déterminé ».
+
+## Président de SASU : statut, cotisations et rémunération (Service Public Entreprendre et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F36240
+https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-seul/sasu-societe-actions-simplifiee-unipersonnelle
+https://bpifrance-creation.fr/moment-de-vie/comment-me-remunerer-tant-que-dirigeant-dentreprise
+Vérifié le 2026-12-14 (F36240 « vérifiée le 21 février 2026 » ; fiche SASU publiée en juin 2026 ; page « me rémunérer » © 2023, sans date).
+
+- Le président de SASU est assimilé salarié (régime général) ; ses cotisations sont « les mêmes que celles d'un salarié cadre, sauf l'assurance chômage », versées par l'entreprise ; il peut souscrire une assurance chômage complémentaire. F36240 ne donne pas de calendrier propre au président ni ne parle de DSN pour lui (urssaf.fr injoignable, 503, le 14/12/2026).
+- Fiche SASU : rémunération déterminée « dans les statuts ou dans un acte séparé » ; dividendes de l'associé unique non soumis aux cotisations, imposés au PFU de 31,4 % ; un associé payé seulement en dividendes n'a pas de protection sociale.
+- Page « me rémunérer » : cotisations d'environ « 60 % du salaire brut (ou 80 % du salaire net) pour les assimilés-salariés » ; « en l'absence de rémunération, aucunes cotisations sociales à régler » ; la rémunération peut figurer parmi les charges déductibles du résultat imposable.
+- Attention : la phrase de F36065 « le dirigeant ne peut pas décider seul de sa rémunération » vise la SAS à plusieurs associés, pas l'associé unique de SASU.
+
+## Acomptes de prélèvement à la source des indépendants et solde de l'impôt (impots.gouv.fr, Service Public, BOFiP)
+
+https://www.impots.gouv.fr/particulier/les-acomptes-de-prelevement-la-source
+https://www.service-public.gouv.fr/particuliers/vosdroits/F3119
+https://bofip.impots.gouv.fr/bofip/11263-PGP.html
+https://www.impots.gouv.fr/particulier/questions/je-viens-de-declarer-mes-revenus-en-ligne-et-constate-une-somme-payer-pourquo
+https://www.impots.gouv.fr/particulier/questions/jai-un-solde-payer-suite-la-declaration-de-mes-revenus-et-jai-des-difficultes
+Vérifié le 2026-12-14.
+
+- Acomptes prélevés le 15 de chaque mois ; option trimestrielle (15 février, 15 mai, 15 août, 15 novembre), qui prend effet au 1er janvier suivant si elle est exercée avant le 30 septembre, reconduite tacitement. Recalcul automatique à chaque déclaration de revenus. Service « Gérer mon prélèvement à la source », onglet « Gérer mes acomptes » : hausse ou baisse, création d'un acompte pour un nouveau type de revenu, suppression.
+- BOFiP (BOI-IR-PAS-20-30-20-10, version en vigueur depuis le 07/05/2025) : modulation à la hausse libre ; à la baisse, écart de plus de 5 % exigé (10 % jusqu'au 31/12/2022).
+- Solde des revenus 2025 : 300 € ou moins prélevé en une fois le 25 septembre 2026 ; au-delà, quatre prélèvements égaux les 25 septembre, 26 octobre, 26 novembre et 28 décembre 2026 (une autre page des impôts indique le 25 novembre). Avis édités en octobre : deux prélèvements (25 novembre, 28 décembre). Un délai de paiement peut être demandé jusqu'au 3e mois suivant la date limite de paiement.
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
