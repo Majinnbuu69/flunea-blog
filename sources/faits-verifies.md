@@ -744,3 +744,22 @@ Vérifié le 2026-12-13.
 - Une procédure simplifiée de recouvrement des créances commerciales non contestées a été créée le 25 avril 2026 ; son décret d'application (n° 2026-967) est paru le 20 octobre 2026, mais la procédure n'entrera en vigueur qu'à une date fixée par arrêté du ministre de la Justice, au plus tard le 31 décembre 2026 (Légifrance, vérifié le 2026-11-05 puis re-vérifié le 2026-12-08 : aucun arrêté fixant la date n'est encore mentionné ni publié à cette date).
 - Le 2026-10-14, legifrance.gouv.fr, impots.gouv.fr et economie.gouv.fr ont renvoyé des erreurs 403/404 à chaque tentative d'ouverture, et urssaf.fr une erreur 503 sur plusieurs pages différentes (y compris des pages déjà vérifiées avec succès en septembre). service-public.gouv.fr, entreprendre.service-public.gouv.fr, bpifrance-creation.fr et insee.fr restaient accessibles. Si ces domaines restent bloqués lors d'une prochaine exécution, privilégier service-public.gouv.fr, bpifrance-creation.fr, insee.fr et banque-france.fr pour les chiffres.
 - Le 2026-10-21, economie.gouv.fr renvoyait encore une erreur 403 (toutes pages testées) et urssaf.fr une erreur 503 sur la page de paiement des cotisations ; artisanat.fr (sous-domaine veille.artisanat.fr) restait accessible.
+
+## Fascicule de résultats sectoriels 2025 — Travail du bois, NAF 16 (Banque de France, Observatoire des Entreprises)
+
+https://www.banque-france.fr/system/files/2026-12/fascicule-sectoriel-bois-16-2025.pdf
+Vérifié le 2026-12-14.
+
+- Secteur 16 (travail du bois et du liège, hors fabrication de meubles et d'articles en vannerie-sparterie) : 1 412 entreprises retenues sur l'exercice 2024-2025, 45 335 salariés, 12,5 Md€ de chiffre d'affaires et 3,6 Md€ de valeur ajoutée en 2025.
+- Taux de marge (excédent brut d'exploitation / valeur ajoutée) en 2025 : médiane à 24,6 %, premier quartile à 12,0 %, troisième quartile à 39,8 %.
+- Délai net de règlement des clients en 2025 : médiane à 49,6 jours ; délai net de règlement aux fournisseurs : médiane à 52,6 jours. Poids des stocks : médiane à 54,0 jours de chiffre d'affaires.
+- Ce sont des données de secteur (division NAF 16 entière : scieries, charpentes, menuiseries, emballages bois, etc.), pas une statistique propre au seul métier de menuisier : à présenter comme un ordre de grandeur, jamais comme la marge du métier.
+
+## Menuisier : réglementation (Bpifrance Création)
+
+https://bpifrance-creation.fr/activites-reglementees/menuisier
+Vérifié le 2026-12-14.
+
+- Qualification professionnelle requise pour exercer (article L121-1 du Code de l'artisanat) ; à défaut, exercice possible sous le contrôle effectif et permanent d'une personne qualifiée. Une attestation de qualification peut être demandée à la chambre de métiers et de l'artisanat (article R123-6).
+- Assurance décennale obligatoire, à souscrire avant l'ouverture du chantier, lorsque les travaux relèvent de cette garantie ; responsabilité civile professionnelle également requise.
+- Activité artisanale, sauf si l'entreprise compte plus de 10 salariés (devient commerciale, sauf Bas-Rhin, Haut-Rhin, Moselle). Immatriculation par le guichet unique électronique de l'INPI depuis le 1er janvier 2023.

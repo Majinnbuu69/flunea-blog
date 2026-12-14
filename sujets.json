@@ -661,7 +661,8 @@
       "intention": "info",
       "angle": "Fabrication en atelier et pose : le bois et la quincaillerie sont payés plusieurs semaines avant la pose. Marge sur le sur-mesure contre la marge sur la revente de fenêtres, commande ferme et acompte.",
       "priorite": 14,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-14",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
