@@ -808,3 +808,44 @@ Vérifié le 2026-12-14.
 - Qualification professionnelle requise pour exercer (article L121-1 du Code de l'artisanat) ; à défaut, exercice possible sous le contrôle effectif et permanent d'une personne qualifiée. Une attestation de qualification peut être demandée à la chambre de métiers et de l'artisanat (article R123-6).
 - Assurance décennale obligatoire, à souscrire avant l'ouverture du chantier, lorsque les travaux relèvent de cette garantie ; responsabilité civile professionnelle également requise.
 - Activité artisanale, sauf si l'entreprise compte plus de 10 salariés (devient commerciale, sauf Bas-Rhin, Haut-Rhin, Moselle). Immatriculation par le guichet unique électronique de l'INPI depuis le 1er janvier 2023.
+
+## Franchise en base de TVA : option pour le paiement de la TVA (Service Public Entreprendre, F21746)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F21746
+Vérifié le 2026-12-15 (page « vérifiée le 01 janvier 2026 »).
+
+- En franchise, pas de déduction de la TVA sur les achats professionnels ; pour la déduire, il faut opter pour le paiement de la TVA (régime réel).
+- Option demandée par écrit au service des impôts des entreprises ; elle prend effet le 1er jour du mois au cours duquel elle est déclarée (exemple de la page : option déclarée le 4 juillet 2026, applicable du 1er juillet 2026 au 31 décembre 2027).
+- Valable 2 années civiles, reconduction tacite, dénonciation à la fin d'une période de 2 ans ; après un remboursement de crédit de TVA, reconduite pour 2 ans sans renonciation possible.
+- La formulation exacte de la page sur la déduction a changé : ne pas la citer entre guillemets sans la relire.
+
+## Micro-entreprise : charges non déductibles et option pour le réel (impots.gouv.fr et Service Public Entreprendre, F23267)
+
+https://www.impots.gouv.fr/professionnel/questions/je-suis-micro-entrepreneur-puis-je-deduire-des-charges
+https://entreprendre.service-public.gouv.fr/vosdroits/F23267
+Vérifié le 2026-12-15 (F23267 « vérifiée le 13 mai 2026 »).
+
+- « Vous ne déduisez pas vos charges professionnelles pour leur montant réel » : abattement forfaitaire de 71 % (vente), 50 % (services BIC), 34 % (BNC), minimum 305 € (610 € en activité mixte). Si les charges sont importantes, l'administration invite à envisager l'option pour un régime réel.
+- Option pour le réel : écrit daté et signé envoyé au SIE, pendant la période de dépôt de la déclaration de résultats de l'année qui précède son application. Conséquence : le régime micro-social cesse de s'appliquer ; retour au micro possible si les seuils sont respectés. Le passage au réel ne fait pas perdre la franchise de TVA si ses seuils sont respectés.
+
+## Majorations de retard URSSAF et remise (Service Public Entreprendre F38145 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38145
+https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/prevention-difficultes/difficultes-reglement-echeances
+Vérifié le 2026-12-15 (F38145 « vérifiée le 01 janvier 2026 » ; page Bpifrance publiée en juin 2026).
+
+- F38145 (entreprises employeuses, hors micro-entrepreneurs) : majoration initiale de 5 % dès le 1er jour de dépassement ; majoration complémentaire de 0,2 % par mois ou fraction de mois à compter de la date d'exigibilité, calculée définitivement après paiement intégral.
+- Pas de majoration si paiement (ou délai souscrit) dans les 30 jours suivant la date limite, sous 3 conditions : aucun retard au cours des 24 derniers mois, obligations déclaratives respectées, majorations inférieures à 4 005 €. Exclu en cas d'abus de droit, de travail dissimulé ou d'obstacle à contrôle.
+- Au-delà : recours gracieux au directeur de l'URSSAF, en justifiant le retard (ex. client important qui n'a pas payé) ; en ligne (réponse 48 h) ou téléphone/courrier (15 jours). Après contrôle, la complémentaire passe à 0,1 % si le redressement est payé dans les 30 jours suivant la mise en demeure.
+- Bpifrance : remise des 5 % systématique si le plan de paiement est respecté ; remise des complémentaires seulement en cas de difficultés dûment justifiées liées à des circonstances exceptionnelles ; le respect du plan évite l'inscription de privilèges ; délai limité à 12 mois. Mise en demeure et contrainte non détaillées sur ces pages.
+
+## Calendrier fiscal 2027 : fenêtres de la TVA mensuelle ou trimestrielle (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-07
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-10
+Vérifié le 2026-12-15.
+
+- Dépôt et paiement de la déclaration mensuelle ou trimestrielle de TVA, à la date figurant dans l'espace professionnel : entre les 15 et 25 janvier 2027, entre les 15 et 26 juillet 2027, entre les 15 et 25 octobre 2027 (avril : 15 au 26, voir plus haut). Dates de janvier 2028 non publiées au 15/12/2026.
+- Juillet 2027 : la page mentionne aussi une « date limite d'option pour le paiement de la TVA à partir du 1er juillet 2027 » pour les entreprises en franchise (article 293 F du CGI) ; à relire avant de l'utiliser, car F21746 fait partir l'option du 1er jour du mois de la déclaration.
+- La page générale « Les régimes d'imposition à la TVA » mentionne encore le trimestriel sous 4 000 € de TVA annuelle et ne parle pas de la suppression du régime simplifié en 2027 : pour 2027, se fier à la page d'actualité du 22/09/2026.

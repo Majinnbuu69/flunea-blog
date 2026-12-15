@@ -800,10 +800,11 @@
       "intention": "info",
       "angle": "Majorations (taux à sourcer sur une page officielle ouverte, sinon ne pas les chiffrer), remise, prélèvement rejeté, mise en demeure, contrainte : la chronologie réelle et le coût pour la trésorerie, avec renvoi vers l'échéancier.",
       "priorite": 130,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-15"
     },
     {
       "slug": "quand-payer-urssaf-auto-entrepreneur",
@@ -926,10 +927,11 @@
       "intention": "info",
       "angle": "Pour toutes les TPE (pas seulement artisans) : seuils 2027, mois de paiement, où trouver sa date exacte, option mensuelle. Différencier nettement de quand-payer-tva-2027-artisan (pas de transition RSI ici).",
       "priorite": 133,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-15"
     },
     {
       "slug": "depassement-seuil-tva-auto-entrepreneur",
@@ -951,10 +953,11 @@
       "intention": "info",
       "angle": "Franchise = pas de TVA facturée ni récupérée ; effet sur le coût d'un gros achat ; quand opter pour la TVA peut aider (à sourcer).",
       "priorite": 127,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "publie_le": "2026-12-15"
     },
     {
       "slug": "tva-sur-acompte-quand-payer",
@@ -1099,10 +1102,11 @@
       "intention": "compare",
       "angle": "Conditions de revenu fiscal, taux, comparaison avec le barème sur deux profils fictifs ; avantage de trésorerie : l'impôt payé au fil de l'eau.",
       "priorite": 128,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Déjà couvert par impot-auto-entrepreneur (« Impôt auto-entrepreneur : barème ou libératoire », mot-clé « versement libératoire », trois cas chiffrés) (2026-12-15)."
     },
     {
       "slug": "ccsf-etaler-dettes-fiscales-sociales",
@@ -1494,10 +1498,11 @@
       "intention": "howto",
       "angle": "Prélèvements sur le bénéfice, cotisations calculées sur le bénéfice et non sur ce qu'on prélève : le piège ; montant mensuel tenable.",
       "priorite": 126,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rémunération du dirigeant",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Même intention que remuneration-dirigeant-tpe-tresorerie (section « Entreprise individuelle : le bénéfice n'est pas un salaire », mot-clé « prélèvement entrepreneur individuel ») : enrichir cet article plutôt que créer un doublon (2026-12-15)."
     },
     {
       "slug": "salaire-dirigeant-sans-benefice",
@@ -1650,10 +1655,11 @@
       "intention": "info",
       "angle": "Non : abattement forfaitaire ; exemple d'un micro-entrepreneur à gros achats qui paie des cotisations sur de l'argent qu'il n'a pas gagné ; quand le réel devient plus intéressant.",
       "priorite": 129,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "déjà dans faits-verifies.md"
+      "faits": "déjà dans faits-verifies.md",
+      "note": "Rédigé le 2026-12-15 mais refusé en 2e relecture (À CORRIGER) : phrase sur la réforme de l'assiette des cotisations jugée non sourcée (pourtant dans faits-verifies.md, fiche F33351 : la citer explicitement), formulation « dépasse de plus du double » fausse, et risque de cannibalisation avec impot-auto-entrepreneur (FAQ sur l'abattement) et salaire-micro-entreprise (même CA de 36 000 €). Reprendre avec un exemple différent, centré sur les cotisations et le passage au réel."
     },
     {
       "slug": "micro-entreprise-embaucher-salarie",
