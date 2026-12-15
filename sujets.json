@@ -1040,10 +1040,11 @@
       "intention": "info",
       "angle": "Exonération sous un seuil de chiffre d'affaires, année de création, ce qu'il faut vérifier sur son avis ; seuils uniquement depuis une page officielle ouverte.",
       "priorite": 183,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-15"
     },
     {
       "slug": "artisan-doit-il-payer-cfe",
@@ -1883,6 +1884,18 @@
       "publie_le": "2026-12-11",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs"
+    },
+    {
+      "slug": "attestation-vigilance-sous-traitant",
+      "question": "Quels documents demander à un sous-traitant ?",
+      "mot_cle": "attestation de vigilance",
+      "intention": "howto",
+      "angle": "Papiers à exiger, vérification Urssaf, renouvellement tous les 6 mois, effet d'une réclamation sur le compte (lot manuel du 15/12).",
+      "priorite": 189,
+      "statut": "publie",
+      "publie_le": "2026-12-15",
+      "rubrique": "Par métier",
+      "sous_rubrique": "BTP et artisans"
     }
   ]
 }

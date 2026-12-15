@@ -782,6 +782,13 @@ Vérifié le 2026-12-14.
 - BOFiP (BOI-IR-PAS-20-30-20-10, version en vigueur depuis le 07/05/2025) : modulation à la hausse libre ; à la baisse, écart de plus de 5 % exigé (10 % jusqu'au 31/12/2022).
 - Solde des revenus 2025 : 300 € ou moins prélevé en une fois le 25 septembre 2026 ; au-delà, quatre prélèvements égaux les 25 septembre, 26 octobre, 26 novembre et 28 décembre 2026 (une autre page des impôts indique le 25 novembre). Avis édités en octobre : deux prélèvements (25 novembre, 28 décembre). Un délai de paiement peut être demandé jusqu'au 3e mois suivant la date limite de paiement.
 
+## Attestation de vigilance et CFE sans chiffre d'affaires (vérifié le 2026-12-15)
+
+- Attestation de vigilance : obligatoire dès 5 000 € HT (montant global), à vérifier à la signature puis tous les 6 mois, code de sécurité à 15 caractères. Si le sous-traitant a eu recours au travail dissimulé et que la vigilance a manqué, le donneur d'ordre règle impôts, taxes et cotisations sur la base du CA réalisé dans son contrat : https://www.urssaf.fr/accueil/attestation-vigilance.html
+- Vigilance renforcée sur la chaîne de sous-traitance : décret à paraître, au plus tard le 25/12/2026 (Bpifrance Création) ou le 27/12/2026 (Service Public F31422). À revérifier en janvier 2027.
+- CFE : sans salarié, pas d'imposition tant qu'aucun chiffre d'affaires n'est réalisé ; la première année de CA vaut année de création : https://bofip.impots.gouv.fr/bofip/1291-PGP.html/identifiant=BOI-IF-CFE-20-50-10-20211222
+- CFE : réclamation jusqu'au 31 décembre de l'année suivant la mise en recouvrement ; contester ne dispense pas de payer, sauf sursis demandé dans la réclamation : https://www.impots.gouv.fr/professionnel/questions/je-suis-un-professionnel-si-je-conteste-un-impot-dois-je-malgre-tout-le
+
 ## Points de vigilance
 
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
