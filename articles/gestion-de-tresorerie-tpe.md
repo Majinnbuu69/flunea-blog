@@ -1,10 +1,12 @@
 ---
-title: "Gestion de trésorerie TPE : les 5 gestes qui suffisent"
-description: "Les 5 gestes qui suffisent à piloter la trésorerie d'une TPE chaque semaine : solde du jour, point bas à 13 semaines, retards clients, grosses sorties, seuil de sécurité."
+title: "Gestion de trésorerie TPE : 5 gestes qui suffisent"
+description: "Gestion de trésorerie TPE en 5 gestes hebdomadaires : solde du jour, point bas à 13 semaines, relances, grosses sorties, seuil de sécurité."
 slug: "gestion-de-tresorerie-tpe"
 date: "2026-09-30"
-updated: "2026-09-30"
+updated: "2026-12-15"
 author: "L'équipe Flunea"
+rubrique: "Piloter sa trésorerie"
+sous_rubrique: "Suivi hebdomadaire"
 keywords:
   - "gestion de trésorerie TPE"
   - "piloter sa trésorerie"
@@ -31,6 +33,8 @@ Voici, dans l'ordre où les faire, les cinq gestes qui changent ça. Temps total
 - encaissements en retard : revue hebdomadaire de la balance âgée, 5 minutes ;
 - calendrier des grosses sorties : mise à jour hebdomadaire, 5 minutes ;
 - seuil de sécurité : vérifié une fois par semaine, 2 minutes.
+
+Ces cinq gestes forment, ensemble, le suivi de trésorerie hebdomadaire d'un dirigeant de TPE : aucun n'est suffisant seul, mais les cinq réunis couvrent l'essentiel de ce qui fait basculer un compte dans le rouge.
 
 ## Le solde du jour, deux minutes chaque matin
 
