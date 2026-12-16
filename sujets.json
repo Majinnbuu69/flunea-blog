@@ -673,7 +673,8 @@
       "intention": "info",
       "angle": "Contrats d'entretien à l'année (revenu régulier) contre créations de jardin (gros montants irréguliers). Lisser l'hiver, matériel et carburant, bon mélange entre les deux activités.",
       "priorite": 15,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-16",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."

@@ -826,6 +826,32 @@ Vérifié le 2026-12-15 (page « vérifiée le 01 janvier 2026 »).
 - Valable 2 années civiles, reconduction tacite, dénonciation à la fin d'une période de 2 ans ; après un remboursement de crédit de TVA, reconduite pour 2 ans sans renonciation possible.
 - La formulation exacte de la page sur la déduction a changé : ne pas la citer entre guillemets sans la relire.
 
+## Secteur bâtiments et aménagement paysager, NAF 81 (Banque de France, Observatoire des Entreprises)
+
+https://www.banque-france.fr/system/files/2026-12/fascicule-sectoriel-amenagement-paysage-81-2025.pdf
+Vérifié le 2026-12-16.
+
+- Secteur 81 (« Services relatifs aux bâtiments et aménagement paysager », périmètre plus large que le seul paysage : inclut aussi le nettoyage et d'autres services aux bâtiments) : 3 003 entreprises retenues sur l'exercice 2024-2025, 355 873 effectifs totaux, 20,3 Md€ de chiffre d'affaires et 13,2 Md€ de valeur ajoutée en 2025.
+- Taux de marge (excédent brut d'exploitation / valeur ajoutée) en 2025 : médiane à 13,7 %, premier quartile à 5,5 %, troisième quartile à 25,0 % (12,6 % de médiane en 2024).
+- Délai net de règlement des clients en 2025 : médiane à 57,4 jours ; délai net de règlement aux fournisseurs : médiane à 53,1 jours ; poids des stocks : médiane à 3,5 jours de chiffre d'affaires (activité de services, peu de stock).
+- Ce sont des données de secteur (division NAF 81 entière), pas une statistique propre au seul métier de paysagiste : à présenter comme un ordre de grandeur, jamais comme la marge du métier.
+
+## Paysagiste : réalisation de petits travaux d'ouvrages paysagers (Bpifrance Création)
+
+https://bpifrance-creation.fr/activites-reglementees/paysagiste-realisation-petits-travaux-construction-douvrages-paysagers
+Vérifié le 2026-12-16.
+
+- Qualification professionnelle requise (BPA, CAPA « Jardinier paysagiste », bac pro, BP ou BTSA « Aménagements paysagers », licence pro, ou DE de paysagiste), ou exercice sous le contrôle effectif et permanent d'un professionnel qualifié.
+- Sans diplôme : 3 années d'expérience effective dans l'UE ou l'EEE, avec attestation de qualification professionnelle délivrée par la chambre de métiers et de l'artisanat (récépissé sous un mois).
+- Assurance décennale obligatoire avant l'ouverture du chantier quand les travaux en relèvent, et responsabilité civile professionnelle pour les dommages aux clients ou aux tiers. Activité artisanale, commerciale au-delà de 10 salariés (sauf Alsace-Moselle).
+
+## Devis obligatoire : le jardinage n'est pas listé (Service Public Entreprendre, F31144)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31144
+Vérifié le 2026-12-16.
+
+- La liste des activités pour lesquelles un devis écrit est obligatoire (travaux et dépannages du bâtiment, déménagement, location de véhicule, optique, audition, services à la personne, perte d'autonomie, chirurgie esthétique, prestations funéraires) ne mentionne ni le jardinage ni le paysagisme : pas d'obligation légale de devis écrit pour un chantier de jardin, contrairement aux autres métiers du bâtiment déjà sourcés (menuisier, électricien, peintre, plombier).
+
 ## Micro-entreprise : charges non déductibles et option pour le réel (impots.gouv.fr et Service Public Entreprendre, F23267)
 
 https://www.impots.gouv.fr/professionnel/questions/je-suis-micro-entrepreneur-puis-je-deduire-des-charges
