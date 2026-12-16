@@ -903,10 +903,11 @@
       "intention": "howto",
       "angle": "Conditions, démarche, ce qu'on peut obtenir ; lien avec la demande de délai (incluse pour un indépendant). Ne pas recopier l'article échéancier.",
       "priorite": 132,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Échéanciers",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Même intention que l'article retard-paiement-urssaf (« Retard paiement URSSAF : ce qui se passe »), qui traite déjà la remise des majorations : recours gracieux, exception des 30 jours, remise systématique des 5 % si plan respecté (vérifié le 2026-12-16)."
     },
     {
       "slug": "payer-tva-plusieurs-fois",
@@ -1054,10 +1055,11 @@
       "intention": "info",
       "angle": "Exonération des artisans travaillant seuls ou avec apprentis (conditions à sourcer), cas d'un salarié embauché, et ce que ça change l'année suivante.",
       "priorite": 134,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-16"
     },
     {
       "slug": "acomptes-impot-societes-dates",
@@ -1117,10 +1119,11 @@
       "intention": "howto",
       "angle": "Qui saisir, dossier, ce que la commission peut accorder, conditions ; pour l'entreprise qui doit à la fois TVA et URSSAF.",
       "priorite": 135,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Article rédigé le 2026-12-16 mais non publié : 2e relecture « À CORRIGER » (total des dettes incohérent avec « majorations comprises », phrase sur la part salariale trop proche de echeancier-urssaf-tresorerie, « notifiée par écrit » inexact). Sources vérifiées : BOFiP BOI-REC-PREA-20-10-20 et page impots « accompagnement individualisé » (voir faits-verifies.md). Envisager la sous-rubrique Échéanciers."
     },
     {
       "slug": "delai-paiement-facture-travaux-particulier",
@@ -1140,12 +1143,13 @@
       "question": "Peut-on facturer des pénalités de retard à un particulier ?",
       "mot_cle": "pénalités de retard particulier",
       "intention": "info",
-      "angle": "Pas d'indemnité de 40 €, intérêt au taux légal particulier (F20688, 6,84 % au 2e semestre 2026) après mise en demeure si sourcé ; ce qui marche mieux : acompte et échéancier.",
+      "angle": "Pas d'indemnité de 40 € ni de pénalités du Code de commerce (F31808, F23211) ; intérêt au taux légal du créancier PROFESSIONNEL (2,75 % au 2e semestre 2026, A15398), pas 6,84 % qui vise un créancier particulier. Ce qui marche mieux : acompte et échéancier.",
       "priorite": 136,
       "statut": "question",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Reporté le 2026-12-16 : le point de départ des intérêts (mise en demeure, art. 1231-6 du Code civil) n'a pu être lu sur aucune page officielle ouverte (Légifrance en 403). Rouvrir Légifrance avant d'écrire."
     },
     {
       "slug": "facture-impayee-prescription",
@@ -1217,10 +1221,11 @@
       "intention": "howto",
       "angle": "Annuler ou corriger une facture émise, mentions de l'avoir, effet sur la TVA et sur l'encours client ; erreurs qui faussent le suivi de trésorerie.",
       "priorite": 137,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-16"
     },
     {
       "slug": "duree-conservation-factures-entreprise",
@@ -1289,10 +1294,11 @@
       "intention": "howto",
       "angle": "Déclaration de créance au mandataire, délai (à sourcer), chances réelles de paiement ; provisionner la perte dans la prévision.",
       "priorite": 138,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Risque client",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Article rédigé le 2026-12-16 mais non publié : 2e relecture « À CORRIGER » (scène incohérente sur la date, phrase non sourcée sur la TVA d'une prestation à l'encaissement ; manque la revendication avec clause de réserve de propriété, à sourcer). Sources vérifiées : F22359 et BOFiP BOI-TVA-DED-40-10-20 (voir faits-verifies.md)."
     },
     {
       "slug": "calculer-dso-delai-paiement-clients",

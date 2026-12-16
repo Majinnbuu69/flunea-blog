@@ -882,3 +882,56 @@ Vérifié le 2026-12-15.
 - Dépôt et paiement de la déclaration mensuelle ou trimestrielle de TVA, à la date figurant dans l'espace professionnel : entre les 15 et 25 janvier 2027, entre les 15 et 26 juillet 2027, entre les 15 et 25 octobre 2027 (avril : 15 au 26, voir plus haut). Dates de janvier 2028 non publiées au 15/12/2026.
 - Juillet 2027 : la page mentionne aussi une « date limite d'option pour le paiement de la TVA à partir du 1er juillet 2027 » pour les entreprises en franchise (article 293 F du CGI) ; à relire avant de l'utiliser, car F21746 fait partir l'option du 1er jour du mois de la déclaration.
 - La page générale « Les régimes d'imposition à la TVA » mentionne encore le trimestriel sous 4 000 € de TVA annuelle et ne parle pas de la suppression du régime simplifié en 2027 : pour 2027, se fier à la page d'actualité du 22/09/2026.
+
+## CFE : exonération des artisans travaillant seuls (Service Public Entreprendre F23547 et BOFiP)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23547
+https://bofip.impots.gouv.fr/bofip/1252-PGP
+https://bofip.impots.gouv.fr/bofip/4323-PGP.html
+Vérifié le 2026-12-16 (F23547 « vérifiée le 02 avril 2026 » ; BOI-IF-CFE-10-30-10-90 en vigueur depuis le 30/01/2019 ; BOI-IF-CFE-20-10 depuis le 12/09/2012).
+
+- Artisans exonérés de plein droit lorsqu'ils n'emploient que des apprentis sous contrat ; aide autorisée du conjoint, du partenaire de Pacs, des enfants (BOFiP : aussi gendres et belles-filles). Apprenti âgé de 20 ans au plus au début de l'apprentissage ; l'embauche d'une personne handicapée est sans incidence. Exemple de refus du BOFiP : un maçon qui travaille avec son frère.
+- Trois conditions (BOFiP § 20 à 50) : travail manuel prépondérant, pas de spéculation sur la matière première (boulangers, bouchers, charcutiers ne la remplissent pas « en principe »), rémunération tirée du travail et non du capital. Extension à la SARL à associé unique personne physique soumise à l'IR ; rien n'est prévu pour une société à l'IS.
+- La situation s'apprécie sur la période de référence de l'article 1467 A du CGI, en principe l'avant-dernière année civile avant l'imposition (BOI-IF-CFE-20-10).
+- Artisan non exonéré employant au plus 3 salariés (apprentis non comptés) : réduction de base de 75 %, 50 % ou 25 %, si la rémunération du travail dépasse 50 % du chiffre d'affaires global TTC (F23547).
+- Exonérés de plein droit, artisans compris : en général dispensés de déclaration (F23547).
+- Mensualisation (CFE de 3 000 € ou moins) : 10 prélèvements le 15 de janvier à octobre, chacun au dixième de la cotisation, adhésion au plus tard le 30 juin (15 juin au-delà de 3 000 €). Solde au plus tard le 15 décembre.
+- Contester un impôt ne dispense pas de le payer dans le délai légal, sauf sursis demandé expressément dans la réclamation ; garanties exigibles au-delà de 4 500 € de droits contestés : https://www.impots.gouv.fr/professionnel/questions/je-suis-un-professionnel-si-je-conteste-un-impot-dois-je-malgre-tout-le (la page ne donne pas le délai de réclamation).
+
+## CCSF : plans de règlement des dettes fiscales et sociales (BOFiP BOI-REC-PREA-20-10-20)
+
+https://bofip.impots.gouv.fr/bofip/239-PGP.html/identifiant=BOI-REC-PREA-20-10-20-20120912
+Vérifié le 2026-12-16 (version en vigueur depuis le 12/09/2012).
+
+- Commission présidée par le directeur départemental ou régional des finances publiques ; y siègent les directeurs des organismes de sécurité sociale (régimes de base) et un représentant de l'assurance chômage (Pôle emploi dans le texte), plus MSA et douanes si concernés. Dettes visées : impôts et taxes de toute nature, cotisations des régimes obligatoires de base, contributions d'assurance chômage (la retraite complémentaire n'est pas citée).
+- Saisine par le débiteur, un membre, un mandataire ad hoc ou un comptable public ; commission du département du domicile ou du principal établissement. Dossier minimal : état précis des dettes (principal, pénalités, frais de poursuites), actif et charges qui le grèvent, plan prévisionnel de trésorerie et plan d'affaires sur la durée demandée, poursuites et sûretés déjà prises, propositions du débiteur.
+- Décision à l'unanimité, qui s'impose aux créanciers ayant participé ; notifiée par écrit ; engagement à honorer les obligations courantes. Garanties possibles (art. R*277-1 LPF) ; pas de publicité du privilège du Trésor tant que le plan est respecté ; dirigeant averti de sa responsabilité possible (art. L267 LPF).
+- Résolution si échéance non payée, infraction fiscale ou sociale (déclaration ou paiement courant manquant), diminution des sûretés, procédure collective ou disparition ; elle met fin à la suspension des poursuites et le privilège est inscrit dans les 2 mois. Aucune durée maximale du plan sur les pages consultées.
+
+## Facture rectificative et avoir (Service Public Entreprendre F23208 et BOFiP BOI-TVA-DED-40-10-20)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23208
+https://bofip.impots.gouv.fr/doctrine/pgp/1100-PGP
+Vérifié le 2026-12-16 (F23208 « vérifiée le 07 août 2026 » ; BOFiP en vigueur depuis le 05/04/2017).
+
+- Facture modifiable tant qu'elle n'est pas émise ; émise et impayée : facture rectificative « annule et remplace la facture n° … » avec un nouveau numéro ; payée : avoir, avec son propre numéro (série distincte admise, ex. A2026-001). Numérotation unique et chronologique continue ; conservation 10 ans ; mention omise ou inexacte : 15 € par erreur, plafonné à 25 % du montant de la facture.
+- BOFiP : l'avoir de rabais cite la facture initiale et indique le HT et la TVA correspondante (§ 80) ; le client atténue sa déduction à concurrence de la TVA de l'avoir ; récupération de la TVA subordonnée à la rectification préalable de la facture initiale, qui doit la citer exactement et mentionner son annulation (§ 60-70).
+- Créances impayées (art. 272 CGI) : un simple défaut de paiement ne suffit pas à rendre la créance irrécouvrable (§ 40) ; débiteur en redressement : récupération lors du jugement arrêtant le plan de redressement et la poursuite d'activité ; en liquidation : dès le jugement qui la prononce (§ 50, § 130).
+
+## Déclaration de créance en procédure collective (Service Public Entreprendre F22359)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22359
+Vérifié le 2026-12-16 (page « vérifiée le 08 octobre 2026 »).
+
+- Déclaration au mandataire judiciaire (sauvegarde, redressement) ou au liquidateur (liquidation), nommé dans l'annonce BODACC ; 2 mois après la publication du jugement d'ouverture au BODACC, 4 mois hors métropole ; pour une sûreté ou un contrat publiés, le délai court de la lettre recommandée du mandataire.
+- Contenu : montant dû au jour du jugement avec échéances (évaluation admise), calcul des intérêts, juridiction saisie en cas de litige, date des sûretés ou privilèges, justificatifs avec bordereau ; signature du représentant légal ou pouvoir écrit. Pas de téléservice : formulaire type, envoi recommandé avec AR conseillé.
+- Forclusion : relevé à demander au juge-commissaire via le greffe dans les 6 mois de la publication au BODACC ; si accordé, déclaration dans le mois. État des créances déposé au greffe et publié au BODACC ; recours devant la cour d'appel dans le mois.
+- Ordre de paiement : salaires, frais de justice, dettes fiscales et sociales, puis créanciers munis de sûretés. Les créances postérieures au jugement sans privilège de paiement doivent être déclarées.
+
+## Taux de l'intérêt légal selon le créancier (Service Public A15398)
+
+https://www.service-public.gouv.fr/particuliers/actualites/A15398?lang=fr
+Vérifié le 2026-12-16 (actualité du 30 juin 2026).
+
+- Le taux dépend du créancier, pas du débiteur : 2,75 % au 2e semestre 2026 quand le créancier est un professionnel, même face à un débiteur particulier ; 6,84 % quand le créancier est un particulier. Taux majoré (+ 5 points après 2 mois) : 7,75 % et 11,84 %. Calcul : somme × jours de retard × taux ÷ 365.
+- Le point de départ des intérêts (mise en demeure, art. 1231-6 du Code civil) n'a été lu sur aucune page officielle accessible le 16/12/2026 (Légifrance en 403 ; F783 ne traite que des intérêts courant après une décision de justice).
