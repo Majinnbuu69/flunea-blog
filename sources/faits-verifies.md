@@ -791,6 +791,8 @@ Vérifié le 2026-12-14.
 
 ## Points de vigilance
 
+- Le 2026-12-17, urssaf.fr a renvoyé une erreur 503 sur toutes les pages testées (taux de cotisations, RGDU, paiement des cotisations, DPAE) malgré plusieurs tentatives espacées ; legifrance.gouv.fr a renvoyé une erreur 403. service-public.gouv.fr restait accessible.
+
 - L'article L441-10 a une nouvelle version au 1er janvier 2027 (ordonnance n° 2026-671) : seul le renvoi pour les factures périodiques change (code des impositions sur les biens et services au lieu du CGI). Délais et pénalités identiques.
 - Le taux plancher des pénalités (3 fois le taux d'intérêt légal) change chaque semestre : toujours dater le chiffre.
 - Une procédure simplifiée de recouvrement des créances commerciales non contestées a été créée le 25 avril 2026 ; son décret d'application (n° 2026-967) est paru le 20 octobre 2026, mais la procédure n'entrera en vigueur qu'à une date fixée par arrêté du ministre de la Justice, au plus tard le 31 décembre 2026 (Légifrance, vérifié le 2026-11-05 puis re-vérifié le 2026-12-08 : aucun arrêté fixant la date n'est encore mentionné ni publié à cette date).
@@ -927,6 +929,16 @@ Vérifié le 2026-12-16 (page « vérifiée le 08 octobre 2026 »).
 - Contenu : montant dû au jour du jugement avec échéances (évaluation admise), calcul des intérêts, juridiction saisie en cas de litige, date des sûretés ou privilèges, justificatifs avec bordereau ; signature du représentant légal ou pouvoir écrit. Pas de téléservice : formulaire type, envoi recommandé avec AR conseillé.
 - Forclusion : relevé à demander au juge-commissaire via le greffe dans les 6 mois de la publication au BODACC ; si accordé, déclaration dans le mois. État des créances déposé au greffe et publié au BODACC ; recours devant la cour d'appel dans le mois.
 - Ordre de paiement : salaires, frais de justice, dettes fiscales et sociales, puis créanciers munis de sûretés. Les créances postérieures au jugement sans privilège de paiement doivent être déclarées.
+
+## Revalorisations du Smic en 2026 (Service-Public.fr)
+
+https://www.service-public.gouv.fr/particuliers/actualites/A17008
+https://www.service-public.gouv.fr/particuliers/vosdroits/F1643
+Vérifié le 2026-12-17.
+
+- Le Smic mensuel brut (35 heures) est passé à 1 867,02 € au 1er juin 2026 (revalorisation automatique anticipée, l'inflation ayant dépassé le seuil légal de 2 %), puis à 1 897,35 € au 1er décembre 2026 (hausse de 1,6 %, annoncée le 9 novembre par le Premier ministre à l'issue de la conférence sociale, un mois avant la revalorisation annuelle habituelle du 1er janvier). Le montant de janvier 2026 était de 1 823,03 €.
+- Smic horaire brut au 1er décembre 2026 : 12,51 € (contre 12,31 € au 1er juin, 12,02 € en janvier 2026).
+- Période d'essai en CDI (fiche F1643, reconfirme les articles L1221-19 et L1221-21 du Code du travail) : durée maximale initiale de 2 mois (ouvrier/employé), 3 mois (agent de maîtrise/technicien), 4 mois (cadre) ; renouvelable une fois si un accord de branche étendu le prévoit, l'accord écrit du salarié pendant la période initiale et une mention claire dans le contrat, portant la durée totale à 4, 6 ou 8 mois selon la catégorie. Une convention collective ou le contrat peut prévoir une durée plus courte.
 
 ## Taux de l'intérêt légal selon le créancier (Service Public A15398)
 
