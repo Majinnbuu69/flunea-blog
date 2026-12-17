@@ -947,3 +947,61 @@ Vérifié le 2026-12-16 (actualité du 30 juin 2026).
 
 - Le taux dépend du créancier, pas du débiteur : 2,75 % au 2e semestre 2026 quand le créancier est un professionnel, même face à un débiteur particulier ; 6,84 % quand le créancier est un particulier. Taux majoré (+ 5 points après 2 mois) : 7,75 % et 11,84 %. Calcul : somme × jours de retard × taux ÷ 365.
 - Le point de départ des intérêts (mise en demeure, art. 1231-6 du Code civil) n'a été lu sur aucune page officielle accessible le 16/12/2026 (Légifrance en 403 ; F783 ne traite que des intérêts courant après une décision de justice).
+
+## Cession Dailly et escompte (Bpifrance Création, crédits bancaires à court terme)
+
+https://bpifrance-creation.fr/encyclopedie/financements/credits-a-court-terme/credits-bancaires-a-court-terme
+Vérifié le 2026-12-17.
+
+- Dailly : même objectif que l'escompte (avance immédiate de la banque), mais transfert de propriété sans intervention du client. Bordereau « Dailly » : mention « acte de cession de créance professionnelle », date, signature du cédant, nature de l'opération, liste des créances avec le nom de chaque client. Crédit en contrepartie : ligne sur un compte dédié ou découvert autorisé garanti par les créances. Le client peut ignorer le transfert s'il n'a pas reçu de notification (procédure non détaillée). Coût : intérêts entre le transfert et l'échéance, plus commissions. Public type : entreprises qui ne peuvent pas émettre d'effets de commerce sur leurs clients (ex. entreprises publiques ou para-publiques).
+- La page ne dit pas qui supporte l'impayé en Dailly. La garantie solidaire du cédant (article L313-24 du Code monétaire et financier) n'a pas pu être lue : Légifrance en 403 le 2026-12-17. À vérifier avant de l'écrire.
+- Escompte : lettre de change acceptée par le client ; la banque devient propriétaire de l'effet et se fait payer à l'échéance ; sans garantie ni assurance-crédit, en cas d'impayé, elle débite le compte de l'entreprise et lui retourne l'effet.
+
+## Affacturage (Service Public Entreprendre F37403 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F37403
+https://bpifrance-creation.fr/encyclopedie/financements/credits-a-court-terme/laffacturage-renforcer-tresorerie-lentreprise
+Vérifié le 2026-12-17 (F37403 « vérifiée le 12 septembre 2023 » ; page Bpifrance sans date lue).
+
+- F37403 : réservé aux factures entre professionnels ; le factor (agréé société de financement) se fait payer directement par les clients ; pour les factures qu'il a validées, il est subrogé et ne peut pas se retourner contre l'entreprise en cas d'impayé ; factures non validées = simple mandat. Fonds sous 24 à 48 h ; assurance-crédit et/ou fonds de garantie. Aucun taux de commission indiqué.
+- Bpifrance : factures transmises au fil de l'émission avec un bordereau récapitulatif ; coût = taux d'intérêt souvent basé sur l'Euribor 3 mois + commission d'affacturage (gestion des créances) + frais annexes + participation au fonds de garantie ; offres TPE souvent au forfait ; factures certaines, liquides, exigibles, pas les demandes d'acompte ; réservé au B to B.
+
+## BFR, variation du BFR et CAF (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement-bfr
+https://bpifrance-creation.fr/encyclopedie/etapes-creation-dune-entreprise/previsions-financieres/plan-financement-a-3-ans-projet
+https://bpifrance-creation.fr/capacite-dautofinancement
+Vérifié le 2026-12-17.
+
+- BFR = stocks moyens + encours moyen créances clients − encours moyen dettes fournisseurs (« décalage de trésorerie issu de l'activité courante ») ; délais clients en jours de CA TTC ; un BFR en hausse sans lien avec la croissance est un « mauvais signal ».
+- Plan de financement à 3 ans : l'augmentation du BFR due à la hausse d'activité figure dans les besoins (années 2 et 3) ; CAF simple pour une entreprise en création = bénéfices après impôts + dotations aux amortissements ; en entreprise individuelle, les prélèvements de l'exploitant ne sont pas déduits de la CAF et s'inscrivent dans les besoins.
+- Page CAF : ressources financières générées par l'activité au cours d'un exercice ; sert à financer les investissements, rembourser les emprunts ou renforcer la trésorerie. Pas de formule sur cette page.
+
+## Rémunération du dirigeant sans bénéfice (Service Public F36065, Bpifrance Création)
+
+https://www.service-public.gouv.fr/entreprendre/vosdroits/F36065
+https://bpifrance-creation.fr/moment-de-vie/comment-me-remunerer-tant-que-dirigeant-dentreprise
+https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-seul/sasu-societe-actions-simplifiee-unipersonnelle
+Vérifié le 2026-12-17.
+
+- F36065 : rémunération du mandat = charge d'exploitation déductible si travail effectif et non excessive ; mise en garde du gérant majoritaire contre l'abus de majorité ; possible de prévoir que le dirigeant ne percevra pas de rémunération. La page ne traite pas explicitement de la rémunération versée sans bénéfice. Attention : ne vaut que pour une société à l'IS (EURL à l'IR exclue).
+- Bpifrance « me rémunérer » : dividendes seulement si bénéfices ; rémunération trop élevée = possible acte anormal de gestion ; sans rémunération, l'assimilé salarié n'a aucune cotisation ; TNS tenu à des cotisations minimales même sans revenu, sauf micro-entrepreneurs.
+- Fiche SASU : un associé qui ne perçoit que des dividendes, sans salaire, n'a pas de protection sociale.
+
+## Crédit à la consommation : réforme du 20 novembre 2026 (Service Public F2438 et dossier N96)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2438
+https://www.service-public.gouv.fr/particuliers/vosdroits/N96?id=8127
+Vérifié le 2026-12-17 (pages « en cours de mise à jour »).
+
+- F2438 : facilité de paiement de moins de 3 mois (gratuite ou payante, sans obligation formelle) ; crédit gratuit au-delà de 3 mois (offre écrite, 15 jours pour signer, rétractation 14 jours, vérification de solvabilité).
+- Une réforme est entrée en vigueur le 20 novembre 2026 pour les offres émises à compter de cette date : extension du champ du crédit à la consommation aux mini-crédits, paiements fractionnés et crédits de moins de 3 mois. Le détail n'est pas publié sur ces pages : ne pas écrire sur le paiement en plusieurs fois proposé par un artisan sans source à jour.
+
+## Intérêt légal : taux majoré et point de départ (Service Public A15398 et F20688)
+
+https://www.service-public.gouv.fr/particuliers/actualites/A15398?lang=fr
+https://www.service-public.gouv.fr/particuliers/vosdroits/F20688
+Vérifié le 2026-12-17.
+
+- F20688 : le taux majoré (+ 5 points) s'applique quand une somme fixée par jugement n'est pas payée dans les 2 mois suivant la date où le jugement est applicable. Ne pas l'appliquer à une simple facture impayée.
+- Point de départ des intérêts au taux légal pour une facture adressée à un particulier : toujours pas lu sur une page officielle (Légifrance en 403, economie.gouv.fr en 403 le 2026-12-17).

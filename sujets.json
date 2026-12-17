@@ -1145,11 +1145,11 @@
       "intention": "info",
       "angle": "Pas d'indemnité de 40 € ni de pénalités du Code de commerce (F31808, F23211) ; intérêt au taux légal du créancier PROFESSIONNEL (2,75 % au 2e semestre 2026, A15398), pas 6,84 % qui vise un créancier particulier. Ce qui marche mieux : acompte et échéancier.",
       "priorite": 136,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
       "faits": "page officielle à ouvrir",
-      "note": "Reporté le 2026-12-16 : le point de départ des intérêts (mise en demeure, art. 1231-6 du Code civil) n'a pu être lu sur aucune page officielle ouverte (Légifrance en 403). Rouvrir Légifrance avant d'écrire."
+      "note": "Reporté à nouveau le 2026-12-17 : Légifrance (art. 1231-6 du Code civil) et economie.gouv.fr en 403 ; A15398, F20688 et F38586 ne donnent pas le point de départ des intérêts pour une facture à un particulier. Le taux majoré (+5 points) ne vise que les sommes fixées par jugement (F20688). Repasser en question quand Légifrance sera accessible."
     },
     {
       "slug": "facture-impayee-prescription",
@@ -1332,10 +1332,11 @@
       "intention": "howto",
       "angle": "Échéancier écrit, acomptes successifs, crédit à la consommation via un organisme (règles à sourcer) ; effet sur la trésorerie de l'artisan selon la formule.",
       "priorite": 139,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Délais de paiement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-17 : réforme du crédit à la consommation entrée en vigueur le 20/11/2026 (extension aux paiements fractionnés et crédits de moins de 3 mois, Service Public N96 et F2438) ; pages officielles « en cours de mise à jour », règles exactes pour un échéancier proposé par l'artisan non publiées. Reprendre quand F2438 sera à jour."
     },
     {
       "slug": "acompte-ou-arrhes",
@@ -1370,10 +1371,11 @@
       "intention": "info",
       "angle": "Préavis légal pour un concours à durée indéterminée (Code monétaire et financier, à sourcer), exceptions, que faire pendant le préavis : plan sur 60 jours.",
       "priorite": 140,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-17 : même intention que facilite-de-caisse-decouvert-ou-pret, qui donne déjà le préavis de 60 jours et la motivation obligatoire (section découvert autorisé) et la FAQ « Que se passe-t-il si la banque met fin au découvert ? ». À traiter plutôt dans le sujet a_faire gerer-decouvert-bancaire-professionnel."
     },
     {
       "slug": "compte-bancaire-professionnel-obligatoire",
@@ -1407,10 +1409,11 @@
       "intention": "info",
       "angle": "Mobiliser une créance auprès de sa banque, bordereau, notification ou non au client, coût ; comparé à l'affacturage en tableau.",
       "priorite": 141,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Affacturage et alternatives",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-17"
     },
     {
       "slug": "lettre-de-change-releve-lcr",
@@ -1468,10 +1471,11 @@
       "intention": "info",
       "angle": "Pas de règle officielle : le dire. Méthode : le point bas des 13 prochaines semaines plus une marge ; exemple d'un commerce saisonnier contre un artisan régulier.",
       "priorite": 142,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Prévision et point bas",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-17 : même intention que gestion-de-tresorerie-tpe (section « Le seuil de sécurité, le matelas qui absorbe l'imprévu » et FAQ « Comment fixer son seuil de sécurité de trésorerie ? ») et prevision-tresorerie-tpe (FAQ « Quel seuil de sécurité de trésorerie viser ? »). Les deux articles donnent des repères différents (deux semaines à trois mois, un mois) : à harmoniser en mise à jour plutôt qu'une nouvelle page."
     },
     {
       "slug": "salaire-micro-entreprise",
@@ -1519,10 +1523,11 @@
       "intention": "info",
       "angle": "Société : oui, c'est une charge, mais la trésorerie doit suivre ; EI : prélèvements qui creusent le compte ; signaux d'alerte.",
       "priorite": 143,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rémunération du dirigeant",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Rédigé le 2026-12-17 puis écarté : 2e relecture À CORRIGER (8/10, mineur). À reprendre : F36065 ne vise pas le gérant majoritaire pour l'abus de majorité (c'est le vote qui ne doit pas en constituer un) ; « sans protection sociale » pour un président non rémunéré non sourcé (la fiche SASU ne parle que de l'associé payé en dividendes) ; Bpifrance : ne pas se rémunérer « n'est envisageable que si » le dirigeant a d'autres revenus ; sections EI et gérant majoritaire trop proches de remuneration-dirigeant-tpe-tresorerie ; préciser société à l'IS (EURL à l'IR exclue). Faits dans faits-verifies.md (2026-12-17)."
     },
     {
       "slug": "compte-courant-associe-apport",
@@ -1543,10 +1548,11 @@
       "intention": "howto",
       "angle": "Formule d'une année sur l'autre, signe positif ou négatif, exemple d'une entreprise qui grandit et manque de cash ; renvoi vers le calcul du BFR existant sans le répéter.",
       "priorite": 144,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Notions clés",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Rédigé le 2026-12-17 puis écarté : 2e relecture À CORRIGER (8/10). À reprendre : Bpifrance raisonne en stocks et encours moyens (pas en soldes de clôture) ; dire si le bénéfice est après impôt pour la CAF ; « tout le bénéfice avalé par le BFR » faux (c'est bénéfice + amortissements) ; FAQ sur un « pic de BFR caché » incohérente avec l'exemple ; rester sous 1 600 mots. Exemple torréfacteur et décomposition croissance/dérive à garder."
     },
     {
       "slug": "benefice-mais-pas-de-tresorerie",
@@ -1579,10 +1585,11 @@
       "intention": "howto",
       "angle": "Formule simplifiée, exemple d'artisan, ce que la CAF permet de rembourser ; différence avec la trésorerie.",
       "priorite": 146,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Tableau de bord du dirigeant",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-17"
     },
     {
       "slug": "ebe-artisan-calcul",
