@@ -685,10 +685,11 @@
       "intention": "info",
       "angle": "Échafaudage, matériaux et météo : le coût d'un chantier de toiture qui s'arrête trois semaines. Marge prévue contre marge réelle, dossiers d'assurance après tempête payés tard.",
       "priorite": 16,
-      "statut": "a_faire",
+      "statut": "publie",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md.",
+      "publie_le": "2026-12-18"
     },
     {
       "slug": "rentabilite-boulangerie",
