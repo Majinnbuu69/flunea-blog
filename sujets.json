@@ -1574,10 +1574,11 @@
       "intention": "howto",
       "angle": "Méthode en 20 minutes, ce qu'on pointe, écarts typiques ; distinct de suivi-tresorerie-hebdomadaire (ici le pointage, pas la prévision).",
       "priorite": 145,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Suivi hebdomadaire",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-18 (2e relecture À CORRIGER, 7/10) : contresens sur F35991 (une cave en micro ne peut pas se dispenser du compte dédié) et paragraphe Flunea ambigu (il part du solde bancaire et ne pointe pas les pièces : les chèques non débités doivent être saisis)."
     },
     {
       "slug": "capacite-autofinancement-calcul",
@@ -1599,10 +1600,11 @@
       "intention": "howto",
       "angle": "Formule depuis le compte de résultat, exemple chiffré, pourquoi le banquier le regarde, EBE positif et compte vide.",
       "priorite": 147,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rentabilité et charges",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-18"
     },
     {
       "slug": "taux-horaire-artisan-calcul",
@@ -1611,10 +1613,11 @@
       "intention": "howto",
       "angle": "Heures vraiment facturables, charges à couvrir, rémunération visée : exemple pas à pas ; distinct de prix-chantier-marge-artisan (devis).",
       "priorite": 148,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Prix et marge",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-18"
     },
     {
       "slug": "coefficient-de-vente-calcul",
@@ -1659,10 +1662,11 @@
       "intention": "info",
       "angle": "Plafonds du régime micro (à sourcer, distincts des seuils de TVA), sortie du régime après deux ans, ce que ça change pour les cotisations et la trésorerie.",
       "priorite": 149,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-18 (2e relecture À CORRIGER, 6/10) : le seuil 2025 était de 77 700 € (services) selon F32353, pas 83 600 € ; exemple et tableau des deux années à refaire avec le bon seuil, ajouter le solde CA12 de mai 2027. Recoupe aussi la FAQ de tresorerie-auto-entrepreneur."
     },
     {
       "slug": "micro-entreprise-deduire-frais",
@@ -1722,10 +1726,11 @@
       "intention": "compare",
       "angle": "Tableau crédit-bail, location financière, crédit classique, comptant ; effet sur le solde mois par mois. Ne pas recouper vehicule-utilitaire-achat-ou-location-artisan (véhicule) ni investir-sans-assecher-tresorerie.",
       "priorite": 150,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Investir",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-18 (2e relecture À CORRIGER, 8/10) : ouverture trop affirmative (« souvent plus cher », la source dit « peut être supérieur »), loyer d'avance et dépôt de garantie absents du scénario crédit-bail, « tribunal de commerce » au lieu de « tribunal compétent ». Location financière sans source officielle."
     },
     {
       "slug": "amortissement-effet-tresorerie",

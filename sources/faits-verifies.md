@@ -1005,3 +1005,42 @@ Vérifié le 2026-12-17.
 
 - F20688 : le taux majoré (+ 5 points) s'applique quand une somme fixée par jugement n'est pas payée dans les 2 mois suivant la date où le jugement est applicable. Ne pas l'appliquer à une simple facture impayée.
 - Point de départ des intérêts au taux légal pour une facture adressée à un particulier : toujours pas lu sur une page officielle (Légifrance en 403, economie.gouv.fr en 403 le 2026-12-17).
+
+## Dépassement des seuils du micro-entrepreneur (Service Public Entreprendre, F32353)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F32353
+Vérifié le 2026-12-18 (page « vérifiée le 21 février 2026 »).
+
+- Seuils 2026 (appréciés sur les chiffres d'affaires 2024 et 2025) : 203 100 € (commerce, hébergement hors meublés), 83 600 € (services BIC, meublés de longue durée, meublés de tourisme classés, BNC), 15 000 € (meublés de tourisme non classés).
+- ATTENTION (relecture du 2026-12-18) : selon F32353, le seuil applicable à l'année 2025 était de 77 700 € (services) et 188 700 € (vente) ; 83 600 € / 203 100 € ne valent qu'à partir de 2026. Pour juger un dépassement de 2025, comparer au seuil de 2025, pas au plafond 2026-2028. Le « périmé » de la fiche versement libératoire ne vaut que pour les années à venir.
+- Un dépassement au cours d'une seule année (N-1 ou N-2) ne fait pas sortir du régime micro-fiscal ; sortie seulement après 2 années consécutives de dépassement, au 1er janvier de l'année suivante.
+- Régime micro automatique l'année de création (N) et en N+1 ; seuil de l'année de création proratisé : seuil × jours d'existence ÷ 365.
+- En sortant du micro-fiscal, on ne bénéficie plus du micro-social : régime social de l'entrepreneur individuel. La page ne traite pas de la franchise de TVA ni du retour au micro après une sortie par dépassement.
+
+## Excédent brut d'exploitation et soldes intermédiaires de gestion (Bpifrance Création)
+
+https://bpifrance-creation.fr/excedent-brut-dexploitation
+https://bpifrance-creation.fr/encyclopedie/gerer-piloter-lentreprise/piloter-gerer-son-entreprise/comprendre-calculer-soldes
+https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/compte-resultat-dun-projet
+Vérifié le 2026-12-18 (fiche SIG publiée en février 2026).
+
+- EBE : richesse dégagée par l'exploitation avant amortissements, provisions, produits et charges financiers et impôts ; indépendant de la politique de financement, des investissements et de la fiscalité.
+- Formules : marge commerciale = ventes nettes de marchandises − coût d'achat des marchandises vendues ; production = production vendue ± production stockée + production immobilisée ; valeur ajoutée = marge commerciale + production − consommations en provenance de tiers ; EBE = valeur ajoutée + subventions d'exploitation − impôts, taxes et versements assimilés − charges de personnel.
+- EBE négatif = « insuffisance brute d'exploitation » ; les SIG sont examinés « systématiquement » par les banques dans les demandes de financement ; EBE = indicateur privilégié de comparaison entre entreprises.
+- Compte de résultat prévisionnel : la CAF peut se calculer à partir de l'EBE (méthode soustractive) ; c'est un « excédent monétaire théorique » dont la disponibilité dépend des délais d'encaissement et de paiement.
+
+## Crédit-bail mobilier (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/financements/divers/credit-bail-mobilier
+Vérifié le 2026-12-18 (page publiée en février 2025).
+
+- Contrat de location entre l'entreprise (crédit-preneur) et une société spécialisée (bailleur, souvent banque ou filiale de constructeur), propriétaire du bien pendant le contrat ; durée généralement de 3 à 7 ans ; en fin de contrat : restitution, renouvellement ou rachat au prix convenu (tenant compte des loyers versés).
+- Financement possible à 100 % sans apport (un dépôt de garantie et un loyer d'avance peuvent être demandés), alors que les prêts bancaires sont souvent limités à 70 % du prix HT ; loyers déductibles du bénéfice imposable (déduction pas forcément plus importante qu'avec un achat, mais plus rapide) ; bien hors bilan, engagements en annexe ; contrats publiés au greffe du « tribunal compétent » (la page ne dit pas « de commerce »).
+- Coût pouvant dépasser celui d'un prêt bancaire ; mieux adapté au matériel standard. La location longue durée ne laisse pas la possibilité d'acquérir le bien. La « location financière » n'est pas décrite sur cette page.
+
+## Durée légale du travail (Service Public, F1911)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F1911
+Vérifié le 2026-12-18 (page « vérifiée le 25 septembre 2025 »).
+
+- Durée légale d'un salarié à temps complet : 35 heures par semaine ; durée annuelle de référence : 1 607 heures. Des dispositions conventionnelles peuvent prévoir une durée différente.
