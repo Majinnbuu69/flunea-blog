@@ -1044,3 +1044,61 @@ https://www.service-public.gouv.fr/particuliers/vosdroits/F1911
 Vérifié le 2026-12-18 (page « vérifiée le 25 septembre 2025 »).
 
 - Durée légale d'un salarié à temps complet : 35 heures par semaine ; durée annuelle de référence : 1 607 heures. Des dispositions conventionnelles peuvent prévoir une durée différente.
+
+## Résiliation du bail commercial pour loyers impayés (Service Public Entreprendre, F31707)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31707
+Vérifié le 2026-12-19 (page « vérifiée le 28 mai 2026 »).
+
+- Clause résolutoire : le bailleur y recourt en général en cas de retard ou de défaut de paiement des loyers. Il fait délivrer par commissaire de justice un commandement qui mentionne les griefs, une injonction de cesser le manquement et un délai d'un mois. Si le locataire s'exécute, le bail n'est pas résilié ; sinon la résiliation est automatique un mois après le commandement (Code de commerce, art. L145-41).
+- Le locataire peut demander en justice des délais de paiement pour éviter la résiliation. Depuis le 28 mai 2026, le juge tient compte de sa capacité à régler la dette dans les délais demandés et de la reprise du paiement du loyer courant avant la première audience. Pour un commandement de payer des loyers, délais limités à 2 ans (Code civil, art. 1343-5).
+- La page ne parle pas de suspension de la clause résolutoire.
+
+## Médiation du crédit aux entreprises (Banque de France)
+
+https://www.banque-france.fr/fr/a-votre-service/entreprises/mediation-credit
+Vérifié le 2026-12-19 (page « mise à jour le 24 septembre 2026 »).
+
+- Service gratuit et confidentiel, ouvert à toute entreprise de toute taille et de tout secteur, pour des difficultés de financement avec banques, assureurs-crédit, factors ou crédit-bailleurs. 105 médiateurs territoriaux.
+- Non éligibles : particuliers, refus de financement sans lien avec une activité professionnelle, créateurs non immatriculés au registre du commerce, repreneurs en projet sans refus de financement, certaines SCI, établissements de crédit et compagnies d'assurance.
+- Saisine uniquement en ligne (portail de la Médiation, dossier en cinq volets). Admission ou refus sous 48 heures ; dossier complétable pendant 10 jours, sinon annulé ; les banques ont cinq jours ouvrés pour revoir leur position, prolongeables pour une concertation avec les garants. Aucune statistique de réussite sur la page.
+
+## Recourir à un prêt bancaire (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/financements/lemprunt/recourir-a-pret-bancaire-financer-son-projet-creation
+Vérifié le 2026-12-19.
+
+- En cas de refus : le voir comme une phase de réflexion supplémentaire ; la banque doit normalement motiver son refus ; se rapprocher d'un organisme d'accompagnement ; possibilité de saisir la Médiation du crédit ; autres pistes : financement participatif, microcrédit professionnel.
+- Le banquier regarde la capacité des dirigeants à gérer l'affaire et celle de l'entreprise à rembourser ; il attend un plan de trésorerie montrant que l'activité couvrira les mensualités et des hypothèses appuyées (devis, engagements de commande).
+- Apport habituellement demandé : environ 30 % du besoin ; absence totale de fonds propres jugée rédhibitoire. Caution personnelle généralement exigée ; nantissement demandé. La page ne cite aucune garantie Bpifrance ni quotité.
+
+## Prescription d'une facture impayée (Service Public Entreprendre F38432, Service Public F19134)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38432
+Vérifié le 2026-12-19 (page « vérifiée le 17 décembre 2026 »).
+
+- Il n'est pas possible d'agir en justice pour récupérer un impayé au-delà du délai de prescription : 5 ans entre commerçants ou entre commerçants et non-commerçants (Code de commerce, L110-4) ; 2 ans entre un professionnel (activité commerciale, artisanale ou libérale) et un particulier (Code de la consommation, L218-2). La page ne précise ni le point de départ ni les causes d'interruption.
+- F19134 (https://www.service-public.gouv.fr/particuliers/vosdroits/F19134, vérifiée le 18 novembre 2026) : le délai de prescription est suspendu en cas de recours à la médiation ou à la conciliation.
+
+## Interruption de la prescription : règles de droit commun (BOFiP BOI-REC-EVTS-30-20)
+
+https://bofip.impots.gouv.fr/bofip/3669-PGP.html/identifiant=BOI-REC-EVTS-30-20-20200819
+Vérifié le 2026-12-19. (Légifrance répondait 403 ce jour-là.)
+
+- Cite le Code civil, présenté comme droit commun : art. 2240, la reconnaissance par le débiteur du droit de son créancier interrompt la prescription (expresse ou tacite, acte où le débiteur se réfère clairement à la créance) ; art. 2241, la demande en justice, même en référé, interrompt la prescription ; art. 2242-2243, effet jusqu'à l'extinction de l'instance, non avenue en cas de désistement ou de péremption ; une mesure conservatoire interrompt aussi.
+- L'interruption efface le délai écoulé et fait courir un nouveau délai de même nature et de même durée. Le versement d'un acompte interrompt la prescription (reconnaissance de dette).
+
+## Exigibilité de la TVA (Service Public Entreprendre, F31412)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31412
+Vérifié le 2026-12-19 (page « vérifiée le 25 septembre 2026 »).
+
+- Prestations de services et travaux immobiliers : TVA exigible à l'encaissement du prix ou d'un acompte ; fait générateur : achèvement de la prestation. Option possible pour la TVA sur les débits, pour l'ensemble des opérations, sur demande écrite au service des impôts.
+- Les factures émises avant le fait générateur d'une vente de bien ou de service sont considérées comme des acomptes.
+
+## Cotisations des artisans et commerçants : périodicité (Service Public Entreprendre, F33351) — complément
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F33351
+Vérifié le 2026-12-19 (page « vérifiée le 08 octobre 2026 »).
+
+- Option trimestrielle demandée en cours d'année : elle s'applique à la première échéance trimestrielle située au moins 30 jours après la demande. CFP versée en une fois en novembre : 120 € pour un commerçant, 139 € pour un artisan.

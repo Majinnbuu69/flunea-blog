@@ -828,10 +828,11 @@
       "intention": "info",
       "angle": "Indépendant au réel : prélèvement mensuel ou trimestriel, comment changer, effet sur le lissage du compte (tableau mensuel contre trimestriel).",
       "priorite": 153,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-19 : 2e relecture « À CORRIGER » (8/10). À reprendre : FAQ « entre le 5 et le 20 » au lieu de « le 5 ou le 20 » ; F33351 ambiguë sur ce qui ne change qu'une fois par an (jour ou périodicité) ; phrase illogique sur le « délai » de changement. Faits dans faits-verifies.md (F33351, 2026-12-19)."
     },
     {
       "slug": "regularisation-urssaf-independant",
@@ -969,10 +970,11 @@
       "intention": "info",
       "angle": "Exigibilité à l'encaissement de l'acompte pour les prestations, à la livraison pour les biens (à sourcer) ; conséquence : la TVA d'un acompte de chantier part au trimestre de l'encaissement.",
       "priorite": 155,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Intention déjà couverte par l'article facture-acompte-obligatoire (section « TVA sur acompte : biens ou services » et FAQ « Faut-il facturer la TVA sur un acompte ? »), écarté le 2026-12-19."
     },
     {
       "slug": "tva-encaissements-ou-debits",
@@ -1159,10 +1161,11 @@
       "intention": "info",
       "angle": "Délais de prescription entre professionnels et envers un particulier (à sourcer), ce qui interrompt la prescription ; pourquoi attendre coûte quand même.",
       "priorite": 158,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-19 : 2e relecture « À CORRIGER » (8/10). À reprendre : Bpifrance Création compte les 5 ans à partir de l'échéance de la facture (ne pas écrire que le point de départ n'est précisé nulle part) ; l'effet d'un acompte sur une facture privée n'est sourcé que par la doctrine fiscale, rester prudent partout, y compris dans le premier paragraphe. Faits dans faits-verifies.md (F38432, F19134, BOFiP, 2026-12-19)."
     },
     {
       "slug": "injonction-de-payer-cout-delai",
@@ -1259,10 +1262,11 @@
       "intention": "howto",
       "angle": "Principe, pourcentage d'avancement, retenue de garantie déduite, rythme mensuel ; exemple d'un chantier de 40 000 € facturé en 4 situations contre une facture finale.",
       "priorite": 156,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-19 : 2e relecture « À CORRIGER » (8/10). À reprendre : le tableau de trésorerie encaisse du TTC sans compter la TVA à reverser (7 600 €), à chiffrer ; rappel L441-10 trop proche d'autres articles ; rester sous 1 600 mots. Faits F31412 dans faits-verifies.md (2026-12-19)."
     },
     {
       "slug": "artisan-augmenter-devis-signe",
@@ -1435,10 +1439,11 @@
       "intention": "howto",
       "angle": "Demander les raisons, médiation du crédit (Banque de France, à sourcer), autres banques, Bpifrance ; dossier à retravailler.",
       "priorite": 157,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-19 : 2e relecture « À CORRIGER » (8/10). À reprendre : l'apport d'environ 30 % de Bpifrance Création vise un projet de création, à préciser ; le tableau doit montrer les mois creux de l'été annoncés dans la scène. Faits Médiation du crédit et Bpifrance dans faits-verifies.md (2026-12-19)."
     },
     {
       "slug": "garantie-bpifrance-pret-tpe",
@@ -1800,10 +1805,11 @@
       "intention": "howto",
       "angle": "Parler au bailleur avant, échéancier écrit, clause résolutoire et commandement (à sourcer) ; plan de trésorerie à montrer au bailleur.",
       "priorite": 151,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Fournisseurs",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-19"
     },
     {
       "slug": "taxes-vehicules-societe-2027",
