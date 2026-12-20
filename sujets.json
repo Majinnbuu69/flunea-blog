@@ -1238,10 +1238,11 @@
       "intention": "info",
       "angle": "Durées comptable et fiscale (à sourcer), relevés bancaires inclus, format papier ou numérique ; tableau par type de document.",
       "priorite": 159,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-20"
     },
     {
       "slug": "paiement-especes-limite-professionnel",
@@ -1389,10 +1390,11 @@
       "intention": "info",
       "angle": "Société oui ; micro-entrepreneur : compte dédié sous conditions (à sourcer) ; pourquoi séparer les comptes rend la trésorerie lisible.",
       "priorite": 161,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-20"
     },
     {
       "slug": "pret-de-tresorerie-tpe",
@@ -1427,10 +1429,11 @@
       "intention": "info",
       "angle": "Fonctionnement, LCR acceptée ou non, escompte possible, impayé ; pour qui c'est utile (BTP, négoce).",
       "priorite": 160,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Délais de paiement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-20 : aucune page officielle ouverte ne décrit le fonctionnement de la LCR (relevé, accord du client, rejet) ; seule la définition de la lettre de change (bpifrance-creation.fr/lettre-change) et l'escompte (Bpifrance, crédits à court terme) sont sourcés. Recouvre en partie l'article cession-dailly. À reprendre si une page Banque de France ou economie.gouv.fr est trouvée."
     },
     {
       "slug": "banque-refuse-pret-professionnel",
@@ -1542,10 +1545,11 @@
       "intention": "howto",
       "angle": "Avance du dirigeant, convention, remboursement, rémunération éventuelle (à sourcer) ; alternative à un prêt pour passer un creux.",
       "priorite": 162,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rémunération du dirigeant",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-20"
     },
     {
       "slug": "calcul-variation-bfr",
@@ -1567,10 +1571,11 @@
       "intention": "info",
       "angle": "Les 5 écarts entre résultat et compte (délais clients, stock, remboursement d'emprunt, TVA, investissement) avec un exemple chiffré qui réconcilie les deux.",
       "priorite": 163,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Notions clés",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-20 : article rédigé, refusé en 2e relecture (À CORRIGER, 8/10). L'exemple d'acompte de 30 % sur une commande de 25 000 € oubliait la TVA exigible dès l'encaissement de l'acompte pour une vente de biens (F31412) : point bas annoncé à 0 € au lieu d'environ −1 250 €. Le reste (réconciliation résultat/trésorerie, sources Bpifrance) était validé : à réécrire en raisonnant en HT/TTC sur l'acompte."
     },
     {
       "slug": "rapprochement-bancaire-chaque-semaine",
@@ -1655,10 +1660,11 @@
       "intention": "info",
       "angle": "Durées à sourcer, à fusionner avec duree-conservation-factures-entreprise si le contenu est trop proche (alors passer ce sujet en a_revoir).",
       "priorite": 174,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Notions clés",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-20 : couvert par l'article duree-conservation-factures-entreprise (relevés bancaires : 5 ans selon F10029, section et FAQ dédiées). Ne pas écrire de doublon."
     },
     {
       "slug": "depassement-plafond-auto-entrepreneur",

@@ -1102,3 +1102,58 @@ https://entreprendre.service-public.gouv.fr/vosdroits/F33351
 Vérifié le 2026-12-19 (page « vérifiée le 08 octobre 2026 »).
 
 - Option trimestrielle demandée en cours d'année : elle s'applique à la première échéance trimestrielle située au moins 30 jours après la demande. CFP versée en une fois en novembre : 120 € pour un commerçant, 139 € pour un artisan.
+
+## Durée de conservation des documents de l'entreprise (Service Public Entreprendre, F10029)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F10029
+Vérifié le 2026-12-20 (page « vérifiée le 01 juillet 2024 »).
+
+- Pièces justificatives (bons de commande, de livraison, de réception, factures clients et fournisseurs) et livres comptables (journal, grand livre, inventaire) : 10 ans à partir de la clôture de l'exercice (Code de commerce, L123-22).
+- Documents fiscaux : 6 ans, à compter de la dernière opération mentionnée sur les livres ou registres ou de la date d'établissement des documents (LPF, L102 B) ; 10 ans en cas d'activité occulte.
+- Documents bancaires (talons de chèque, relevés) : 5 ans, sans point de départ indiqué. Contrats et correspondance commerciale : 5 ans. Double des bulletins de paie : 5 ans ; version électronique disponible 50 ans ou jusqu'aux 75 ans du salarié.
+
+## Conservation et numérisation des factures (BOFiP, BOI-CF-COM-10-10-30)
+
+https://bofip.impots.gouv.fr/bofip/645-PGP.html/identifiant=BOI-CF-COM-10-10-30-20250903
+Vérifié le 2026-12-20 (version en vigueur depuis le 03/09/2025).
+
+- Délai de six ans à compter de la date de la dernière opération mentionnée sur les livres ou registres. Documents établis ou reçus sous forme informatique : conservés sur support informatique ; documents papier : support papier ou informatique.
+- Factures papier numérisables « à tout moment » selon l'article A. 102 B-2 du LPF : copie conforme à l'original en image et en contenu, fichier horodaté ; la page ne traite pas explicitement de la destruction des originaux.
+- Factures papier stockées sur le territoire français ; pour une facture électronique, le défaut de conservation de l'original peut entraîner la remise en cause des déductions de TVA.
+
+## Compte bancaire : société et entrepreneur individuel (Service Public Entreprendre, F37369 et F37368)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F37369
+https://entreprendre.service-public.gouv.fr/vosdroits/F37368
+Vérifié le 2026-12-20 (F37369 « vérifiée le 27 mai 2026 », F37368 « vérifiée le 28 mai 2026 »).
+
+- F37369 : toute société ayant un capital social doit disposer d'un compte bancaire professionnel ; dépôt du capital sur un compte au nom de la « société en formation », attestation de dépôt des fonds jointe à l'immatriculation. Après immatriculation, « la loi n'impose pas de conserver un compte bancaire professionnel » (conservation recommandée).
+- F37369 : en cas de refus, la banque remet une attestation ou lettre de refus permettant de saisir la Banque de France (droit au compte). À partir du 26 mai 2027, relevé annuel des frais envoyé en janvier aux entreprises de moins de 10 salariés et de moins de 2 M€ de chiffre d'affaires ou de total de bilan.
+- F37368 : EI au réel sans obligation de compte dédié, sauf activité commerciale ; le compte dédié porte la mention « entrepreneur individuel » ou « EI » ; il peut s'agir d'un compte personnel réservé à l'activité ; compte professionnel généralement plus cher.
+
+## Compte courant d'associé (Service Public Entreprendre F32966 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F32966
+https://bpifrance-creation.fr/encyclopedie/financements/financement-fonds-propres/comptes-courants-dassocies
+Vérifié le 2026-12-20 (F32966 « vérifiée le 16 octobre 2026 » ; page Bpifrance publiée en janvier 2026).
+
+- Le compte courant d'associé s'analyse en un prêt à la société ; modalités fixées par les statuts ou une convention. Peuvent prêter : associés personnes physiques quel que soit leur nombre de parts, dirigeants, sociétés commerciales dont les comptes sont certifiés. N'existe pas en entreprise individuelle.
+- Sans précision, remboursable à tout moment ; la société ne peut pas refuser même en difficulté, mais peut obtenir des délais de paiement limités à 2 ans. Blocage par convention ou décision unanime de l'assemblée. Après ouverture d'une procédure collective, plus aucun remboursement ; l'associé déclare sa créance.
+- Intérêts facultatifs pour une personne physique (avance gratuite d'une personne morale = risque d'acte anormal de gestion) ; déductibles si capital entièrement libéré et dans la limite du taux de référence : 4,45 % pour un exercice de 12 mois clos du 30/11 au 30/12/2026, 4,55 % pour une clôture du 31/12/2025 au 30/01/2026. Intérêts imposés chez l'associé au PFU de 31,4 % ou au barème.
+- Compte courant débiteur interdit aux gérants et associés personnes physiques de SARL, administrateurs et directeurs généraux de SA et SAS.
+- Bpifrance : comptes bloqués ou avec cession d'antériorité considérés par les banques comme quasi-fonds propres ; facilite l'obtention d'un prêt (ratio d'endettement) ; enregistrement au compte 4551 (compte bloqué : 1681) ; augmentation de capital « plus longue et entraînant des frais ».
+
+## Résultat et trésorerie (Bpifrance Création, compte de résultat prévisionnel et plan de financement) et exigibilité de la TVA sur les biens (F31412)
+
+https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/compte-resultat-dun-projet
+https://bpifrance-creation.fr/encyclopedie/etapes-creation-dune-entreprise/previsions-financieres/plan-financement-a-3-ans-projet
+https://entreprendre.service-public.gouv.fr/vosdroits/F31412
+Vérifié le 2026-12-20.
+
+- L'amortissement est reporté dans les charges « même si ce n'est pas une vraie dépense » ; montants du compte de résultat hors taxes.
+- Plan de financement : seul le capital remboursé des emprunts figure dans les besoins ; les intérêts sont imputés au compte de résultat.
+- F31412 : pour une livraison de biens, la TVA devient exigible une fois les biens livrés ; pour les prestations de services, à l'encaissement.
+
+## Lettre de change relevé : pas de source officielle sur le fonctionnement (vérifié le 2026-12-20)
+
+- Bpifrance Création (https://bpifrance-creation.fr/lettre-change) ne donne que la définition de la lettre de change (tireur, tiré, date déterminée ; instrument de paiement et de crédit), rien sur la LCR. Aucune page Banque de France ou economie.gouv.fr décrivant le relevé et l'accord du client n'a été trouvée.
