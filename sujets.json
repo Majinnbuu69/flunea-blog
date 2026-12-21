@@ -697,7 +697,8 @@
       "intention": "info",
       "angle": "Ventes encaissées chaque jour mais grosses sorties groupées (farine, énergie, salaires, emprunt). Marge par famille de produits (pain, pâtisserie, snacking), invendus, effet d'une hausse de l'énergie sur le solde.",
       "priorite": 17,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-21",
       "rubrique": "Par métier",
       "sous_rubrique": "Commerce",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
