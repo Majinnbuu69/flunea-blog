@@ -1157,3 +1157,40 @@ Vérifié le 2026-12-20.
 ## Lettre de change relevé : pas de source officielle sur le fonctionnement (vérifié le 2026-12-20)
 
 - Bpifrance Création (https://bpifrance-creation.fr/lettre-change) ne donne que la définition de la lettre de change (tireur, tiré, date déterminée ; instrument de paiement et de crédit), rien sur la LCR. Aucune page Banque de France ou economie.gouv.fr décrivant le relevé et l'accord du client n'a été trouvée.
+
+## Réévaluation des cotisations sur revenu estimé et modulation (Service Public Entreprendre, F38656)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38656
+Vérifié le 2026-12-21 (page « vérifiée le 21 septembre 2026 »).
+
+- Entrepreneurs au régime réel, quelle que soit leur activité : nouveau calcul sur la base d'un revenu estimé de l'année en cours, demandé par la messagerie de l'espace en ligne urssaf.fr ; avis d'appel rectificatif envoyé dans les 15 jours qui suivent la demande.
+- Modulation : réservée aux entrepreneurs individuels exerçant une activité artisanale, commerciale ou libérale non réglementée, en France métropolitaine depuis au moins 2 ans ; adhésion au service de modulation depuis l'espace en ligne, puis déclaration du revenu du mois en cours ; sans nouvelle déclaration, le dernier revenu déclaré continue de s'appliquer.
+- Montants provisionnels dans les deux cas : régularisation lors de la déclaration annuelle si le revenu réel diffère. Les micro-entrepreneurs ne peuvent pas demander de réévaluation (cotisations déjà calculées sur le chiffre d'affaires déclaré).
+- La page ne mentionne aucune majoration en cas d'estimation trop basse (point non vérifié sur urssaf.fr, injoignable le 2026-12-21).
+
+## Les amortissements (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/fiscalite-lentreprise/fiscalite-divers/amortissements
+Vérifié le 2026-12-21 (page publiée en mai 2026).
+
+- Définition : perte de valeur d'un bien immobilisé due à l'usure, au temps ou à l'obsolescence. Les amortissements comptabilisés viennent en déduction du bénéfice imposable (bien amortissable, dépréciation réelle, durée conforme, dotation effectivement comptabilisée).
+- Linéaire : matériel de 10 000 € sur 5 ans = taux de 20 %, annuité de 2 000 € ; prorata la première année, en jours sur une base de 30 jours par mois.
+- Durées d'usage : constructions 20 à 50 ans ; installations techniques et outillage 5 à 10 ans ; agencements 10 à 20 ans ; matériel de transport 4 à 5 ans ; matériel de bureau et mobilier 5 à 10 ans ; informatique 3 ans. Aucun seuil de « petit matériel » sur cette page.
+- En bonne gestion, les sommes correspondant à la dépréciation sont conservées en réserve ou réinvesties pour remplacer le matériel usé.
+
+## Option pour la TVA sur les débits : précisions (Service Public Entreprendre, F31412)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31412
+Vérifié le 2026-12-21 (page « vérifiée le 25 septembre 2026 »).
+
+- Option demandée par écrit au service des impôts dont l'entreprise relève pour la TVA ; elle vaut pour toutes les opérations et prend effet le premier jour du mois suivant. Renonciation par lettre simple, effet le premier jour du mois suivant.
+- Entreprise mixte (biens et services) : seule une option globale pour les débits est possible.
+- Mention « Paiement de la TVA d'après les débits » sur les factures : facultative.
+
+## Micro-entrepreneur employeur (Service Public Entreprendre, F36232)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F36232
+Vérifié le 2026-12-21 (page « vérifiée le 1er janvier 2026 »).
+
+- Un micro-entrepreneur qui embauche doit, en tant qu'employeur, payer les cotisations patronales et prélever les cotisations salariales sur les rémunérations versées.
+- Points de vigilance du 2026-12-21 : Légifrance (403) et service-public.gouv.fr A16830 (503) injoignables ; aucune page officielle accessible sur la révision du prix d'un devis signé.

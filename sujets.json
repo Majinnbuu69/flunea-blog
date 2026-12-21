@@ -855,10 +855,11 @@
       "intention": "howto",
       "angle": "Estimation du revenu de l'année en cours, risque de majoration si l'estimation est trop basse (à sourcer), quand le faire et l'effet immédiat sur les prélèvements.",
       "priorite": 168,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-21"
     },
     {
       "slug": "combien-urssaf-auto-entrepreneur",
@@ -984,10 +985,11 @@
       "intention": "compare",
       "angle": "Tableau des deux régimes, qui relève de quoi, option sur les débits ; exemple d'une facture de 12 000 € payée à 60 jours et du mois où la TVA sort.",
       "priorite": 169,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-21"
     },
     {
       "slug": "remboursement-credit-tva",
@@ -1277,10 +1279,11 @@
       "intention": "info",
       "angle": "Devis signé = contrat ; travaux supplémentaires, avenant signé, clause de révision des prix ; comment se protéger de la hausse des matériaux sans conflit.",
       "priorite": 170,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 21/12/2026 : aucune source officielle joignable sur la révision de prix et les travaux supplémentaires (Légifrance, article 1793 du Code civil : erreur 403 ; service-public.gouv.fr A16830 : erreur 503 ; F31144 ne traite pas de la modification du prix). À reprendre quand Légifrance répond."
     },
     {
       "slug": "artisan-arreter-chantier-client-ne-paie-pas",
@@ -1637,10 +1640,11 @@
       "intention": "howto",
       "angle": "Coefficient multiplicateur sur les achats, lien avec le taux de marge, exemple commerce et artisan ; erreurs de calcul fréquentes.",
       "priorite": 164,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Prix et marge",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Doublon (21/12/2026) : l'article taux-de-marge-taux-de-marque (« Taux de marge, taux de marque : calcul et tableau ») couvre déjà le coefficient multiplicateur (section dédiée, mot-clé « coefficient multiplicateur »). Enrichir cet article plutôt qu'en écrire un second."
     },
     {
       "slug": "augmenter-ses-prix-sans-perdre-clients",
@@ -1700,10 +1704,11 @@
       "intention": "info",
       "angle": "Oui (à sourcer) ; mais les salaires ne sont pas déductibles : calcul de ce qui reste au dirigeant ; seuil où la micro ne tient plus.",
       "priorite": 165,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "Indépendants et micro-entrepreneurs",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Non publié le 21/12/2026 (relecture 2 : À CORRIGER, 7/10). Faits sourcés (F36232, Bpifrance micro-social 21,20 % + CFP 0,3 %, impots.gouv charges non déductibles, F32353, F23267), mais : l'exemple (mi-temps 6 mois, CA ~67 500 €) ne montre pas le seuil où la micro ne tient plus (marge de 16 100 € sous 83 600 €) ; ventilation salaire net 860 € / cotisations 290 € peu plausible. Reprendre avec un salarié à l'année et un coût employeur réaliste."
     },
     {
       "slug": "fournisseur-payer-plusieurs-fois",
@@ -1751,10 +1756,11 @@
       "intention": "info",
       "angle": "L'amortissement ne sort pas d'argent : décalage entre le décaissement de l'achat et la charge comptable, effet sur l'impôt ; exemple d'une machine de 30 000 €.",
       "priorite": 166,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Investir",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-21"
     },
     {
       "slug": "cessation-des-paiements-comment-savoir",
@@ -1889,10 +1895,11 @@
       "intention": "howto",
       "angle": "Méthode en 5 étapes à partir des relevés 2026, échéances fiscales 2027 connues (fin RSI), scénario prudent ; ne pas recopier previsionnel-tresorerie-12-mois.",
       "priorite": 167,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Piloter sa trésorerie",
       "sous_rubrique": "Tableaux et modèles",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Doublon (21/12/2026) : même intention que previsionnel-tresorerie-12-mois (« Plan de trésorerie sur 12 mois : exemple chiffré ») et prevision-tresorerie-tpe (« méthode simple » en 5 étapes). Un angle « budget 2027 » ne se distinguerait que par l'année."
     },
     {
       "slug": "taux-de-marge-taux-de-marque",
