@@ -1194,3 +1194,55 @@ Vérifié le 2026-12-21 (page « vérifiée le 1er janvier 2026 »).
 
 - Un micro-entrepreneur qui embauche doit, en tant qu'employeur, payer les cotisations patronales et prélever les cotisations salariales sur les rémunérations versées.
 - Points de vigilance du 2026-12-21 : Légifrance (403) et service-public.gouv.fr A16830 (503) injoignables ; aucune page officielle accessible sur la révision du prix d'un devis signé.
+
+## Paiement en espèces : plafonds et sanctions (Service Public F10999 et Service Public Entreprendre F22929)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F10999
+https://entreprendre.service-public.gouv.fr/vosdroits/F22929
+Vérifié le 2026-12-22 (F10999 « vérifiée le 26 juin 2026 » ; F22929 « vérifiée le 04 août 2023 »).
+
+- Paiement en espèces d'un particulier à un professionnel, ou entre professionnels : limité à 1 000 €. Client dont le domicile fiscal est à l'étranger (dépense personnelle) : 15 000 € chez un professionnel soumis aux obligations de lutte contre le blanchiment, sinon 10 000 €. Plafonds non applicables à une personne sans compte bancaire ou qui ne peut pas utiliser un autre moyen de paiement.
+- Dépassement : amende maximale de 5 % des sommes payées illégalement en espèces, moitié pour le client, moitié pour le professionnel qui a accepté. La page ne traite pas du paiement fractionné.
+- Salaire en espèces limité à 1 500 € par mois (au-delà : virement ou chèque barré), amende de 450 €. La règle « écrit au-delà de 1 500 € pour prouver les versements » vise les paiements entre particuliers.
+- F22929 : obligation de principe d'accepter les espèces ; refus possible (billets déchirés ou illisibles, devise, fausse monnaie, plus de 50 pièces) ; refus injustifié = amende de 150 €.
+
+## Remboursement d'un crédit de TVA (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/remboursement-de-credit-de-tva-0
+https://www.impots.gouv.fr/professionnel/questions/comment-faire-ma-demande-de-remboursement-de-credit-de-tva
+https://www.impots.gouv.fr/professionnel/questions/quelles-sont-les-consequences-dune-demande-de-remboursement-de-credit-de-tv
+Vérifié le 2026-12-22 (page « comment faire » modifiée le 15/10/2026 ; page générale modifiée le 06/12/2021).
+
+- Toute entreprise assujettie peut demander le remboursement ou imputer le crédit sur les déclarations suivantes ; une entreprise qui débute sans ventes peut demander la TVA sur ses frais de lancement. Minimum 150 € (remboursement annuel), 760 € (semestriel, trimestriel, mensuel) ; formulaire n° 3519 (en EFI : Mes services, Déclarer, TVA ; en EDI par l'expert-comptable).
+- Jusqu'au 31/12/2026, le RSI ne permet un remboursement en cours d'année que pour la TVA sur immobilisations ; à partir du 01/01/2027, remboursement en cours d'année dès 760 €, plancher annuel de 150 € (agriculteurs exclus de la réforme).
+- Suites : le SIE peut demander des justificatifs ; remboursement par virement, crédit remboursé définitivement annulé ; compensation possible avec une dette fiscale ; demande sous le seuil rejetée, crédit reportable. Aucun délai de traitement publié.
+
+## Droit de recouvrement du commissaire de justice (Service Public F33335)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F33335
+Vérifié le 2026-12-22 (page « vérifiée le 11 mars 2026 », tarifs de l'arrêté du 25 février 2026).
+
+- Sans décision de justice (recouvrement amiable), le créancier paie le droit de recouvrement. Avec une décision, le débiteur en principe, sauf répartition par le juge.
+- Amiable : 25,80 € en métropole jusqu'à 188 € récupérés ; au-delà, par tranches HT : 11,73 % (0-125 €), 10,75 % (125-610 €), 10,26 % (610-1 525 €), 3,91 % (1 525-52 400 €) ; plafond 5 540 € ; exemple 4 000 € récupérés = 257,45 € HT (308,94 € TTC). Avec décision : exemple 4 000 € = 81,39 € HT (97,67 € TTC) pour une créance ordinaire, plafond 550 €. Calcul sur le total récupéré en cas de versements successifs.
+
+## Procédure simplifiée de recouvrement : applicable depuis le 19 décembre 2026 (Service Public Entreprendre F38156 et F39671)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38156
+https://entreprendre.service-public.gouv.fr/vosdroits/F39671
+Vérifié le 2026-12-22 (pages « vérifiées le 19 décembre 2026 »).
+
+- F38156 : « Depuis le 19 décembre 2026, une nouvelle procédure permet de recouvrer toutes les créances commerciales » sans passer par un juge. Remplace la mention « en attente d'arrêté » plus haut dans ce fichier.
+- F39671 : frais à la charge du débiteur ; sans limitation de montant ; un mois pour répondre au commandement ; procès-verbal de non-contestation 8 jours après ce délai ; requête au greffe dans les 3 mois ; signification du titre dans les 6 mois ; opposition dans le mois. L'article procedure-simplifiee-recouvrement-creances est à mettre à jour.
+
+## Prix de lancement et CGV (Bpifrance Création, Service Public Entreprendre F33527)
+
+https://bpifrance-creation.fr/encyclopedie/letude-marche/letude-marche-generalites/comment-fixer-ses-prix-projet-creation
+https://entreprendre.service-public.gouv.fr/vosdroits/F33527
+Vérifié le 2026-12-22 (fiche Bpifrance publiée en juin 2022 ; F33527 « vérifiée le 01 juillet 2026 »).
+
+- Bpifrance : « primordial de connaître précisément le prix de revient » ; un prix de lancement permet de tester le marché, « il sera plus facile de l'augmenter ensuite » ; la valeur perçue doit être renforcée « afin d'enlever la barrière du prix ».
+- F33527 : les CGV contiennent le barème des prix unitaires et les réductions éventuelles ; prix HT recommandés ; durée de validité du prix libre.
+
+## Points de vigilance du 2026-12-22
+
+- bpifrance.fr (catalogue des offres de garantie) renvoie 403 ; le PDF du guide ODP de la Banque de France n'est pas lisible par WebFetch (s'appuyer sur ce fichier).

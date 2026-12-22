@@ -998,10 +998,11 @@
       "intention": "howto",
       "angle": "Quand on a un crédit (gros investissement, autoliquidation), comment le demander, délais de traitement si sourcés, intégrer le remboursement dans la prévision sans le compter trop tôt.",
       "priorite": 177,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "TVA",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-22"
     },
     {
       "slug": "tva-travaux-renovation-10-ou-5-5",
@@ -1190,10 +1191,11 @@
       "intention": "info",
       "angle": "Recouvrement amiable par commissaire de justice, honoraires réglementés ou libres (à sourcer), qui paie quoi ; arbitrage sur une facture de 1 500 € et de 15 000 €.",
       "priorite": 172,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-22 : article écrit mais refusé par la 2e relecture. Il présentait la procédure simplifiée de recouvrement comme suspendue à un arrêté, alors qu'elle s'applique depuis le 19/12/2026 (F38156, F39671) et met les frais à la charge du débiteur : cela change la recommandation (créance non contestée = procédure simplifiée d'abord). Barème F33335 vérifié (voir faits-verifies.md). Relire aussi procedure-simplifiee-recouvrement-creances avant de réécrire."
     },
     {
       "slug": "escompte-paiement-anticipe",
@@ -1254,10 +1256,11 @@
       "intention": "info",
       "angle": "Plafonds entre professionnels et pour un particulier (à sourcer), sanctions, comment encaisser un gros solde de chantier autrement.",
       "priorite": 173,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Facturation",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-22"
     },
     {
       "slug": "situation-de-travaux-facturer-avancement",
@@ -1462,7 +1465,8 @@
       "statut": "question",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-22 : non traité, bpifrance.fr renvoie 403 (catalogue des garanties). La fiche Bpifrance Création « Garanties bancaires » ne donne que la garantie Création (60 %, 80 % Création verte) : insuffisant pour l'angle. Réessayer."
     },
     {
       "slug": "cotation-banque-de-france-tpe",
@@ -1653,10 +1657,11 @@
       "intention": "howto",
       "angle": "Quand, de combien, comment l'annoncer (courrier type), clients à protéger ; calcul du nombre de clients qu'on peut perdre sans perdre d'argent.",
       "priorite": 175,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Prix et marge",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-22"
     },
     {
       "slug": "duree-conservation-releves-bancaires-pro",
@@ -1936,6 +1941,66 @@
       "publie_le": "2026-12-15",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans"
+    },
+    {
+      "slug": "tva-recuperable-carburant",
+      "question": "Peut-on récupérer la TVA sur le carburant ?",
+      "mot_cle": "tva récupérable carburant",
+      "intention": "info",
+      "angle": "Taux de déduction selon le véhicule (tourisme ou utilitaire) et le carburant, à lire sur impots.gouv.fr ou BOFiP ; exemple d'un artisan avec deux utilitaires et une voiture, effet sur la TVA trimestrielle 2027.",
+      "priorite": 190,
+      "statut": "question",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "TVA",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "cout-rupture-conventionnelle-employeur",
+      "question": "Combien coûte une rupture conventionnelle à l'employeur ?",
+      "mot_cle": "coût rupture conventionnelle employeur",
+      "intention": "info",
+      "angle": "Indemnité minimale et contribution patronale (taux 2026 à sourcer sur service-public ou urssaf), délai d'homologation, date de sortie de l'argent ; provision à prévoir dans la prévision.",
+      "priorite": 191,
+      "statut": "question",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "placer-excedent-tresorerie-entreprise",
+      "question": "Où placer la trésorerie de son entreprise ?",
+      "mot_cle": "placer trésorerie entreprise",
+      "intention": "howto",
+      "angle": "Calculer d'abord ce qui est vraiment disponible (point bas sur 13 semaines plus une marge), puis compte à terme ou compte rémunéré (règles générales sourcées, aucun taux de banque) ; piège du placement bloqué avant une échéance fiscale.",
+      "priorite": 192,
+      "statut": "question",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Banque et découvert",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "refuser-paiement-cheque-professionnel",
+      "question": "Un professionnel peut-il refuser un paiement par chèque ?",
+      "mot_cle": "refuser paiement chèque professionnel",
+      "intention": "info",
+      "angle": "Conditions du refus (information affichée), limites (montant minimum, pièce d'identité), cas des adhérents d'un organisme de gestion agréé, à sourcer sur F22929 ou economie.gouv.fr ; distinct de cheque-impaye-client-que-faire.",
+      "priorite": 193,
+      "statut": "question",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Facturation",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "expert-comptable-obligatoire-tpe",
+      "question": "Un expert-comptable est-il obligatoire pour une SASU ou une EURL ?",
+      "mot_cle": "expert comptable obligatoire",
+      "intention": "info",
+      "angle": "Obligations comptables réelles selon la forme (à sourcer sur service-public ou bpifrance-creation), ce que l'expert-comptable fait et ne fait pas (il ne pilote pas la trésorerie de la semaine), sans prix de cabinet.",
+      "priorite": 194,
+      "statut": "question",
+      "rubrique": "Outils et comparatifs",
+      "sous_rubrique": "Comptabilité ou trésorerie",
+      "faits": "page officielle à ouvrir"
     }
   ]
 }
