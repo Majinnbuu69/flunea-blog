@@ -1,15 +1,17 @@
 ---
-title: "Besoin en fonds de roulement TPE : calcul 10 min, exemple d’artisan"
-description: "Apprenez à calculer votre besoin en fonds de roulement TPE en moins de 10 minutes grâce à un cas concret d’artisan, et voyez l’impact sur votre trésorerie disponible."
+title: "Calcul du BFR TPE : simulateur et exemple chiffré"
+description: "Calculez votre BFR en 10 minutes avec la formule, un exemple chiffré d'artisan et un simulateur gratuit à tester en ligne."
 slug: "calculer-bfr-tpe"
 date: "2026-09-16"
-updated: "2026-10-13"
+updated: "2026-12-22"
 author: "L'équipe Flunea"
+rubrique: "Piloter sa trésorerie"
+sous_rubrique: "Notions clés"
 keywords:
   - "besoin en fonds de roulement"
+  - "simulateur BFR"
   - "TPE"
   - "trésorerie"
-  - "artisan"
   - "calcul BFR"
 cover: ""
 draft: false
@@ -46,6 +48,8 @@ La formule : **BFR = Stocks + Créances clients − Dettes fournisseurs.** Le r�
 
 Si vos factures sont classées, dix minutes suffisent. Le résultat en jours se compare dans le temps : un BFR qui passe de 20 à 35 jours de chiffre d'affaires en six mois signale une dérive à corriger avant qu'elle ne se voie sur le compte en banque.
 
+Un simulateur de calcul du BFR, disponible gratuitement sur le site, reprend ces trois montants (stocks, créances clients, dettes fournisseurs) et affiche directement le résultat en euros puis en jours de chiffre d'affaires, sans tableur à ouvrir ni formule à retenir.
+
 ## Exemple chiffré d'un artisan plombier
 
 Fin avril, Marc a démarré le chantier de l'immeuble. Voici sa situation :
@@ -79,7 +83,7 @@ Trois leviers permettent d'agir, et de les combiner change tout :
 
 ## Le suivi au quotidien, pas une opération ponctuelle
 
-Le calcul du BFR n'est pas un exercice annuel. Chaque fois qu'un nouveau devis arrive, que le stock change ou que les conditions de paiement évoluent, il faut actualiser le chiffre. Un tableau partagé, mis à jour chaque vendredi, suffit à garder le cap : la valeur en euros compte moins que sa tendance d'un mois sur l'autre.
+Le calcul du BFR n'est pas un exercice annuel. Chaque fois qu'un nouveau devis arrive, que le stock change ou que les conditions de paiement évoluent, il faut actualiser le chiffre. Intégrer ce calcul au suivi de trésorerie hebdomadaire, plutôt qu'à un bilan de fin d'année, suffit à garder le cap : la valeur en euros compte moins que sa tendance d'un mois sur l'autre.
 
 Flunea se connecte aux comptes bancaires en lecture seule et projette la trésorerie à partir des encaissements et décaissements à venir. Le creux que le BFR va provoquer, et sa date, apparaissent avant d'y tomber, sans refaire le calcul à la main chaque semaine.
 
