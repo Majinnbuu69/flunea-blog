@@ -1266,3 +1266,41 @@ Vérifié le 2026-12-23.
 
 - La fiche sectorielle Insee du secteur 561 regroupe la restauration traditionnelle (branche 5610A) et la restauration de type rapide (branche 5610C) ; elle ne mentionne ni les food trucks ni la restauration mobile et ne permet pas d'isoler leurs chiffres.
 - Secteur 561 (ensemble) en 2020 : 167 172 entreprises, 42 660,7 M€ de chiffre d'affaires HT, 15 752,2 M€ de valeur ajoutée HT, 2 827,5 M€ d'excédent brut d'exploitation. Données mélangeant tous les types de restaurants : à ne jamais présenter comme une statistique propre aux food trucks.
+
+## Cessation des paiements : définition, délai, sanctions (Service Public Entreprendre F22352 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22352
+https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/traitement-difficultes/etat-cessation-paiements
+Vérifié le 2026-12-23 (F22352 « vérifiée le 01 janvier 2025 » ; fiche Bpifrance Création publiée en janvier 2025).
+
+- Cessation des paiements : la trésorerie ne suffit plus à régler les dettes ; actif disponible (trésorerie, réserves de crédit : aides supplémentaires des banques, apports d'un dirigeant ou d'un associé ; Bpifrance cite aussi les lettres de change escomptables) contre passif exigible (dettes échues, certaines, d'un montant déterminé, sans moratoire ni facilités de paiement : factures échues, salaires, échéances fiscales et sociales). Les biens de l'entreprise ne sont pas de l'actif disponible. Réserves de crédit importantes ou délais obtenus : pas de cessation des paiements.
+- Déclaration par le dirigeant dans les 45 jours, au greffe du tribunal compétent (commerce ou TAE pour une activité commerciale ou artisanale ; tribunal judiciaire ou TAE pour libérale ou agricole ; TAE dans 12 villes depuis le 01/01/2025), cerfa n° 10530.
+- Retard : interdiction de gérer possible, 15 ans au maximum, non automatique (volonté de tarder appréciée par le tribunal). Bpifrance : dépôt tardif = faute de gestion possible (Cass. com. 17 juin 2020), faillite personnelle ou interdiction de gérer si omission « sciemment » sans conciliation (art. L653-8 C. com.).
+- Suite : conciliation possible si la cessation date de moins de 45 jours ; redressement ou liquidation au choix du tribunal ; sauvegarde fermée ; période suspecte limitée à 18 mois.
+
+## Procédure de sauvegarde (Service Public Entreprendre F22311 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22311
+https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/traitement-difficultes/procedure-sauvegarde-entreprises
+Vérifié le 2026-12-23 (F22311 « vérifiée le 01 janvier 2025 » ; Bpifrance Création, juin 2026).
+
+- Pour une entreprise en difficultés insurmontables, sans être en cessation des paiements ; demande par le seul représentant légal ou l'entrepreneur individuel (micro-entrepreneurs compris selon Bpifrance) ; formulaire de demande d'ouverture en 2 exemplaires, comptes annuels et K-bis.
+- Effets : interdiction de payer les dettes antérieures (sauf compensation de créances connexes), suspension des poursuites, arrêt des intérêts et majorations sauf prêts d'un an ou plus, caution non poursuivie pendant l'observation ; déclaration des créances sous 2 mois après publication.
+- Période d'observation : 6 mois renouvelables une fois, 12 mois au plus. Administrateur judiciaire obligatoire à partir de 20 salariés et plus de 3 M€ de CA HT ; le mandataire judiciaire vérifie le passif. Dirigeant aux commandes, rémunération maintenue sauf décision des associés.
+- Plan : 10 ans au plus (Service Public). Honoraires du mandataire (et de l'administrateur) et frais de greffe à la charge de l'entreprise. Publication BODACC et annonces légales sous 15 jours.
+
+## Chèque impayé et chèque de banque (Service Public F1537, F2402, F2403 et Banque de France)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F1537
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2402
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2403
+https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/cheque
+Vérifié le 2026-12-23 (F1537 « vérifiée le 28 janvier 2025 », F2402 « 16 juin 2026 », F2403 « 17 novembre 2025 » ; Banque de France mise à jour le 15 septembre 2026).
+
+- Chèque rejeté : attestation de rejet ; 30 jours pour représenter le chèque ou demander par écrit la régularisation (point de départ non précisé) ; ensuite, au-delà de 15 €, certificat de non-paiement gratuit délivré par la banque de l'émetteur (d'office après un second rejet, sinon sur demande écrite) ; 15 € ou moins : la banque du débiteur paie. Signification par commissaire de justice, 15 jours pour payer, puis exécution forcée (saisie sur salaire) ; frais à la charge du débiteur.
+- Validité d'un chèque : 1 an et 8 jours à partir de sa date. Émetteur sans provision : inscription au FCC 5 ans à défaut de régularisation, restitution du chéquier possible.
+- Chèque de banque : somme prélevée à l'émission, paiement garanti s'il est encaissé dans sa validité, authenticité à vérifier auprès de la banque émettrice. Chèque certifié : provision bloquée 8 jours.
+
+## Points de vigilance du 2026-12-23
+
+- legifrance.gouv.fr, economie.gouv.fr (FAQ DGCCRF, Bercy Infos) et bpifrance.fr (catalogue des garanties, médias) renvoient 403. Aucune page officielle accessible n'énonce l'exception d'inexécution (art. 1219-1220 du Code civil).

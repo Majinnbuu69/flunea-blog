@@ -1038,10 +1038,11 @@
       "intention": "howto",
       "angle": "Mensualisation : date limite d'adhésion, fonctionnement, effet sur le compte en décembre ; distinct de quand-payer-cfe (ici uniquement l'étalement).",
       "priorite": 181,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-23 : doublon. L'article quand-payer-cfe répond déjà à « Peut-on payer la CFE en plusieurs fois ? » (paragraphe et FAQ sur la mensualisation), et artisan-doit-il-payer-cfe détaille les dix prélèvements. Plutôt enrichir quand-payer-cfe en mode mise à jour."
     },
     {
       "slug": "cfe-sans-chiffre-affaires",
@@ -1296,10 +1297,11 @@
       "intention": "info",
       "angle": "Exception d'inexécution (Code civil, à sourcer), mise en demeure préalable, risques d'arrêter trop vite ; échéancier de paiement par étapes pour ne jamais en arriver là.",
       "priorite": 178,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Par métier",
       "sous_rubrique": "BTP et artisans",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-23 : non traité. Aucune page officielle ouverte n'énonce l'exception d'inexécution (Code civil, art. 1219-1220) : legifrance.gouv.fr et economie.gouv.fr (FAQ DGCCRF qui la mentionne) renvoient 403, service-public.gouv.fr n'a pas de fiche. Réessayer quand Légifrance répond."
     },
     {
       "slug": "client-redressement-judiciaire-recuperer-facture",
@@ -1334,10 +1336,11 @@
       "intention": "howto",
       "angle": "Certificat de non-paiement, nouvelle présentation, titre exécutoire (à sourcer) ; délais et coût ; pourquoi exiger un virement sur les gros montants.",
       "priorite": 180,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-23"
     },
     {
       "slug": "artisan-paiement-plusieurs-fois-client",
@@ -1463,11 +1466,11 @@
       "intention": "info",
       "angle": "Principe de la garantie, demande par la banque, ce qu'elle couvre et ne couvre pas (la caution du dirigeant) ; uniquement des pourcentages lus sur bpifrance.fr.",
       "priorite": 171,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
       "faits": "page officielle à ouvrir",
-      "note": "2026-12-22 : non traité, bpifrance.fr renvoie 403 (catalogue des garanties). La fiche Bpifrance Création « Garanties bancaires » ne donne que la garantie Création (60 %, 80 % Création verte) : insuffisant pour l'angle. Réessayer."
+      "note": "2026-12-23 : abandonné une deuxième fois. bpifrance.fr renvoie toujours 403 (catalogue des garanties, documents téléchargeables). bpifrance-creation.fr ne donne que la garantie Création (jusqu'à 60 %, 80 % Création verte), insuffisant pour l'angle qui exige des pourcentages lus sur bpifrance.fr."
     },
     {
       "slug": "cotation-banque-de-france-tpe",
@@ -1775,10 +1778,11 @@
       "intention": "info",
       "angle": "Définition légale (actif disponible contre passif exigible), délai pour la déclarer (à sourcer), conséquences ; calcul simple sur la situation du jour.",
       "priorite": 179,
-      "statut": "question",
+      "statut": "publie",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-23"
     },
     {
       "slug": "procedure-de-sauvegarde-quand",
@@ -1787,10 +1791,11 @@
       "intention": "info",
       "angle": "Avant la cessation des paiements, gel des dettes, plan ; pour qui, coût, effet sur la trésorerie au jour le jour.",
       "priorite": 182,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Prêts et facilités de caisse",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "2026-12-23 : article rédigé mais écarté par la 2e relecture (7/10, À CORRIGER) : durée de la période d'observation mal rendue (F22311 et Bpifrance Création disent 6 mois renouvelables une fois, 12 mois au plus), assimilation compte négatif = cessation des paiements, poids de la baisse des charges exagéré. Faits utiles dans faits-verifies.md (F22311, Bpifrance Création). Citer aussi l'article cessation-des-paiements-comment-savoir."
     },
     {
       "slug": "conciliation-mandat-ad-hoc-tpe",
@@ -2001,6 +2006,66 @@
       "statut": "question",
       "rubrique": "Outils et comparatifs",
       "sous_rubrique": "Comptabilité ou trésorerie",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "cout-apprenti-employeur",
+      "question": "Combien coûte un apprenti à l'employeur ?",
+      "mot_cle": "coût apprenti employeur",
+      "intention": "info",
+      "angle": "Salaire selon l'âge et l'année (pourcentages du Smic à sourcer), exonérations, aide à l'embauche en vigueur à la date de l'article (montant et dates lus sur service-public ou economie.gouv.fr) ; calendrier de trésorerie : salaire versé chaque mois, aide perçue plus tard. Distinct de cout-salarie-smic.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "priorite": 195,
+      "statut": "question",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "fournisseur-ne-livre-pas-acompte",
+      "question": "Que faire si un fournisseur ne livre pas après un acompte ?",
+      "mot_cle": "fournisseur ne livre pas acompte",
+      "intention": "howto",
+      "angle": "Entre professionnels : relire le bon de commande, mise en demeure de livrer, résolution et restitution de l'acompte (règles à sourcer), cas du fournisseur en procédure collective (déclaration de créance) ; effet sur le chantier ou la saison et sur le point bas.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "Fournisseurs",
+      "priorite": 196,
+      "statut": "question",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "prime-partage-valeur-tpe",
+      "question": "La prime de partage de la valeur est-elle obligatoire dans une TPE ?",
+      "mot_cle": "prime de partage de la valeur TPE",
+      "intention": "info",
+      "angle": "Facultative ou non selon l'effectif, régime social et fiscal en 2027 (à lire sur service-public ou urssaf, la règle change au 1er janvier 2027), versement en une ou plusieurs fois pour lisser la sortie de trésorerie. Distinct de prime-fin-annee-tresorerie.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "priorite": 197,
+      "statut": "question",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "taxe-apprentissage-quand-payer",
+      "question": "Quand payer la taxe d'apprentissage ?",
+      "mot_cle": "taxe d'apprentissage quand payer",
+      "intention": "info",
+      "angle": "Part principale chaque mois avec la DSN, solde annuel (mois de déclaration et de paiement à sourcer), contribution supplémentaire si concernée ; où la placer dans la prévision de printemps 2027.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "Charges sociales et impôts",
+      "priorite": 198,
+      "statut": "question",
+      "faits": "page officielle à ouvrir"
+    },
+    {
+      "slug": "saisie-compte-bancaire-professionnel",
+      "question": "Saisie sur compte bancaire professionnel : que faire ?",
+      "mot_cle": "saisie compte bancaire professionnel",
+      "intention": "howto",
+      "angle": "Saisie-attribution ou saisie administrative à tiers détenteur : qui peut saisir, délai de contestation, somme laissée disponible le cas échéant (à sourcer sur service-public) ; réaction le jour même et effet sur les paiements de la semaine.",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Banque et découvert",
+      "priorite": 199,
+      "statut": "question",
       "faits": "page officielle à ouvrir"
     }
   ]
