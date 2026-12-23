@@ -709,10 +709,11 @@
       "intention": "info",
       "angle": "Combien de couverts par jour pour couvrir les charges fixes (emplacement, crédit du camion, assurance) ? Seuil par journée de vente, jours de pluie, événements privés avec acompte, panne du véhicule.",
       "priorite": 18,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-23",
       "rubrique": "Par métier",
       "sous_rubrique": "Restauration",
-      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."
+      "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md. Aucun chiffre officiel propre à la restauration mobile (Insee, fiche 561, vérifié le 2026-12-23) : exemple chiffré fictif construit pour illustrer la méthode."
     },
     {
       "slug": "marge-traiteur",

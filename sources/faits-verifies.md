@@ -1246,3 +1246,23 @@ Vérifié le 2026-12-22 (fiche Bpifrance publiée en juin 2022 ; F33527 « véri
 ## Points de vigilance du 2026-12-22
 
 - bpifrance.fr (catalogue des offres de garantie) renvoie 403 ; le PDF du guide ODP de la Banque de France n'est pas lisible par WebFetch (s'appuyer sur ce fichier).
+
+## Ouvrir un food-truck : carte ambulante, emplacement, hygiène (Service Public Entreprendre F36831 et Bpifrance Création)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F36831
+https://bpifrance-creation.fr/activites-reglementees/commercant-artisan-ambulant
+Vérifié le 2026-12-23.
+
+- Carte de commerçant ambulant obligatoire pour exercer hors de la commune de domiciliation de l'entreprise : demande (formulaire Cerfa n° 14022) auprès de la CCI (activités commerciales) ou de la CMA (activités artisanales), redevance de 30 €, délai de réception d'environ 15 jours (1 mois maximum), certificat provisoire d'1 mois possible. Carte valable 4 ans. Amende de 750 € sans déclaration préalable, 450 € si la carte n'est pas présentée ou renouvelée.
+- Autorisation d'occupation préalable selon le type d'installation : droit de place (marché, halle, foire, événement), permis de stationnement pour une installation sans emprise fixe au sol comme un food truck, permission de voirie pour une installation fixée au sol. Dossier déposé en mairie (ou auprès de l'organisateur/du gestionnaire du lieu) avec notamment un justificatif d'immatriculation, une attestation d'assurance et la carte de commerçant ambulant ; sans réponse sous 2 mois, la demande est en principe réputée refusée.
+- Hygiène : formation obligatoire d'au moins 14 heures (200 à 500 €), suivie par une seule personne de l'entreprise, sans date d'expiration ; dispensable avec 3 ans d'expérience de gestionnaire/exploitant dans l'alimentaire. Déclaration à la DDPP avant ouverture pour la manipulation de denrées d'origine animale.
+- Véhicule : homologation VASP (véhicule automoteur spécialisé) « Magasin » demandée à la Dreal ; permis B suffisant jusqu'à 3,5 tonnes de PTAC.
+- Alcool : titres de plus de 18° interdits ; vente avant 22 h d'alcools de moins de 18° soumise à déclaration préalable en mairie au moins 15 jours avant l'ouverture ; vente entre 22 h et 8 h soumise à une « petite licence à emporter » obtenue après une formation d'environ 20 heures (PVBAN, valable 10 ans).
+
+## Restauration, code Insee 561 : pas de donnée isolée pour la restauration mobile
+
+https://www.insee.fr/fr/statistiques/6799634
+Vérifié le 2026-12-23.
+
+- La fiche sectorielle Insee du secteur 561 regroupe la restauration traditionnelle (branche 5610A) et la restauration de type rapide (branche 5610C) ; elle ne mentionne ni les food trucks ni la restauration mobile et ne permet pas d'isoler leurs chiffres.
+- Secteur 561 (ensemble) en 2020 : 167 172 entreprises, 42 660,7 M€ de chiffre d'affaires HT, 15 752,2 M€ de valeur ajoutée HT, 2 827,5 M€ d'excédent brut d'exploitation. Données mélangeant tous les types de restaurants : à ne jamais présenter comme une statistique propre aux food trucks.
