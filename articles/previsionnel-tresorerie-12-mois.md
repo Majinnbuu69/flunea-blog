@@ -3,7 +3,7 @@ title: "Plan de trésorerie sur 12 mois : exemple chiffré"
 description: "Construisez votre plan de trésorerie sur 12 mois avec un exemple chiffré complet, mois par mois, pour repérer le point bas à l'avance."
 slug: "previsionnel-tresorerie-12-mois"
 date: "2026-09-28"
-updated: "2026-11-17"
+updated: "2026-12-24"
 author: "L'équipe Flunea"
 rubrique: "Piloter sa trésorerie"
 sous_rubrique: "Prévision et point bas"
@@ -47,7 +47,7 @@ Cette routine évite que les petits écarts s'additionnent pendant trois mois et
 
 ## Repérer et traiter les écarts
 
-Quand le solde prévu glisse vers le rouge, Pierre cherche d'abord la cause immédiate : un client qui devait régler 4 000 € à 30 jours et qui n'a rien envoyé. Il le relance, propose un échéancier, et corrige la date dans son plan de trésorerie plutôt que de l'ignorer. Si la cause est interne, un dépassement sur les matériaux par exemple, il resserre les achats du mois suivant. [Bpifrance Création](https://bpifrance-creation.fr/moments-de-vie/comment-gerer-piloter-au-mieux-mon-entreprise) recommande un suivi régulier des indicateurs, chaque semaine ou chaque mois selon les besoins, pour repérer les écarts par rapport aux prévisions et en comprendre les causes. Agir chaque vendredi, plutôt qu'en fin de trimestre, empêche un petit déficit de s'amplifier.
+Quand le solde prévu glisse vers le rouge, Pierre cherche d'abord la cause immédiate : un client qui devait régler 4 000 € à 30 jours et qui n'a rien envoyé. Il le relance, propose un échéancier, et corrige la date dans son plan de trésorerie plutôt que de l'ignorer. Si la cause est interne, un dépassement sur les matériaux par exemple, il resserre les achats du mois suivant. [Bpifrance Création](https://bpifrance-creation.fr/moments-de-vie/comment-gerer-piloter-au-mieux-mon-entreprise) recommande un suivi régulier des indicateurs, chaque semaine ou chaque mois selon les besoins, pour repérer les écarts par rapport aux prévisions et en comprendre les causes. Agir chaque vendredi, plutôt qu'en fin de trimestre, empêche un petit déficit de s'amplifier. Quand le point bas annoncé par le plan passe sous zéro, mieux vaut le traiter tout de suite : une trésorerie négative anticipée se négocie, une trésorerie négative découverte sur le relevé bancaire se subit.
 
 ## Ce que ça change pour votre trésorerie
 
