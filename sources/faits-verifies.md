@@ -1304,3 +1304,67 @@ Vérifié le 2026-12-23 (F1537 « vérifiée le 28 janvier 2025 », F2402 « 16 
 ## Points de vigilance du 2026-12-23
 
 - legifrance.gouv.fr, economie.gouv.fr (FAQ DGCCRF, Bercy Infos) et bpifrance.fr (catalogue des garanties, médias) renvoient 403. Aucune page officielle accessible n'énonce l'exception d'inexécution (art. 1219-1220 du Code civil).
+
+## Impôt sur les sociétés : taux, acomptes, solde (Service Public Entreprendre F23575 et BOFiP BOI-IS-DECLA-20-10)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23575
+https://bofip.impots.gouv.fr/doctrine/BOI-IS-DECLA-20-10
+Vérifié le 2026-12-24 (F23575 « vérifiée le 17 février 2026 » ; BOFiP version du 10/06/2020).
+
+- Taux normal 25 % ; taux réduit 15 % jusqu'à 42 500 € de bénéfice si CA ≤ 10 M€ et capital entièrement libéré détenu à 75 % au moins par des personnes physiques.
+- IS payé en 5 fois : 4 acomptes (15 mars, 15 juin, 15 septembre, 15 décembre, selon la date de clôture) et un solde au plus tard le 15 du 4e mois après la clôture (15 mai pour une clôture au 31/12). Pas d'acompte si l'IS est inférieur à 3 000 € (Service Public ; BOFiP : « n'excède pas 3 000 € », apprécié à chaque échéance, sans démarche), ni sur le premier exercice d'une société nouvelle. Excédent remboursé d'office sous 30 jours après le relevé de solde, ou imputé sur le premier acompte suivant.
+- BOFiP : chaque acompte = 1/4 de l'IS calculé sur le résultat du dernier exercice clos, arrondi à l'euro (§ 110) ; le premier acompte est calculé provisoirement sur l'avant-dernier exercice et régularisé au deuxième (§ 120) ; réduction ou suspension possible quand les acomptes versés couvrent l'IS estimé (4 bis de l'art. 1668 CGI), case « minoration » du relevé n° 2571 (§ 400 à 440) ; insuffisance du dernier acompte au-delà d'un seuil (BOI-CF-INF-10-30) : majoration de 5 % et intérêt de retard (§ 340).
+
+## Taxes annuelles sur l'affectation des véhicules de tourisme, ex-TVS (Service Public Entreprendre F22203 et calendrier fiscal 2027)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22203
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05
+Vérifié le 2026-12-24 (F22203 « vérifiée le 21 février 2026 »).
+
+- Sociétés seulement : entreprises individuelles exonérées, micro-entrepreneurs non concernés. Exonérations notamment : taxis et VTC, auto-écoles, véhicules exclusivement électriques ou hydrogène. Véhicules des salariés remboursés en IK : coefficient de 0 % jusqu'à 15 000 km à 100 % au-delà de 45 000 km, minoration de 15 000 €.
+- Déclaration en année N pour les véhicules utilisés en N-1 ; paiement avec la déclaration ; aucune déclaration si montant nul. Réel : annexe 3310-A en janvier ; régime simplifié : CA12 n° 3517. Calendrier 2027 : entre le 15 et le 25 janvier 2027 (annexe 3310 A avec la TVA de décembre ou du 4e trimestre, ou pour les non-redevables) ; régime simplifié : « à partir du 04 mai » 2027 sur la 3517 CA12.
+- Barème CO2 WLTP présenté pour 2026, par tranches (€ par g/km) : 0 jusqu'à 4 ; 1 de 5 à 45 ; 2 de 46 à 53 ; 3 de 54 à 85 ; 4 de 86 à 105 ; 10 de 106 à 125 ; 50 de 126 à 145 ; 60 de 146 à 165 ; 65 au-delà. Exemple du site : 213 € pour 100 g/km. Prorata en jours d'affectation sur 365.
+- Taxe annuelle sur les émissions de polluants atmosphériques : 0 € (électrique, Crit'Air verte), 130 € (catégorie 1 : essence, hybride, gaz Euro 5 et 6), 650 € (les plus polluants, gazole compris) ; 160 € et 800 € en 2027.
+
+## TVA sur les carburants et véhicules exclus du droit à déduction (impots.gouv.fr et BOFiP)
+
+https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats
+https://bofip.impots.gouv.fr/bofip/1194-PGP.html
+https://bofip.impots.gouv.fr/bofip/1192-PGP.html
+Vérifié le 2026-12-24 (page impots.gouv modifiée le 14/10/2026 ; BOI-TVA-DED-30-30-40 en vigueur depuis le 24/02/2021).
+
+- Gazole et superéthanol E85 : TVA déductible à 80 % pour un véhicule de tourisme, 100 % pour un utilitaire ; pick-up double cabine assimilé à un véhicule de tourisme (80 %). Essence : depuis le 1er janvier 2022, 80 % pour les véhicules exclus du droit à déduction et pour les véhicules loués sans droit à déduction, 100 % pour les autres. GPL et électricité : règles différentes ou non traitées, ne pas citer sans nouvelle source.
+- Déduction : facture avec toutes les mentions obligatoires dont taux et montant de TVA ; dépense nécessaire à l'activité ; pour un bien, déduction au titre du mois d'acquisition.
+- Véhicules exclus (BOI-TVA-DED-30-30-20) : conçus pour transporter des personnes ou à usage mixte, critère de conception et non d'usage ; voitures particulières exclues quelle que soit la carrosserie ; utilitaires (catégorie N) non exclus ; pick-up exclu à partir de deux rangs de sièges, autres carrosseries N à partir de trois rangs.
+
+## Mandat ad hoc et conciliation (Service Public Entreprendre F22290 et F22295)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22290
+https://entreprendre.service-public.gouv.fr/vosdroits/F22295
+Vérifié le 2026-12-24 (F22290 « vérifiée le 06 octobre 2026 », F22295 « vérifiée le 09 octobre 2026 »).
+
+- Mandat ad hoc : toute entreprise, micro-entrepreneurs compris, pas en cessation des paiements ; demande par le seul dirigeant ; désignation par ordonnance du président du tribunal ; pas de durée légale, en pratique 3 mois renouvelables ; confidentiel (non publié, CSE et salariés non informés) et payant (rémunération fixée par le président avec l'accord de l'entreprise) ; rien n'est imposé aux créanciers, poursuites maintenues ; le dirigeant gère seul.
+- Conciliation : difficulté existante ou prévisible, pas en cessation des paiements ou depuis moins de 45 jours ; conciliateur désigné pour 4 mois, prolongeable d'un mois (5 mois au total) ; rémunération à la charge de l'entreprise ; confidentielle sauf homologation ; en cas de mise en demeure ou de poursuites, délais de paiement de 2 ans au plus demandés au juge ; avant poursuites, report ou échelonnement de 5 mois au plus de la dette d'un créancier qui refuse ; accord constaté (confidentiel, exécutoire) ou homologué (publié) ; privilège de l'argent frais ; requête écrite avec état des créances et des dettes, échéancier, liste des principaux créanciers, comptes annuels ; en cas d'échec, sauvegarde (accélérée ou non), ou redressement/liquidation si cessation des paiements.
+
+## Refus du chèque par un professionnel (Service Public Entreprendre F22929)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22929
+Vérifié le 2026-12-24 (fiche « vérifiée le 04 août 2023 »).
+
+- Le professionnel peut refuser les chèques ou fixer un montant minimal ou maximal, s'il en informe clairement la clientèle (affichage, CGV) ; il peut exiger une pièce d'identité.
+- Adhérent d'un centre ou association de gestion agréé : accepter au moins le chèque ou la carte bancaire, avec la mention « Acceptant le règlement des sommes dues par carte bancaire » ; exceptions (petites ventes réglées d'usage en espèces, frais d'encaissement très élevés).
+- Refus sans information : amende jusqu'à 3 000 € (entrepreneur individuel) ou 15 000 € (société).
+
+## Rupture conventionnelle : indemnité et homologation (Service Public Entreprendre F19030 et F987)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F19030
+https://entreprendre.service-public.gouv.fr/vosdroits/F987
+Vérifié le 2026-12-24 (F19030 « vérifiée le 07 décembre 2026 », F987 « vérifiée le 20 novembre 2026 »).
+
+- Indemnité au moins égale à l'indemnité légale ou conventionnelle de licenciement ; indemnité légale : 8 mois d'ancienneté minimum, 1/4 de mois par année jusqu'à 10 ans, 1/3 au-delà, salaire de référence le plus favorable entre 12 et 3 derniers mois.
+- Rétractation 15 jours calendaires à partir du lendemain de la signature ; homologation : 15 jours ouvrables d'instruction, silence = homologation ; rupture au plus tôt le lendemain de l'homologation.
+
+## Points de vigilance du 2026-12-24
+
+- Contribution patronale sur l'indemnité de rupture conventionnelle : le taux de 40 % (LFSS 2026) n'est confirmé que par des sites privés ; urssaf.fr renvoie 503, legifrance.gouv.fr 403, et l'actualité Service Public A16711 (2023) donne encore 30 %. Ne pas l'écrire sans page officielle ouverte.
