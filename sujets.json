@@ -721,7 +721,8 @@
       "intention": "info",
       "angle": "Achats et extras payés avant l'événement, solde encaissé après : montant de l'acompte, échéancier d'un mariage, annulation, calcul de la marge par convive.",
       "priorite": 19,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-25",
       "rubrique": "Par métier",
       "sous_rubrique": "Restauration",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."

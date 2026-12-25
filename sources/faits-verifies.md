@@ -930,6 +930,31 @@ Vérifié le 2026-12-16 (page « vérifiée le 08 octobre 2026 »).
 - Forclusion : relevé à demander au juge-commissaire via le greffe dans les 6 mois de la publication au BODACC ; si accordé, déclaration dans le mois. État des créances déposé au greffe et publié au BODACC ; recours devant la cour d'appel dans le mois.
 - Ordre de paiement : salaires, frais de justice, dettes fiscales et sociales, puis créanciers munis de sûretés. Les créances postérieures au jugement sans privilège de paiement doivent être déclarées.
 
+## Services des traiteurs, code NAF 5621Z (Insee)
+
+https://www.insee.fr/fr/statistiques/7763792
+Vérifié le 2026-12-25.
+
+- Chiffre d'affaires hors taxes de la branche « services des traiteurs » (code 5621Z, secteur 562) : 1 649,8 millions d'euros en 2021 (16,4 % du CA du secteur 562), contre 1 370,3 millions en 2020 (14,1 %).
+- La page ne détaille pas le nombre d'entreprises, les effectifs ni la valeur ajoutée pour la seule branche 5621Z (ces indicateurs ne sont donnés que pour l'ensemble du secteur 562, qui inclut aussi la restauration collective) : ne pas les attribuer aux seuls traiteurs.
+
+## Acompte, avance, arrhes et avoir : engagement ferme ou dédit (Service Public)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F31187
+Vérifié le 2026-12-25 (complète la fiche déjà citée le 2026-11-27).
+
+- Montant de l'acompte : « librement déterminé par le vendeur », négociable avant la signature. Dès son versement, les deux parties sont engagées à exécuter le contrat.
+- Annulation par le client ayant versé un acompte : le professionnel peut réclamer le solde du prix ou l'exécution de la prestation en justice ; l'acompte n'est pas remboursé (sauf droit de rétractation prévu au contrat).
+- Annulation par le professionnel ayant reçu un acompte : il doit le rembourser ; le client peut aussi demander l'exécution forcée et des dommages et intérêts.
+- Arrhes : régime par défaut si rien n'est précisé. Chaque partie peut se dédire ; le client qui annule perd les arrhes, le professionnel qui annule les rembourse au double.
+
+## Devis obligatoire : la restauration événementielle n'est pas dans la liste (Service Public Entreprendre, F31144)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31144
+Vérifié le 2026-12-25 (complète la fiche déjà citée le 2026-11-27, pour un autre métier).
+
+- Activités où un devis écrit est légalement obligatoire : travaux et dépannage du bâtiment et de l'équipement de la maison, déménagement, location de véhicule (hors loueur longue durée), optique médicale, appareillage auditif, services à la personne (au-delà de 100 € TTC par mois), compensation de la perte d'autonomie, chirurgie esthétique, prestations funéraires. Le traiteur et la restauration événementielle n'y figurent pas.
+
 ## Revalorisations du Smic en 2026 (Service-Public.fr)
 
 https://www.service-public.gouv.fr/particuliers/actualites/A17008
