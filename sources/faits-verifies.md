@@ -1393,3 +1393,64 @@ Vérifié le 2026-12-24 (F19030 « vérifiée le 07 décembre 2026 », F987 « v
 ## Points de vigilance du 2026-12-24
 
 - Contribution patronale sur l'indemnité de rupture conventionnelle : le taux de 40 % (LFSS 2026) n'est confirmé que par des sites privés ; urssaf.fr renvoie 503, legifrance.gouv.fr 403, et l'actualité Service Public A16711 (2023) donne encore 30 %. Ne pas l'écrire sans page officielle ouverte.
+
+## Contrat d'apprentissage : salaire minimum et exonérations (Service Public Entreprendre, F2918)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F2918
+Vérifié le 2026-12-25 (page « vérifiée le 01 décembre 2026 », Smic de 1 897,35 €).
+
+- Salaire minimum brut mensuel en % du Smic : 16-17 ans 27 % (512,28 €), 39 % (739,97 €), 55 % (1 043,54 €) ; 18-20 ans 43 % (815,86 €), 51 % (967,65 €), 67 % (1 271,22 €) ; 21-25 ans 53 % (1 005,60 €), 61 % (1 157,38 €), 78 % (1 479,93 €), ou le même pourcentage du salaire conventionnel s'il est plus élevé ; 26 ans et plus : 100 % du Smic ou salaire conventionnel s'il est plus élevé (1re, 2e, 3e année).
+- Contrat débuté depuis le 1er mars 2025 : salaire exonéré de cotisations salariales, de CSG et de CRDS dans la limite de 50 % du Smic (948,68 €) ; exonéré d'impôt sur le revenu dans la limite du Smic annuel. La page ne traite pas des cotisations patronales.
+- Durée : 6 mois à 3 ans (4 ans pour un apprenti handicapé ou sportif de haut niveau). Le temps de formation en CFA est du temps de travail effectif.
+
+## Aides à l'embauche en apprentissage (Service Public Entreprendre, F23556)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F23556
+Vérifié le 2026-12-25 (page « vérifiée le 22 juillet 2026 »).
+
+- Aide unique (moins de 250 salariés, diplôme jusqu'au niveau 4) : 5 000 € maximum, première année seulement ; « aucune date de conclusion ou de début du contrat n'est imposée ». 6 000 € pour un apprenti handicapé.
+- Aide exceptionnelle (contrats conclus depuis le 8 mars 2026 et commençant avant le 1er janvier 2027) : moins de 250 salariés, 4 500 € (niveau 5) ou 2 000 € (jusqu'au niveau 7) ; 250 salariés et plus, 2 000 € / 1 500 € / 750 €. Aucun montant pour 2027 sur la page.
+- Versement automatique et mensuel, avant le paiement du salaire, dans la limite de 12 mois, proratisé si le contrat est rompu ; lié à la DSN ; contrat à transmettre à l'OPCO au plus tard 6 mois après sa conclusion.
+
+## Participation forfaitaire de 750 € (Service Public Entreprendre, F39190)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F39190
+Vérifié le 2026-12-25 (page « vérifiée le 02 juillet 2025 »).
+
+- Contrats conclus depuis le 1er juillet 2025 pour un diplôme ou titre de niveau bac+3 ou plus : 750 € par contrat, quelle que soit sa durée, facturés par le CFA à l'issue des 45 premiers jours de formation pratique. Rupture pendant ces 45 jours : 50 % du financement dû par l'OPCO pour la période, dans la limite de 750 €.
+
+## Taxe d'apprentissage (Service Public Entreprendre, F22574)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F22574
+Vérifié le 2026-12-25 (page « vérifiée le 01 décembre 2026 »).
+
+- Redevables : entreprises individuelles, sociétés et GIE à activité commerciale, artisanale ou industrielle, imposés en BIC ou à l'IS ; BNC et bénéfices agricoles non soumis.
+- Taux 0,68 % de la masse salariale : part principale 0,59 % déclarée et payée chaque mois avec la DSN (le 5 ou le 15 du mois suivant ; trimestriellement pour les TPE en paiement trimestriel) ; solde 0,09 % déclaré dans la DSN d'avril (CTP 995) et payé en mai N+1 (solde 2025 : 5 mai 2026 pour 50 salariés et plus sans décalage de paie, 15 mai 2026 pour les autres). Alsace-Moselle : 0,44 %, sans solde.
+- Exonérations : employeur d'apprenti dont la masse salariale du mois précédent ne dépasse pas 6 Smic mensuels (la page cite deux seuils, 11 384,10 € et 11 202,10 € : ne pas chiffrer) ; salaires des apprentis exclus de l'assiette sous 11 salariés. La contribution supplémentaire à l'apprentissage n'est pas détaillée (renvoi au BOSS).
+
+## Expert-comptable et commissaire aux comptes (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/gestion-financiere-comptable/expert-comptable-commissaire-aux
+Vérifié le 2026-12-25 (page publiée en juillet 2026).
+
+- Recours à l'expert-comptable : « Obligation d'y recourir : Non » ; l'entreprise peut tenir elle-même sa comptabilité, mais doit respecter ses obligations comptables. Seul un membre inscrit à l'Ordre des experts-comptables peut effectuer des travaux de tenue pour le compte d'une entreprise.
+- Commissaire aux comptes obligatoire, dès l'exercice suivant, au-delà de 2 des 3 seuils à la clôture : 5 M€ de bilan, 10 M€ de chiffre d'affaires HT, 50 salariés.
+
+## Dépôt des comptes annuels : précisions (Service Public Entreprendre, F31214)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31214
+Vérifié le 2026-12-25 (page « vérifiée le 11 juin 2025 »).
+
+- Micro-entreprise comptable (2 des 3 seuils non dépassés : 450 000 € de bilan, 900 000 € de chiffre d'affaires net, 10 salariés) : bilan et compte de résultat, annexe en principe non exigée ; déclaration de confidentialité possible. Petite entreprise (7,5 M€, 15 M€, 50 salariés) : confidentialité du seul compte de résultat.
+- Approbation sous 6 mois (SA, SARL, EURL) ; délai fixé librement par les associés en SAS/SASU. Dépôt : 1 mois après l'approbation (papier, sur place), 2 mois en ligne. Non-dépôt : 1 500 €, 3 000 € en récidive ; injonction du président du tribunal, souvent sous astreinte.
+
+## Livret A : pas pour les sociétés commerciales (Service Public, F2365)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2365
+Vérifié le 2026-12-25 (page « vérifiée le 01 août 2026 »).
+
+- Personnes morales autorisées : associations sans but lucratif non soumises à l'IS, syndicats de copropriétaires, organismes HLM ; aucune société commerciale. Taux de 1,7 % du 1er août 2026 au 31 janvier 2027.
+
+## Points de vigilance du 2026-12-25
+
+- impots.gouv.fr affichait une page de maintenance ; economie.gouv.fr et legifrance.gouv.fr renvoyaient 403. La fiche prime de partage de la valeur (F35235, vérifiée le 01/12/2026) ne couvre que les primes versées jusqu'au 31/12/2026 : aucun régime 2027 sur une page officielle ouverte.

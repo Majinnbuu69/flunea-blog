@@ -1985,10 +1985,11 @@
       "intention": "howto",
       "angle": "Calculer d'abord ce qui est vraiment disponible (point bas sur 13 semaines plus une marge), puis compte à terme ou compte rémunéré (règles générales sourcées, aucun taux de banque) ; piège du placement bloqué avant une échéance fiscale.",
       "priorite": 192,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-25 : aucune page officielle accessible sur le compte à terme (economie.gouv.fr en 403, rien sur service-public ni bpifrance-creation). Seul fait vérifié : une société ne peut pas ouvrir de Livret A (service-public F2365). À reprendre avec une source officielle sur le compte à terme."
     },
     {
       "slug": "refuser-paiement-cheque-professionnel",
@@ -2010,10 +2011,11 @@
       "intention": "info",
       "angle": "Obligations comptables réelles selon la forme (à sourcer sur service-public ou bpifrance-creation), ce que l'expert-comptable fait et ne fait pas (il ne pilote pas la trésorerie de la semaine), sans prix de cabinet.",
       "priorite": 194,
-      "statut": "question",
+      "statut": "a_revoir",
       "rubrique": "Outils et comparatifs",
       "sous_rubrique": "Comptabilité ou trésorerie",
-      "faits": "page officielle à ouvrir"
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-25 par la 2e relecture (7/10, À CORRIGER) : l'exemple chiffré (SASU, dividende de juillet 2027) oubliait les acomptes d'IS dus en 2027 dès que l'IS de 2026 dépasse 3 000 € (premier acompte le 15 juin), ce qui sous-estimait le point bas d'août. Faits déjà vérifiés et réutilisables : Bpifrance Création (pas d'obligation, monopole de l'Ordre, seuils du commissaire aux comptes) et F31214, voir faits-verifies.md du 2026-12-25."
     },
     {
       "slug": "cout-apprenti-employeur",
@@ -2024,8 +2026,9 @@
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Embaucher",
       "priorite": 195,
-      "statut": "question",
-      "faits": "page officielle à ouvrir"
+      "statut": "publie",
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-25"
     },
     {
       "slug": "fournisseur-ne-livre-pas-acompte",
@@ -2036,8 +2039,9 @@
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Fournisseurs",
       "priorite": 196,
-      "statut": "question",
-      "faits": "page officielle à ouvrir"
+      "statut": "a_revoir",
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-25 : les règles de résolution du contrat et d'exception d'inexécution (Code civil, art. 1217 et suivants) ne sont lisibles que sur Légifrance, en 403 ce jour ; aucune fiche Service Public ne couvre ce cas entre professionnels."
     },
     {
       "slug": "prime-partage-valeur-tpe",
@@ -2048,8 +2052,9 @@
       "rubrique": "Diriger son entreprise",
       "sous_rubrique": "Rentabilité et charges",
       "priorite": 197,
-      "statut": "question",
-      "faits": "page officielle à ouvrir"
+      "statut": "a_revoir",
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-25 : la fiche F35235 (vérifiée le 01/12/2026) ne donne le régime d'exonération que jusqu'au 31/12/2026 ; le régime 2027 (LFSS 2027 adoptée le 18/12/2026) n'est publié sur aucune page officielle ouverte. À reprendre après publication au Journal officiel et mise à jour de F35235."
     },
     {
       "slug": "taxe-apprentissage-quand-payer",
@@ -2060,8 +2065,9 @@
       "rubrique": "Payer et négocier",
       "sous_rubrique": "Charges sociales et impôts",
       "priorite": 198,
-      "statut": "question",
-      "faits": "page officielle à ouvrir"
+      "statut": "publie",
+      "faits": "page officielle à ouvrir",
+      "publie_le": "2026-12-25"
     },
     {
       "slug": "saisie-compte-bancaire-professionnel",
@@ -2133,6 +2139,66 @@
       "sous_rubrique": "Charges sociales et impôts",
       "faits": "page officielle à ouvrir",
       "priorite": 204,
+      "statut": "question"
+    },
+    {
+      "slug": "mutuelle-entreprise-obligatoire-cout",
+      "question": "Mutuelle d'entreprise obligatoire : combien paie l'employeur ?",
+      "mot_cle": "mutuelle entreprise obligatoire employeur",
+      "intention": "info",
+      "angle": "Obligation dès le premier salarié et part minimale de l'employeur (à sourcer sur service-public), dispenses possibles du salarié, cotisation prélevée chaque mois ; budget annuel d'une TPE de 3 salariés et place dans la prévision. Aucun tarif d'assureur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 205,
+      "statut": "question"
+    },
+    {
+      "slug": "caution-personnelle-pret-professionnel",
+      "question": "Faut-il donner une caution personnelle pour un prêt professionnel ?",
+      "mot_cle": "caution personnelle prêt professionnel",
+      "intention": "info",
+      "angle": "Ce que la banque demande et pourquoi (faits Bpifrance Création déjà vérifiés : caution généralement exigée, nantissement), règles de proportionnalité et d'information de la caution à sourcer, alternatives (garantie, apport) ; effet d'un refus de caution sur le plan de financement et le point bas. Distinct de banque-refuse-pret-professionnel.",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Prêts et facilités de caisse",
+      "faits": "page officielle à ouvrir",
+      "priorite": 206,
+      "statut": "question"
+    },
+    {
+      "slug": "maintien-salaire-arret-maladie-employeur",
+      "question": "Arrêt maladie d'un salarié : combien coûte le maintien de salaire à l'employeur ?",
+      "mot_cle": "maintien de salaire arrêt maladie employeur",
+      "intention": "info",
+      "angle": "Conditions d'ancienneté, délai de carence et durée du complément employeur (à sourcer sur service-public), subrogation ou non et son effet sur le compte (l'employeur avance puis perçoit les indemnités journalières) ; exemple d'un arrêt de 6 semaines dans une TPE de 4 salariés.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 207,
+      "statut": "question"
+    },
+    {
+      "slug": "prime-precarite-cdd-montant",
+      "question": "Prime de précarité : combien et quand la payer ?",
+      "mot_cle": "prime de précarité",
+      "intention": "info",
+      "angle": "Montant (pourcentage de la rémunération brute, à sourcer sur service-public F803), cas où elle n'est pas due (faits déjà vérifiés), versement avec le dernier salaire ; effet d'une fin de CDD saisonnier ou de remplacement sur le mois de sortie. Distinct de cout-salarie-smic-employeur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 208,
+      "statut": "question"
+    },
+    {
+      "slug": "logiciel-caisse-certifie-obligatoire",
+      "question": "Logiciel de caisse certifié : est-ce obligatoire ?",
+      "mot_cle": "logiciel de caisse certifié obligatoire",
+      "intention": "info",
+      "angle": "Qui est concerné (assujettis à la TVA qui enregistrent des paiements de clients particuliers), attestation ou certificat, amende en cas d'absence (à lire sur impots.gouv ou BOFiP) ; distinguer caisse, comptabilité et prévision de trésorerie. Aucun nom d'éditeur.",
+      "rubrique": "Outils et comparatifs",
+      "sous_rubrique": "Tableur ou logiciel",
+      "faits": "page officielle à ouvrir",
+      "priorite": 209,
       "statut": "question"
     }
   ]
