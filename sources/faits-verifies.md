@@ -1454,3 +1454,46 @@ Vérifié le 2026-12-25 (page « vérifiée le 01 août 2026 »).
 ## Points de vigilance du 2026-12-25
 
 - impots.gouv.fr affichait une page de maintenance ; economie.gouv.fr et legifrance.gouv.fr renvoyaient 403. La fiche prime de partage de la valeur (F35235, vérifiée le 01/12/2026) ne couvre que les primes versées jusqu'au 31/12/2026 : aucun régime 2027 sur une page officielle ouverte.
+
+## Gratification minimale d'un stagiaire (Service Public Entreprendre, F32131) et plafond horaire 2027 (Service Public, A15386)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F32131
+https://www.service-public.gouv.fr/entreprendre/actualites/A15386
+Vérifié le 2026-12-26 (F32131 « vérifiée le 01 janvier 2026 » ; A15386 publiée le 19/10/2026, mise à jour le 02/12/2026).
+
+- Gratification obligatoire au-delà de 2 mois consécutifs (44 jours à 7 h) ou à partir de la 309e heure, sur une même année scolaire ou universitaire ; montant minimal = 15 % du plafond horaire de la Sécurité sociale, soit 4,50 € (30 € × 0,15). Due dès le 1er jour, versée à la fin de chaque mois ; versement sur les heures réelles ou lissé (exemple de la fiche : 441 heures, 1 984,50 €, soit 661,50 € par mois).
+- Jusqu'à 4,50 € de l'heure, pas de cotisations ; une gratification conventionnelle supérieure est soumise à cotisations et contributions sociales (calcul non détaillé). Interruption temporaire : réajustement sur les heures réelles ; congé maternité, paternité, adoption : prise en compte de la gratification non obligatoire. La fiche ne parle ni de titres-restaurant ni de frais de transport.
+- Plafond 2027 (arrêté du 18 novembre 2026, JO du 28 novembre 2026) : 48 900 € par an, 4 075 € par mois (4 005 € en 2026), 224 € par jour, 30 € de l'heure. La gratification minimale reste donc à 4,50 € de l'heure en 2027.
+
+## Saisies sur compte bancaire (Banque de France) et saisie administrative à tiers détenteur (Service Public, F31716)
+
+https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/saisies-sur-compte
+https://www.service-public.gouv.fr/particuliers/vosdroits/F31716
+Vérifié le 2026-12-26 (Banque de France « mise à jour le 15 septembre 2026 » ; F31716 « vérifiée le 01 avril 2026 »). Pages écrites pour les particuliers : rien sur les comptes de société.
+
+- Saisie administrative à tiers détenteur (SATD) : administration (État, commune, hôpital) ; dette de moins de 2 000 € : seule la somme due est bloquée 15 jours ; au-delà, tous les comptes bloqués 15 jours. Contestation sous 2 mois après notification, auprès de l'administration à l'origine de la saisie (F31716 : par écrit à la DDFIP qui l'a décidée ; 2 mois pour répondre, silence = rejet). Frais bancaires : 10 % du montant dû au plus, plafonnés à 100 €.
+- F31716 : avis notifié simultanément au tiers et au débiteur ; le tiers verse la somme dans les 30 jours ; seuls les montants présents à la date d'envoi de l'avis à la banque (chèque remis avant compris) sont prélevés ; solde bancaire insaisissable 651,69 €.
+- Saisie-attribution : particulier ou entreprise muni d'une décision de justice reconnaissant la dette ; acte d'un commissaire de justice ; blocage immédiat 15 jours, puis seule la somme calculée reste bloquée ; contestation sous 1 mois après l'acte du commissaire de justice, par assignation devant le juge de l'exécution ; frais bancaires non plafonnés légalement.
+
+## Créances irrécouvrables, compléments (BOFiP BOI-TVA-DED-40-10-20)
+
+https://bofip.impots.gouv.fr/doctrine/pgp/1100-PGP
+Vérifié le 2026-12-26.
+
+- § 40, cas admis hors procédure collective : débiteur disparu sans laisser d'adresse ; chèque sans provision après avoir exercé toutes les voies de recours ; indemnité d'un assureur-crédit constatant l'échec du recouvrement.
+- § 110 : justification par un duplicata de la facture initiale (prix net et TVA) portant la mention « Facture demeurée impayée pour la somme de … », ou un état récapitulatif comportant les mêmes informations ; copie conservée.
+- § 130 : liquidation clôturée pour insuffisance d'actif : imputation possible jusqu'au 31 décembre de la deuxième année suivant le jugement de clôture.
+
+## Recouvrement amiable en cas de différend (Service Public Entreprendre, F38586) et injonction de payer (F38156)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38586
+https://entreprendre.service-public.gouv.fr/vosdroits/F38156
+Vérifié le 2026-12-26 (F38586 « vérifiée le 27 novembre 2024 », ne concerne pas les micro-entrepreneurs ; F38156 « vérifiée le 19 décembre 2026 »).
+
+- F38586 : lorsque l'impayé est lié à un différend, une relance n'est pas nécessaire ; une solution au litige doit être trouvée avant toute opération de recouvrement amiable ; la relance n'est pas un préalable obligatoire à la mise en demeure. Rien sur l'avoir ni sur la partie non contestée.
+- F38156 : créance « certaine, liquide et exigible, c'est-à-dire qu'elle ne peut pas raisonnablement être contestée par le débiteur » ; frais de greffe 33,47 € au tribunal de commerce.
+
+## Indemnités kilométriques du gérant de SARL : sources insuffisantes (vérifié le 2026-12-26)
+
+- Barème kilométrique publié le 9 avril 2026 pour les revenus 2025 (https://www.service-public.gouv.fr/particuliers/actualites/A14686) : 5 CV, jusqu'à 5 000 km, d × 0,636 ; de 5 001 à 20 000 km, (d × 0,357) + 1 395 ; au-delà, d × 0,427 ; majoration de 20 % pour les véhicules électriques.
+- BOFiP BOI-RSA-GER-20 (version du 12/09/2012) : frais de déplacement non justifiés remboursés au gérant majoritaire = élément de la rémunération (§ 80) ; allocations pour frais réels exonérées si utilisées conformément à leur objet (§ 100) ; rien sur le barème kilométrique. La page impots.gouv.fr « Je suis gérant d'une société, puis-je bénéficier des frais réels ? » était en maintenance.

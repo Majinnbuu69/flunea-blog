@@ -2078,8 +2078,9 @@
       "rubrique": "Financer son activité",
       "sous_rubrique": "Banque et découvert",
       "priorite": 199,
-      "statut": "question",
-      "faits": "page officielle à ouvrir"
+      "statut": "a_revoir",
+      "faits": "page officielle à ouvrir",
+      "note": "Écarté le 2026-12-26 : relecture finale À CORRIGER. Les sources (Banque de France saisies-sur-compte, Service Public F31716) sont écrites pour les particuliers ; la règle des 2 000 € et des 15 jours appliquée à une société n'est pas confirmée. Trouver une page officielle sur la saisie d'un compte d'entreprise (ou faire confirmer par la banque dans le texte) et ajouter les frais de saisie à l'exemple."
     },
     {
       "slug": "recuperer-tva-facture-impayee",
@@ -2091,7 +2092,8 @@
       "sous_rubrique": "TVA",
       "faits": "page officielle à ouvrir",
       "priorite": 200,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-26"
     },
     {
       "slug": "client-conteste-facture",
@@ -2103,7 +2105,8 @@
       "sous_rubrique": "Relances et recouvrement",
       "faits": "page officielle à ouvrir",
       "priorite": 201,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-26"
     },
     {
       "slug": "cout-stagiaire-entreprise",
@@ -2115,7 +2118,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 202,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-26"
     },
     {
       "slug": "indemnites-kilometriques-gerant-sarl",
@@ -2127,7 +2131,8 @@
       "sous_rubrique": "Rémunération du dirigeant",
       "faits": "page officielle à ouvrir",
       "priorite": 203,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-26 : pas de source officielle à jour sur le remboursement au barème au gérant majoritaire ou minoritaire. BOFiP BOI-RSA-GER-20 date de 2012 et ne parle pas du barème ; la page impots.gouv « gérant, frais réels » était en maintenance. Barème 2026 vérifié (voir faits-verifies.md)."
     },
     {
       "slug": "date-limite-dsn",
@@ -2199,6 +2204,66 @@
       "sous_rubrique": "Tableur ou logiciel",
       "faits": "page officielle à ouvrir",
       "priorite": 209,
+      "statut": "question"
+    },
+    {
+      "slug": "titres-restaurant-obligatoire-employeur",
+      "question": "Les titres-restaurant sont-ils obligatoires pour l'employeur ?",
+      "mot_cle": "ticket restaurant obligatoire employeur",
+      "intention": "info",
+      "angle": "Obligation ou non selon la convention collective et le local de restauration, part patronale entre 50 et 60 % et plafond d'exonération de l'année (à lire sur service-public ou urssaf), coût mensuel pour une TPE de 4 salariés et date de prélèvement de l'émetteur dans la prévision. Aucun nom d'émetteur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 210,
+      "statut": "question"
+    },
+    {
+      "slug": "date-limite-liasse-fiscale-2027",
+      "question": "Quelle est la date limite de dépôt de la liasse fiscale en 2027 ?",
+      "mot_cle": "date limite liasse fiscale 2027",
+      "intention": "info",
+      "angle": "Date de dépôt pour un exercice clos le 31 décembre 2026 et délai de télédéclaration (à lire dans le calendrier fiscal 2027 de impots.gouv), lien avec le solde d'IS du 15 mai et l'acompte suivant ; caler le rendez-vous de bilan et la sortie d'argent dans la prévision. Distinct de acomptes-impot-societes-dates.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "Charges sociales et impôts",
+      "faits": "page officielle à ouvrir",
+      "priorite": 211,
+      "statut": "question"
+    },
+    {
+      "slug": "tva-repas-affaires-recuperable",
+      "question": "La TVA sur un repas d'affaires est-elle récupérable ?",
+      "mot_cle": "tva repas d'affaires récupérable",
+      "intention": "info",
+      "angle": "Conditions de déduction (intérêt de l'entreprise, facture au nom de l'entreprise, repas pris seul ou avec un client, boissons alcoolisées) à sourcer sur BOFiP ou impots.gouv, taux de 10 % ; effet sur la TVA trimestrielle 2027 d'un commercial qui invite deux clients par semaine. Distinct de tva-recuperable-carburant.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "TVA",
+      "faits": "page officielle à ouvrir",
+      "priorite": 212,
+      "statut": "question"
+    },
+    {
+      "slug": "frais-rejet-prelevement-professionnel",
+      "question": "Prélèvement rejeté sur un compte pro : combien de frais ?",
+      "mot_cle": "frais rejet prélèvement professionnel",
+      "intention": "howto",
+      "angle": "Plafond des frais de rejet (article D. 133-6 du Code monétaire et financier, à lire sur Légifrance ou service-public, et à vérifier pour un compte professionnel), conséquences chez le créancier (URSSAF, fournisseur), que faire le jour du rejet ; prévoir les prélèvements de début de mois pour ne pas les rejeter. Distinct de gerer-decouvert-bancaire-professionnel.",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Banque et découvert",
+      "faits": "page officielle à ouvrir",
+      "priorite": 213,
+      "statut": "question"
+    },
+    {
+      "slug": "rc-pro-obligatoire",
+      "question": "La RC Pro est-elle obligatoire ?",
+      "mot_cle": "rc pro obligatoire",
+      "intention": "info",
+      "angle": "Professions où l'assurance de responsabilité civile professionnelle est obligatoire et décennale du bâtiment (à sourcer sur service-public ou bpifrance-creation), mentions sur les devis ; budget annuel et date de prélèvement dans la prévision d'un créateur. Aucun tarif d'assureur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Créer et lancer",
+      "faits": "page officielle à ouvrir",
+      "priorite": 214,
       "statut": "question"
     }
   ]
