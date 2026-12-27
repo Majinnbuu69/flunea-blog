@@ -1497,3 +1497,52 @@ Vérifié le 2026-12-26 (F38586 « vérifiée le 27 novembre 2024 », ne concern
 
 - Barème kilométrique publié le 9 avril 2026 pour les revenus 2025 (https://www.service-public.gouv.fr/particuliers/actualites/A14686) : 5 CV, jusqu'à 5 000 km, d × 0,636 ; de 5 001 à 20 000 km, (d × 0,357) + 1 395 ; au-delà, d × 0,427 ; majoration de 20 % pour les véhicules électriques.
 - BOFiP BOI-RSA-GER-20 (version du 12/09/2012) : frais de déplacement non justifiés remboursés au gérant majoritaire = élément de la rémunération (§ 80) ; allocations pour frais réels exonérées si utilisées conformément à leur objet (§ 100) ; rien sur le barème kilométrique. La page impots.gouv.fr « Je suis gérant d'une société, puis-je bénéficier des frais réels ? » était en maintenance.
+
+## DSN : relecture du tableau des dates de paiement (Service Public Entreprendre, F34059)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F34059
+Vérifié le 2026-12-27 (page « vérifiée le 04 mai 2026 »).
+
+- Les dates « 10 / 25 du mois » (11 à 49 salariés) et « 25 du mois » relèvent de la section **régime agricole** de la page, pas du régime général (relecture indépendante du 27/12). Régime général : moins de 50 salariés, cotisations le 15 de M+1 quelle que soit la date de paie ; 50 salariés et plus, salaires versés en M : le 5 de M+1, salaires versés en M+1 : le 15 de M+1. Ne jamais écrire « le 25 » pour le régime général.
+- Autres pénalités : oubli de déclaration d'un salarié 60 € par salarié et par mois sauf régularisation sous 30 jours ; fausses rémunérations 40,05 € par salarié ; fausses informations sur les salariés 13,22 €.
+
+## Complémentaire santé d'entreprise (Service Public Entreprendre, F33754)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F33754
+Vérifié le 2026-12-27 (page « vérifiée le 20 janvier 2026 »).
+
+- Tout employeur du secteur privé (entreprise, association) doit proposer une complémentaire santé collective à ses salariés, quelle que soit leur ancienneté ; le particulier employeur d'un salarié à domicile n'est pas concerné.
+- Part de l'employeur : au moins 50 % de la cotisation.
+- Panier minimal : ticket modérateur sur les consultations et actes remboursables (sauf exceptions), forfait journalier hospitalier, prothèses dentaires et orthodontie à 125 % du tarif conventionnel, optique forfaitaire sur 2 ans (au moins 100 € correction simple, 150 € voire 200 € correction complexe).
+- Dispenses sur demande du salarié, notamment : CDD ou intérim de moins de 3 mois, temps partiel jusqu'à 15 heures par semaine, salarié déjà couvert (assurance individuelle, complémentaire santé solidaire, autre contrat collectif obligatoire y compris comme ayant droit). Un accord de branche ou d'entreprise peut prévoir un « versement santé » pour les contrats courts et le temps partiel : il est versé aux salariés dispensés (s'ils ont un contrat responsable), entièrement financé par l'employeur, avec un montant de référence de 22,27 € en 2026 selon la relecture du 27/12 (à rouvrir avant usage). La page ne mentionne aucune sanction ni aucun tarif.
+
+## La caution (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/financements/dispositifs-garantie/caution
+Vérifié le 2026-12-27 (page publiée en septembre 2026).
+
+- Pour un prêt bancaire, le dirigeant doit souvent se porter caution personnelle, parfois avec son conjoint. Caution simple : paie seulement après défaillance du débiteur. Caution solidaire (fréquente) : paie la totalité dès la défaillance, renonce aux bénéfices de discussion et de division.
+- L'acte indique le montant maximal (intérêts, frais et accessoires compris) ; la personne physique écrit elle-même qu'elle s'engage dans cette limite. Par défaut tout le patrimoine est engagé ; un cautionnement réel (limité à un bien) se négocie. Durée déterminée ou indéterminée (résiliation pour l'avenir possible dans ce second cas).
+- Cautionnement d'une personne physique manifestement disproportionné à ses revenus et à son patrimoine : non annulé mais réduit au montant qu'elle pouvait garantir au moment de l'engagement.
+- Information annuelle par le créancier professionnel : montant et terme de l'engagement, faculté de résilier si durée indéterminée.
+- Régime de communauté : seuls les biens propres et revenus de la caution sont engagés, sauf consentement exprès du conjoint. Ne pas confondre avec une garantie à première demande (engagement autonome).
+- Garantie Création de Bpifrance : jusqu'à 60 % du prêt, entreprises de moins de 3 ans ; commission prélevée par l'organisme garant sur le montant garanti.
+
+## Complément de salaire de l'employeur en arrêt maladie (Service Public, F3053)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F3053
+Vérifié le 2026-12-27 (page « vérifiée le 01 décembre 2026 », intitulée « Arrêt maladie : indemnités journalières versées au salarié »).
+
+- Conditions cumulatives : 1 an d'ancienneté au 1er jour d'absence ; certificat transmis sous 48 heures ; assuré social ; soins en France ou dans l'EEE ; exclus : travailleurs à domicile, saisonniers, intermittents, temporaires.
+- Carence employeur de 7 jours (complément à partir du 8e jour, sauf convention plus favorable) ; dès le 1er jour en cas d'accident du travail ou de maladie professionnelle.
+- 90 % de la rémunération brute, puis 66,66 % ; durées : 1 à 5 ans 30 + 30 jours ; +10 jours à chaque taux par tranche de 5 ans ; 31 ans et plus 90 + 90 jours. Jours déjà payés par l'employeur dans les 12 mois précédents déduits. Complément = rémunération garantie moins les IJ (montant intégral) et les prestations de prévoyance.
+- IJ de la Sécurité sociale : 50 % du salaire journalier de base, plafonnées à 42,97 € bruts par jour, 3 jours de carence. La page ne traite pas de la subrogation (economie.gouv.fr en 403 le 27/12/2026).
+
+## Prime de précarité : relecture (Service Public, F803)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F803
+Vérifié le 2026-12-27 (page « vérifiée le 06 octobre 2026 »).
+
+- Montant : au minimum 10 % de la rémunération brute totale versée pendant le contrat ; versée en principe à la fin d'un CDD classique et d'un contrat de travail temporaire.
+- Non due (CDD) : faute grave, rupture anticipée à l'initiative du salarié, force majeure, refus d'un CDI proposé en fin de CDD ; intérim : mêmes exceptions sauf le refus de CDI.
+- En principe non versée (sauf convention collective) : contrat de professionnalisation, CUI-PEC, CAE, apprentissage, contrat d'usage, contrat saisonnier. Contrat étudiant pendant les vacances scolaires : selon les usages de l'entreprise. La page ne traite pas des cotisations sur la prime ni d'un taux de 6 %.

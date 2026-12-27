@@ -2144,7 +2144,8 @@
       "sous_rubrique": "Charges sociales et impôts",
       "faits": "page officielle à ouvrir",
       "priorite": 204,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Article écarté le 2026-12-27 : la relecture a trouvé une ligne « 25 du mois » pour les 11 à 49 salariés, tirée de la section régime agricole de F34059 (régime général : le 15 quelle que soit la date de paie). Réécrire en s'en tenant au régime général ; ne pas dire que Flunea détecte seul les prélèvements récurrents."
     },
     {
       "slug": "mutuelle-entreprise-obligatoire-cout",
@@ -2156,7 +2157,8 @@
       "sous_rubrique": "Rentabilité et charges",
       "faits": "page officielle à ouvrir",
       "priorite": 205,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Article écarté le 2026-12-27 : relecture PASS mais note de 6/10. Peu de leviers de trésorerie ; le « versement santé » aux salariés dispensés (financé par l'employeur, montant de référence sur F33754) manquait et était mal décrit. Reprendre avec un angle plus utile (coût réel des dispenses, versement santé, choix du taux employeur)."
     },
     {
       "slug": "caution-personnelle-pret-professionnel",
@@ -2168,7 +2170,8 @@
       "sous_rubrique": "Prêts et facilités de caisse",
       "faits": "page officielle à ouvrir",
       "priorite": 206,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Article écarté le 2026-12-27 : attribution sans source (« forme fréquente selon Bpifrance Création »), tableau caution simple / solidaire peu clair (la différence tient au bénéfice de discussion et de division). Reprendre avec la page Bpifrance « La caution » et la clause liant l'engagement aux fonctions du dirigeant."
     },
     {
       "slug": "maintien-salaire-arret-maladie-employeur",
@@ -2180,7 +2183,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 207,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-27"
     },
     {
       "slug": "prime-precarite-cdd-montant",
@@ -2192,7 +2196,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 208,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Article écarté le 2026-12-27 : explication fausse du creux d'avril (salaire de la titulaire présenté comme s'ajoutant) et indemnité compensatrice de congés payés non nommée faute de source. Trouver une page officielle sur l'indemnité compensatrice avant de reprendre."
     },
     {
       "slug": "logiciel-caisse-certifie-obligatoire",
@@ -2264,6 +2269,66 @@
       "sous_rubrique": "Créer et lancer",
       "faits": "page officielle à ouvrir",
       "priorite": 214,
+      "statut": "question"
+    },
+    {
+      "slug": "remboursement-transport-salarie-obligatoire",
+      "question": "Remboursement du transport d'un salarié : est-ce obligatoire ?",
+      "mot_cle": "remboursement transport salarié obligatoire",
+      "intention": "info",
+      "angle": "Prise en charge obligatoire d'au moins 50 % de l'abonnement de transport public (à lire sur entreprendre.service-public F37900 ou F19846), base tarif 2e classe, cas du temps partiel, justificatif et mention sur la paie ; coût annuel pour une TPE de 3 salariés franciliens et place dans la paie du mois. Aucun tarif de transporteur non sourcé.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 215,
+      "statut": "question"
+    },
+    {
+      "slug": "calcul-indemnite-conges-payes",
+      "question": "Comment calculer l'indemnité de congés payés ?",
+      "mot_cle": "calcul indemnité congés payés",
+      "intention": "howto",
+      "angle": "Règle du dixième ou maintien de salaire, la plus favorable au salarié (à sourcer sur service-public ou Légifrance, article L3141-24), éléments inclus ; effet de l'été sur la paie d'une TPE et de l'indemnité compensatrice en fin de contrat. Distinct de conges-payes-intemperies-btp (caisse BTP).",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 216,
+      "statut": "question"
+    },
+    {
+      "slug": "pret-honneur-creation-entreprise",
+      "question": "Prêt d'honneur : comment l'obtenir et pour quel montant ?",
+      "mot_cle": "prêt d'honneur",
+      "intention": "info",
+      "angle": "Prêt personnel sans intérêt ni garantie accordé au créateur par un réseau d'accompagnement, effet de levier sur le prêt bancaire (à lire sur bpifrance-creation.fr) ; remboursement par le dirigeant et non par l'entreprise, donc effet sur sa rémunération et le plan de trésorerie de lancement. Aucun montant de réseau sans source officielle. Distinct de garantie-bpifrance-pret-tpe et caution-personnelle-pret-professionnel.",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Prêts et facilités de caisse",
+      "faits": "page officielle à ouvrir",
+      "priorite": 217,
+      "statut": "question"
+    },
+    {
+      "slug": "taxe-fonciere-locataire-local-commercial",
+      "question": "Taxe foncière d'un local commercial : le locataire doit-il la payer ?",
+      "mot_cle": "taxe foncière locataire local commercial",
+      "intention": "info",
+      "angle": "Redevable : le propriétaire au 1er janvier ; refacturation au locataire seulement si le bail le prévoit (à sourcer sur impots.gouv ou service-public, liste des charges du bail commercial) ; date de l'avis et de la refacturation en fin d'année, provision mensuelle dans la prévision d'un commerçant. Distinct de quand-payer-cfe et loyer-commercial-impossible-payer.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "Charges sociales et impôts",
+      "faits": "page officielle à ouvrir",
+      "priorite": 218,
+      "statut": "question"
+    },
+    {
+      "slug": "tva-cadeaux-clients-recuperable",
+      "question": "La TVA sur les cadeaux clients est-elle récupérable ?",
+      "mot_cle": "tva cadeaux clients",
+      "intention": "info",
+      "angle": "Seuil de valeur unitaire en dessous duquel la TVA est déductible (73 € TTC selon des sources privées, à confirmer sur BOFiP ou impots.gouv), effet tout ou rien au-delà, frais de port inclus ; coffrets de fin d'année d'un artisan et effet sur la TVA à payer en janvier. Distinct de tva-repas-affaires-recuperable et tva-recuperable-carburant.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "TVA",
+      "faits": "page officielle à ouvrir",
+      "priorite": 219,
       "statut": "question"
     }
   ]
