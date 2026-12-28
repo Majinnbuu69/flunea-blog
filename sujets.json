@@ -2210,7 +2210,8 @@
       "sous_rubrique": "Tableur ou logiciel",
       "faits": "page officielle à ouvrir",
       "priorite": 209,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-28"
     },
     {
       "slug": "titres-restaurant-obligatoire-employeur",
@@ -2222,7 +2223,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 210,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-28"
     },
     {
       "slug": "date-limite-liasse-fiscale-2027",
@@ -2234,7 +2236,8 @@
       "sous_rubrique": "Charges sociales et impôts",
       "faits": "page officielle à ouvrir",
       "priorite": 211,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-28 par la relecture (2e passe, 7/10, À CORRIGER) : calendrier fiscal de mai 2027 en maintenance pendant la relecture (dates EI BIC/BNC et taux de 3,3 % non revérifiables), risque de minoration des acomptes présenté sans la majoration du BOFiP § 340, et recoupement avec acomptes-impot-societes-dates, cloture-exercice-tresorerie et taxe-apprentissage-quand-payer. À reprendre avec un angle propre (rétroplanning de la liasse avec le comptable) et en attribuant les dates à F23575."
     },
     {
       "slug": "tva-repas-affaires-recuperable",
@@ -2246,7 +2249,8 @@
       "sous_rubrique": "TVA",
       "faits": "page officielle à ouvrir",
       "priorite": 212,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-28 par la relecture (2e passe, 7/10, À CORRIGER) : page impots.gouv « Comment déduire la TVA sur mes achats ? » en maintenance pendant la relecture, donc liste des exclusions (dont le seuil de 65 € TTC) et absence des repas dans cette liste non revérifiables ; formulation trop large sur le trimestriel (oublie le seuil de 1 100 000 € et l'option mensuelle). Faits relevés le 2026-12-28 dans faits-verifies.md ; trouver aussi un texte BOFiP explicite sur les frais de restaurant."
     },
     {
       "slug": "frais-rejet-prelevement-professionnel",
@@ -2258,7 +2262,8 @@
       "sous_rubrique": "Banque et découvert",
       "faits": "page officielle à ouvrir",
       "priorite": 213,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-28"
     },
     {
       "slug": "rc-pro-obligatoire",
@@ -2330,6 +2335,66 @@
       "sous_rubrique": "TVA",
       "faits": "page officielle à ouvrir",
       "priorite": 219,
+      "statut": "question"
+    },
+    {
+      "slug": "cheque-cadeau-salarie-plafond",
+      "question": "Chèque cadeau salarié : quel plafond d'exonération ?",
+      "mot_cle": "chèque cadeau salarié plafond",
+      "intention": "info",
+      "angle": "Seuil de 5 % du plafond mensuel de la Sécurité sociale par événement et par année (à lire sur urssaf.fr ou entreprendre.service-public, valeur 2027), liste des événements admis, effet tout ou rien en cas de dépassement selon des sources privées à confirmer ; budget de Noël d'une TPE de 6 salariés et date de la commande dans la prévision. Aucun nom d'émetteur. Distinct de prime-fin-annee-tresorerie et titres-restaurant-obligatoire-employeur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 220,
+      "statut": "question"
+    },
+    {
+      "slug": "clause-reserve-propriete",
+      "question": "Clause de réserve de propriété : comment ça marche ?",
+      "mot_cle": "clause de réserve de propriété",
+      "intention": "howto",
+      "angle": "Principe (article 2367 du Code civil, à lire sur Légifrance ou service-public), écrit au plus tard à la livraison, revendication des biens en procédure collective et délai (fiche déclaration de créance F22359), biens transformés ou revendus ; un grossiste en matériaux qui livre un artisan fragile, et ce que la clause change ou non au trou de trésorerie. Distinct de client-redressement-judiciaire-recuperer-facture.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Risque client",
+      "faits": "page officielle à ouvrir",
+      "priorite": 221,
+      "statut": "question"
+    },
+    {
+      "slug": "indemnite-licenciement-calcul",
+      "question": "Comment calculer l'indemnité de licenciement ?",
+      "mot_cle": "calcul indemnité de licenciement",
+      "intention": "howto",
+      "angle": "Minimum légal (8 mois d'ancienneté, 1/4 de mois par année jusqu'à 10 ans puis 1/3, salaire de référence) à lire sur entreprendre.service-public F987 ou Légifrance, convention collective plus favorable ; préavis, congés payés restants et indemnité versés le même mois : le pic de sortie d'argent d'une TPE. Distinct de cout-rupture-conventionnelle-employeur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 222,
+      "statut": "question"
+    },
+    {
+      "slug": "visite-medicale-embauche-obligatoire",
+      "question": "Visite médicale d'embauche : est-ce obligatoire ?",
+      "mot_cle": "visite médicale d'embauche obligatoire",
+      "intention": "info",
+      "angle": "Visite d'information et de prévention, délai après la prise de poste, suivi renforcé pour certains postes (à lire sur service-public ou Légifrance), adhésion à un service de prévention et de santé au travail et cotisation annuelle (sans montant non sourcé) ; prévoir la cotisation et le temps de visite pour un premier salarié. Distinct de chiffrer-une-embauche-tresorerie.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 223,
+      "statut": "question"
+    },
+    {
+      "slug": "assurance-perte-exploitation-obligatoire",
+      "question": "Assurance perte d'exploitation : est-elle obligatoire ?",
+      "mot_cle": "assurance perte d'exploitation",
+      "intention": "info",
+      "angle": "Non obligatoire sauf contrat ou bail particulier (à sourcer sur bpifrance-creation ou service-public), ce qu'elle couvre (marge brute et charges fixes pendant l'arrêt après un sinistre garanti), franchise et délai d'indemnisation ; un restaurateur fermé trois semaines après un dégât des eaux, solde semaine par semaine avec et sans. Aucun tarif d'assureur. Distinct de rc-pro-obligatoire.",
+      "rubrique": "Financer son activité",
+      "sous_rubrique": "Prêts et facilités de caisse",
+      "faits": "page officielle à ouvrir",
+      "priorite": 224,
       "statut": "question"
     }
   ]

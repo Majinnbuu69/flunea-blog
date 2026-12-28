@@ -1546,3 +1546,55 @@ Vérifié le 2026-12-27 (page « vérifiée le 06 octobre 2026 »).
 - Montant : au minimum 10 % de la rémunération brute totale versée pendant le contrat ; versée en principe à la fin d'un CDD classique et d'un contrat de travail temporaire.
 - Non due (CDD) : faute grave, rupture anticipée à l'initiative du salarié, force majeure, refus d'un CDI proposé en fin de CDD ; intérim : mêmes exceptions sauf le refus de CDI.
 - En principe non versée (sauf convention collective) : contrat de professionnalisation, CUI-PEC, CAE, apprentissage, contrat d'usage, contrat saisonnier. Contrat étudiant pendant les vacances scolaires : selon les usages de l'entreprise. La page ne traite pas des cotisations sur la prime ni d'un taux de 6 %.
+
+## Logiciels et systèmes de caisse sécurisés (BOFiP BOI-TVA-DECLA-30-10-30, BOI-CF-INF-20-10-20, BOI-CF-COM-20-60)
+
+https://bofip.impots.gouv.fr/bofip/10691-PGP
+https://bofip.impots.gouv.fr/bofip/7234-PGP
+https://bofip.impots.gouv.fr/bofip/11316-PGP.html/identifiant=BOI-CF-COM-20-60-20260325
+Vérifié le 2026-12-28 (versions en vigueur depuis le 25/03/2026).
+
+- Concernés : assujettis à la TVA (personnes physiques ou morales) qui enregistrent les règlements de clients particuliers ; un assujetti ayant à la fois des clients professionnels et particuliers est concerné (§ 10). Exclus : franchise en base (art. 293 B CGI), opérations exclusivement exonérées (§ 25), opérations uniquement entre professionnels (§ 10). Le dispositif ne crée pas d'obligation de s'équiper d'une caisse.
+- Preuve : certificat d'un organisme accrédité ou attestation individuelle de l'éditeur ; l'attestation est rétablie à compter du 21/02/2026 par l'article 125 de la loi n° 2026-103 du 19/02/2026 (§ 270). Une seule des deux suffit, pour chaque logiciel ou système détenu.
+- Amende (art. 1770 duodecies CGI, BOI-CF-INF-20-10-20 § 570) : 7 500 € par logiciel ou système non justifié ; l'administration n'a pas à prouver un usage frauduleux (§ 560). Après application, 60 jours francs pour se mettre en conformité à compter du lendemain de la remise ou réception du procès-verbal ; à défaut, nouvelle amende possible lors d'un contrôle ultérieur (§ 580).
+- Contrôle (BOI-CF-COM-20-60) : intervention inopinée d'un agent au moins contrôleur, de 8 h à 20 h ou pendant les heures d'activité, avec avis d'intervention ; constatations matérielles seulement, sans examen de la comptabilité (§ 60, § 100). Délai de 30 jours pour formuler des observations (§ 130, § 180), distinct des 60 jours.
+- economie.gouv.fr (page sur la certification) renvoie 403 à WebFetch le 28/12/2026 : ne pas citer son délai de 30 jours « pour produire l'attestation » sans l'avoir relu.
+
+## Titres-restaurant : obligation et exonération 2026 (Service Public A15911 et Service Public Entreprendre A17989)
+
+https://www.service-public.gouv.fr/particuliers/actualites/A15911
+https://www.service-public.gouv.fr/entreprendre/actualites/A17989
+Vérifié le 2026-12-28 (A15911 « vérifié le 08 juillet 2026 » ; A17989 publiée le 07/01/2026).
+
+- L'employeur n'est pas obligé de remettre des titres-restaurant ; il peut proposer une cantine, une salle de restauration ou une prime de déjeuner. Le salarié peut refuser les titres, sauf accord collectif contraire. Un titre par repas compris dans l'horaire journalier.
+- Part patronale entre 50 et 60 % de la valeur du titre. Exonération plafonnée à 7,32 € par titre émis à partir du 01/01/2026 (7,26 € en 2025) ; au-delà, l'excédent est réintégré dans l'assiette des cotisations. Pour 7,32 €, valeur du titre entre 12,20 € et 14,64 €.
+- Utilisation : 25 € par jour au plus ; titres utilisables l'année d'émission puis en janvier et février suivants ; tout produit alimentaire jusqu'au 31/12/2026.
+- Plafond d'exonération 2027 : non publié sur les pages officielles consultées le 28/12/2026.
+
+## Calendrier fiscal de mai 2027 : déclarations de résultats (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05
+Vérifié le 2026-12-28.
+
+- Rubrique « à partir du 4 mai » : date limite de la déclaration de résultats n° 2065 de l'exercice clos le 31/12/2026 (sociétés à l'IS) et de la déclaration de résultats 2026 et ses annexes des entreprises individuelles en BIC, BNC et BA ; « délai supplémentaire de 15 jours calendaires accordé aux utilisateurs des téléprocédures » (le 19 mai est un calcul, la page ne le dit pas).
+- Rubrique « à partir du 18 mai » : télépaiement du solde de l'IS et de la contribution sociale de 3,3 % (relevé n° 2572), exercice clos le 31/12/2026 ou le 31/01/2027.
+- Exercice clos le 28/02/2027 : déclaration n° 2065 au 31 mai 2027, même délai de 15 jours.
+
+## Déduction de la TVA sur les achats (impots.gouv.fr)
+
+https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats
+Vérifié le 2026-12-28 (page modifiée le 14/10/2026).
+
+- Conditions : facture du fournisseur portant toutes les mentions obligatoires, dont le taux et le montant de la TVA ; biens et services nécessaires à l'exploitation et affectés à une opération ouvrant droit à déduction. TVA déductible au titre du mois de l'acquisition (biens) ou du paiement (services).
+- Exclusions listées : logement gratuit des dirigeants et du personnel (sauf gardiennage, sécurité, surveillance), véhicules de transport de personnes (sauf transporteurs, loueurs, auto-écoles), biens cédés gratuitement ou sous leur valeur au-delà de 65 € TTC par objet et par an pour un même bénéficiaire, services liés à des biens exclus, biens utilisés à plus de 90 % hors entreprise ; carburants : 80 % pour un véhicule de tourisme, 100 % pour un utilitaire.
+- La page ne mentionne ni les repas ni les boissons : ne rien affirmer sur l'alcool sans autre source. Le seuil des cadeaux y est de 65 € TTC (et non 73 €).
+
+## Frais de rejet de prélèvement (Banque de France)
+
+https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/les-frais-bancaires
+Vérifié le 2026-12-28 (page mise à jour le 24/09/2026).
+
+- Rejet de prélèvement ou de virement pour défaut de provision : frais plafonnés au montant de l'ordre rejeté et à 20 € par opération ; pas de nouveaux frais si la même opération est rejetée à nouveau. La page présente ces plafonds parmi les frais encadrés pour les personnes physiques n'agissant pas pour des besoins professionnels : ne pas les appliquer à un compte de société.
+- Depuis juillet 2021, la mention « +REPRÉSENTATION+ » signale sur le relevé un prélèvement présenté à nouveau.
+- Plafonds globaux d'incidents (clientèle fragile) : 25 € par mois ; 20 € par mois et 200 € par an avec l'offre clientèle fragile.
+- Légifrance (article D. 133-6 du Code monétaire et financier) renvoie 403 à WebFetch le 28/12/2026.
