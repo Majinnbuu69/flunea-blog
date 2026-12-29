@@ -3,7 +3,7 @@ title: "Logiciel de trésorerie pas cher : comparatif 2026"
 description: "Logiciel de trésorerie pas cher pour TPE : prix, essai, nombre de banques et type de prévision de Cadrio, Trezy, Okimia, Agicap et Flunea."
 slug: "logiciel-tresorerie-pas-cher-comparatif"
 date: "2026-11-10"
-updated: "2026-11-26"
+updated: "2026-12-29"
 author: "L'équipe Flunea"
 rubrique: "Outils et comparatifs"
 sous_rubrique: "Logiciels de trésorerie"
@@ -40,19 +40,19 @@ La troisième : la carte bancaire est-elle demandée à l'essai ? Sans carte, l'
 
 La quatrième, la plus utile pour la trésorerie : la prévision est-elle au mois, ou aussi à la semaine ? Un plan mensuel suffit pour un budget annuel. Pour voir le jour où le compte passe dans le rouge, entre le prélèvement de l'Urssaf et le paiement d'un client, la semaine est plus parlante. [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/plan-tresorerie-projet) décrit le plan de trésorerie comme une projection mensuelle des entrées et sorties sur les 12 premiers mois : c'est le socle, et chaque outil ci-dessous le propose sous une forme ou une autre.
 
-## Comparatif des prix et des fonctions (novembre 2026)
+## Comparatif des prix et des fonctions (décembre 2026)
 
-Chaque information vient du site officiel de l'éditeur, consulté le 26/11/2026. Alticash ne figure plus dans ce comparatif : son site renvoyait une erreur à chaque tentative d'ouverture ce jour-là. Les prix changent : vérifiez-les sur la page tarifs de chaque éditeur avant de choisir.
+Chaque information vient du site officiel de l'éditeur, consulté le 29/12/2026. Les prix changent : vérifiez-les sur la page tarifs de chaque éditeur avant de choisir.
 
 | Critère | Cadrio Pro | Trezy Starter | Okimia Starter | Agicap | Flunea |
 | --- | --- | --- | --- | --- | --- |
-| Prix affiché | 19 € HT/mois | 7,50 €/mois facturé 90 €/an, ou 9 €/mois sans engagement | 69 € HT/mois en facturation annuelle (remise de 30 % par rapport au mensuel) | Non affiché, sur devis | 9,90 € HT/mois (50 places fondateurs), puis 14,90 € HT/mois |
-| Engagement | Sans engagement, résiliable à tout moment | Sans contrat, changement de formule possible sans pénalité | Non précisé sur la page tarifs | Non précisé sur la page tarifs | Sans engagement (ou 99 € HT/an) |
-| Essai | 14 jours, carte demandée, rien n'est prélevé pendant l'essai | 7 jours sur les formules payantes, sans carte bancaire | 7 jours gratuits, sans engagement | Essai gratuit proposé, conditions non précisées sur le site | 30 jours sans carte bancaire |
-| Banques connectées | Synchronisées illimitées, via Bridge en lecture seule | 1 seule (illimitées en Premium) | 2 banques (4 en Pro, illimitées en Entreprise) | Couverture bancaire mondiale incluse, nombre non précisé | Plusieurs banques, ou import d'un relevé CSV |
-| Public visé | Indépendants et TPE établis en France | Freelances et TPE (Starter), PME et groupes multi-entités (Premium) | TPE et start-ups jusqu'à 2 M€ de chiffre d'affaires (Starter), PME jusqu'à 5 M€ (Pro) | PME et ETI selon le site, plus de 8 000 clients revendiqués | TPE, artisans, indépendants |
+| Prix affiché | 19 € HT/mois (29 € HT/mois en Business, plusieurs espaces) | 7,50 €/mois facturé 90 €/an, ou 9 €/mois sans engagement | 69 € HT/mois en facturation annuelle (356 € économisés par an, environ 30 % de moins qu'au mois) | Non affiché, sur devis | 9,90 € HT/mois (50 places fondateurs), puis 14,90 € HT/mois |
+| Engagement | Sans engagement, résiliable à tout moment, pas d'offre annuelle | Sans contrat, changement de formule possible sans pénalité | Pas d'engagement mentionné sur la page tarifs | Pas d'engagement précisé : abonnement annuel sur devis | Sans engagement (ou 99 € HT/an) |
+| Essai | 14 jours, carte demandée, rien n'est prélevé pendant l'essai | 7 jours sur les formules payantes, sans carte bancaire | 7 jours gratuits, sans engagement | Pas d'essai gratuit : démo ou devis personnalisé | 30 jours sans carte bancaire |
+| Banques connectées | Comptes synchronisés et manuels illimités dans les deux formules, via connexion DSP2 en lecture seule | 1 seule (illimitées en Premium) | 2 banques (4 en Pro, illimitées en Entreprise) | Couverture bancaire mondiale, nombre non précisé | Plusieurs banques, ou import d'un relevé CSV |
+| Public visé | Indépendants et TPE établis en France | Freelances et TPE (Starter), PME et groupes multi-entités (Premium) | TPE et start-ups jusqu'à 2 M€ de chiffre d'affaires (Starter), PME jusqu'à 5 M€ (Pro) | Directions financières de groupes multi-entités, plus de 8 000 clients revendiqués | TPE, artisans, indépendants |
 
-Deux remarques. Trezy propose aussi une formule Free gratuite limitée à un compte bancaire, et une offre pour les experts-comptables externes gérant plusieurs sociétés à partir de 20 € par mois, selon son site. Okimia (ex-Fygr) propose, en plus de Starter et Pro, une formule Entreprise sur devis pour les PME multi-entités ou au-delà de 5 M€ de chiffre d'affaires.
+Trois remarques. Cadrio ne limite pas le nombre de comptes bancaires selon la formule, mais le nombre d'« espaces financiers » : un espace Pro peut réunir plusieurs sociétés si elles partagent les mêmes catégories, et seule la formule Business permet plusieurs espaces consolidés séparément. Trezy propose aussi une formule Free gratuite limitée à un compte bancaire, et une offre pour les experts-comptables externes gérant plusieurs sociétés à partir de 20 € par mois, selon son site. Okimia (ex-Fygr) propose, en plus de Starter et Pro, une formule Entreprise sur devis pour les PME multi-entités ou au-delà de 5 M€ de chiffre d'affaires.
 
 ## Ce que ça change pour votre trésorerie
 
