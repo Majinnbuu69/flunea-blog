@@ -2275,7 +2275,8 @@
       "sous_rubrique": "Créer et lancer",
       "faits": "page officielle à ouvrir",
       "priorite": 214,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-29 en 2e relecture (7/10, À CORRIGER) : phrase inexacte sur le périmètre micro-entrepreneur de F37365 (page contradictoire), « RC Pro exigée pour de nombreux métiers » non sourcé, électricien cité sans la fiche Bpifrance correspondante. Faits ouverts : F37365, F32258 (attestation décennale jointe aux devis et factures), F31808."
     },
     {
       "slug": "remboursement-transport-salarie-obligatoire",
@@ -2287,7 +2288,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 215,
-      "statut": "question"
+      "statut": "publie",
+      "publie_le": "2026-12-29"
     },
     {
       "slug": "calcul-indemnite-conges-payes",
@@ -2299,7 +2301,8 @@
       "sous_rubrique": "Rentabilité et charges",
       "faits": "page officielle à ouvrir",
       "priorite": 216,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-29 en 2e relecture (8/10, À CORRIGER) : tableau de trésorerie incomplet (cotisations de juillet payées le 15 août et paie de septembre absentes), article au-delà de 1 600 mots. Faits ouverts : service-public F33359, F24661, entreprendre F2258."
     },
     {
       "slug": "pret-honneur-creation-entreprise",
@@ -2311,7 +2314,8 @@
       "sous_rubrique": "Prêts et facilités de caisse",
       "faits": "page officielle à ouvrir",
       "priorite": 217,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-29 en 2e relecture (7/10, À CORRIGER) : raisonnement faux sur le différé (l'écart cumulé dure 48 mois, pas seulement jusqu'à la saison), « accordé à titre personnel » généralisé au-delà du prêt Bpifrance. Faits ouverts : fiche Bpifrance Création prêt d'honneur Création-Reprise, F32966."
     },
     {
       "slug": "taxe-fonciere-locataire-local-commercial",
@@ -2323,7 +2327,8 @@
       "sous_rubrique": "Charges sociales et impôts",
       "faits": "page officielle à ouvrir",
       "priorite": 218,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-29 en 2e relecture (7/10, À CORRIGER) : la « parade » du compte séparé ne relève pas le point bas total, poids de décembre faux (« un tiers » au lieu d'environ 20 %), dates d'avis incomplètes pour les mensualisés. Faits ouverts : service-public F59, entreprendre F32336, page impots.gouv sur les dates d'avis."
     },
     {
       "slug": "tva-cadeaux-clients-recuperable",
@@ -2395,6 +2400,66 @@
       "sous_rubrique": "Prêts et facilités de caisse",
       "faits": "page officielle à ouvrir",
       "priorite": 224,
+      "statut": "question"
+    },
+    {
+      "slug": "acompte-sur-salaire-obligatoire",
+      "question": "Acompte sur salaire : l'employeur est-il obligé de l'accepter ?",
+      "mot_cle": "acompte sur salaire obligatoire",
+      "intention": "info",
+      "angle": "Droit du salarié mensualisé à un acompte correspondant à la moitié de la rémunération mensuelle pour la quinzaine travaillée (à lire sur service-public F33659 ou Légifrance L3242-1), différence avec l'avance sur salaire que l'employeur peut refuser, retenue sur la paie suivante ; une petite entreprise de nettoyage où trois salariés demandent un acompte le 16 du mois, et l'effet sur le solde entre le 16 et la paie. Aucune affirmation sur les montants sans source officielle.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 225,
+      "statut": "question"
+    },
+    {
+      "slug": "premier-mai-travaille-paye-double",
+      "question": "1er mai travaillé : faut-il payer double ?",
+      "mot_cle": "1er mai travaillé payé double",
+      "intention": "info",
+      "angle": "Seul jour férié obligatoirement chômé, indemnité égale au salaire en cas de travail dans les établissements qui ne peuvent interrompre l'activité (à lire sur service-public ou Légifrance L3133-4 à L3133-6), évolution 2026-2027 pour boulangers et fleuristes à vérifier sur une page officielle ; coût d'un 1er mai ouvert pour une boulangerie de 4 salariés et place sur la paie de mai. Distinct de prime-fin-annee-tresorerie.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 226,
+      "statut": "question"
+    },
+    {
+      "slug": "majoration-heures-supplementaires-calcul",
+      "question": "Heures supplémentaires : comment calculer la majoration ?",
+      "mot_cle": "majoration heures supplémentaires",
+      "intention": "howto",
+      "angle": "Taux légaux de 25 % puis 50 % à défaut d'accord, plancher conventionnel, décompte à la semaine (à lire sur economie.gouv.fr ou service-public), contingent et repos ; un traiteur en pleine saison des mariages qui fait faire 6 heures supplémentaires par semaine à deux cuisiniers, coût mensuel et décalage avec l'encaissement des soldes de mariage. Distinct de cout-salarie-smic-employeur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 227,
+      "statut": "question"
+    },
+    {
+      "slug": "cheque-validite-delai-encaissement",
+      "question": "Combien de temps un chèque est-il valable ?",
+      "mot_cle": "durée de validité d'un chèque",
+      "intention": "info",
+      "angle": "Délai de présentation et validité d'un an et huit jours (à lire sur service-public ou banque-france.fr), chèque déposé tard, délai d'encaissement et d'indisponibilité fixé par la banque ; un artisan qui garde trois chèques d'acompte dans un tiroir pendant des semaines, et l'écart entre solde comptable et solde bancaire. Distinct de cheque-impaye-client-que-faire et refuser-paiement-cheque-professionnel.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Facturation",
+      "faits": "page officielle à ouvrir",
+      "priorite": 228,
+      "statut": "question"
+    },
+    {
+      "slug": "delai-emission-facture-professionnel",
+      "question": "Dans quel délai faut-il émettre une facture ?",
+      "mot_cle": "délai pour émettre une facture",
+      "intention": "info",
+      "angle": "Facture délivrée dès la réalisation de la livraison ou de la prestation, facture périodique ou récapitulative mensuelle (à lire sur service-public F23208 ou BOFiP, article 289 du CGI), sanctions d'une facturation tardive si la page les énonce ; un consultant qui facture tous ses clients le 5 du mois suivant et ce que cela coûte en jours d'encaissement. Distinct de encaisser-plus-vite-factures (les 8 leviers) et facturation-electronique-tpe-2027.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Facturation",
+      "faits": "page officielle à ouvrir",
+      "priorite": 229,
       "statut": "question"
     }
   ]

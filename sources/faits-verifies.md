@@ -1598,3 +1598,58 @@ Vérifié le 2026-12-28 (page mise à jour le 24/09/2026).
 - Depuis juillet 2021, la mention « +REPRÉSENTATION+ » signale sur le relevé un prélèvement présenté à nouveau.
 - Plafonds globaux d'incidents (clientèle fragile) : 25 € par mois ; 20 € par mois et 200 € par an avec l'offre clientèle fragile.
 - Légifrance (article D. 133-6 du Code monétaire et financier) renvoie 403 à WebFetch le 28/12/2026.
+
+## Remboursement des frais de transport domicile-travail (Service Public Entreprendre, F19846)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F19846
+Vérifié le 2026-12-29 (page « vérifiée le 28 octobre 2026 »).
+
+- Transports publics : prise en charge obligatoire de 50 % du tarif de 2e classe, trajet le plus court, pour tous les salariés du privé, temps partiel et stagiaires compris. Seuls les abonnements (annuels, mensuels, hebdomadaires), pas les titres à l'unité.
+- Sous un mi-temps : prise en charge proportionnelle aux heures par rapport à un mi-temps (exemple : 15 h sur 35 h → 15/17,5). Jours non travaillés pris en charge si le titre a servi au moins une fois dans le mois.
+- Remboursement mensuel, au plus tard à la fin du mois suivant l'achat, y compris pour un abonnement annuel ; montant sur le bulletin de paie ; prévenir le salarié au moins 1 mois avant de changer les conditions.
+- Exonération d'impôt sur le revenu ; pour 2026, au-delà de 50 %, exonération jusqu'à 75 % du coût de l'abonnement (rien sur les cotisations dans ce cas).
+- Frais de véhicule personnel : facultatifs, pour tous dans les mêmes conditions, si véhicule indispensable (horaires) ou hors Île-de-France et hors zone desservie ; exonérés dans la limite de 300 €/an (thermique) ou 600 €/an (électrique, hybride rechargeable, hydrogène), 1 000 € du 1er octobre au 31 décembre 2026. Forfait mobilités durables : facultatif, 600 €/an au maximum pour 2026.
+
+## Calcul de l'indemnité de congés payés et indemnité compensatrice (Service Public, F33359 et F24661)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F33359
+https://www.service-public.gouv.fr/particuliers/vosdroits/F24661
+https://entreprendre.service-public.gouv.fr/vosdroits/F2258
+Vérifié le 2026-12-29 (F33359 « vérifiée le 6 février 2026 », F24661 « 23 janvier 2026 », F2258 « 30 avril 2026 »).
+
+- Deux méthodes : 1/10e de la rémunération brute totale de la période de référence, ou maintien du salaire ; le montant le plus avantageux est versé. Exemple officiel : 24 000 € bruts, 2 semaines → 952,38 € en maintien, 960 € au dixième.
+- Inclus : salaire de base, majorations (heures sup, nuit), commissions, avantages en nature, indemnité de CP de l'année précédente, salaire reconstitué pendant maladie/maternité, prime de précarité, prime d'assiduité versée mensuellement, 13e mois seulement s'il n'est pas versé pour l'année. Exclus : prime de fin d'année, intéressement, participation, prime de bilan, frais professionnels.
+- Versée à la date habituelle de la paie ; dates et montant sur le bulletin.
+- Indemnité compensatrice : due à toute rupture (CDI, CDD, intérim) ; CDI : plus favorable des deux méthodes ; CDD : 1/10e de la rémunération brute du contrat, prime de fin de contrat comprise (exemple : (18 300 + 1 830) / 10 = 2 013 €) ; versée à la rupture, sur le reçu pour solde de tout compte ; versée par la caisse de congés payés dans les secteurs affiliés (BTP, transport, spectacles). Soumise à cotisations et à l'impôt.
+- F2258 : période de référence du 1er juin au 31 mai, sauf accord ; du 1er avril au 31 mars pour les entreprises affiliées à une caisse de congés payés.
+
+## Prêt d'honneur Création-Reprise (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/financements/financement-fonds-propres/pret-dhonneur-creation-reprise
+Vérifié le 2026-12-29.
+
+- Prêt personnel au porteur de projet accompagné par un opérateur (Initiative France, Réseau Entreprendre) ; taux zéro ; sans garantie sur les actifs de l'entreprise ou du dirigeant ; assurance décès et PTIA exigée ; pas de pénalité de remboursement anticipé.
+- 1 000 à 80 000 € ; 1 à 7 ans ; différé de 0 à 24 mois ; en cofinancement avec un ou des prêts d'honneur d'un opérateur « à hauteur de 1/3 maximum du total » (50 % pour les reprises/transmissions).
+- Bénéficiaires : personnes physiques résidentes fiscales, actionnaires de l'entreprise, non inscrites au fichier des incidents de remboursement ; exclus : associations, fondations, SCI, export, pêche et aquaculture, promotion et location immobilière, intermédiation financière. Peut servir d'apport personnel aux côtés d'un prêt bancaire.
+
+## Taxe foncière et bail commercial (Service Public F59, Service Public Entreprendre F32336, impots.gouv.fr)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F59
+https://entreprendre.service-public.gouv.fr/vosdroits/F32336
+https://www.impots.gouv.fr/particulier/questions/quelle-date-vais-je-recevoir-mon-avis-de-taxe-fonciere-et-quand-dois-je-la
+Vérifié le 2026-12-29 (F32336 « vérifiée le 29 mai 2026 »).
+
+- La taxe foncière est établie au nom du propriétaire au 1er janvier, même si le bien est loué.
+- Bail commercial : inventaire précis et limitatif des charges, impôts, taxes et redevances obligatoire, avec répartition ; sans lui, le bailleur ne peut pas facturer de charges. Taxe foncière, taxes additionnelles, TEOM, taxe de balayage refacturables si clairement identifiées dans le bail. État récapitulatif annuel au plus tard le 30 septembre de l'année suivante. Répartition selon la surface dans un ensemble immobilier.
+- Avis 2026 mis en ligne à partir du 27 août (non mensualisés) ; paiement au 15 octobre, ou 20 octobre en ligne.
+
+## Assurances de la société (Service Public Entreprendre, F37365) et décennale (F32258)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F37365
+https://entreprendre.service-public.gouv.fr/vosdroits/F32258
+Vérifié le 2026-12-29 (F37365 « vérifiée le 7 juillet 2026 », F32258 « 10 avril 2026 »).
+
+- Assurance pas toujours obligatoire : dépend de la situation et de l'activité. Obligatoires : véhicules possédés ou loués, locaux loués (pas si propriétaire), complémentaire santé des salariés financée au moins à 50 %, et certaines activités réglementées (RC professionnelle pour certaines professions juridiques et de santé, décennale pour certains métiers du bâtiment).
+- Résiliation à tout moment après un an, sans frais, pour moins de 10 salariés et moins de 2 M€ de CA ou de bilan ; Bureau central de tarification après deux refus pour un risque obligatoire (certains types d'assurance, dont construction).
+- F32258 : « L'attestation d'assurance de responsabilité civile décennale doit être jointe aux devis et à la facture. »
+- F31808 (vérifiée le 11 août 2026) : activité artisanale → références du contrat d'assurance professionnelle, coordonnées de l'assureur ou du garant et couverture géographique sur la facture.
