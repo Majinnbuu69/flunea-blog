@@ -745,7 +745,8 @@
       "intention": "info",
       "angle": "Les salaires tombent chaque fin de mois, les clients professionnels paient plus tard : plus on signe de contrats, plus il faut avancer. Marge par contrat, coût d'un nouveau site, quand accepter ou refuser un gros client.",
       "priorite": 21,
-      "statut": "a_faire",
+      "statut": "publie",
+      "publie_le": "2026-12-30",
       "rubrique": "Par métier",
       "sous_rubrique": "Services et libéraux",
       "note": "Article métier (03/12) : mot-clé relevé dans les suggestions Google, les gens cherchent « marge », « rentabilité » ou « combien gagne », pas « trésorerie ». Suis la section « Articles par métier » de REDACTION.md."

@@ -1653,3 +1653,16 @@ Vérifié le 2026-12-29 (F37365 « vérifiée le 7 juillet 2026 », F32258 « 10
 - Résiliation à tout moment après un an, sans frais, pour moins de 10 salariés et moins de 2 M€ de CA ou de bilan ; Bureau central de tarification après deux refus pour un risque obligatoire (certains types d'assurance, dont construction).
 - F32258 : « L'attestation d'assurance de responsabilité civile décennale doit être jointe aux devis et à la facture. »
 - F31808 (vérifiée le 11 août 2026) : activité artisanale → références du contrat d'assurance professionnelle, coordonnées de l'assureur ou du garant et couverture géographique sur la facture.
+
+## Devis obligatoire : le nettoyage de locaux n'est pas listé (Service Public Entreprendre, F31144)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F31144
+Vérifié le 2026-12-30.
+
+- La liste des activités où un devis écrit est obligatoire ne mentionne ni le nettoyage de locaux ni le nettoyage professionnel : bâtiment et dépannages du bâtiment, déménagement, location de véhicule, optique, audition, services à la personne, perte d'autonomie, chirurgie esthétique, prestations funéraires. Le seul item « nettoyage » de la liste vise le débouchage de canalisations, pas les locaux.
+- Comme pour le jardinage (déjà vérifié), l'absence de cette activité dans la liste ne crée aucune obligation légale de devis écrit pour une entreprise de nettoyage de locaux.
+
+## Paiement des cotisations sociales par l'employeur : urssaf.fr injoignable le 2026-12-30
+
+https://www.urssaf.fr/accueil/employeur/gerer-entreprise/paiement-des-cotisations.html
+Tentative le 2026-12-30 : erreur 503, comme lors de plusieurs exécutions précédentes (voir « Points de vigilance »). Fait réutilisé depuis la vérification du 2026-09-30 (date limite du 15 du mois suivant pour un employeur de moins de 50 salariés).
