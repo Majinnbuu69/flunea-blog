@@ -2341,7 +2341,8 @@
       "sous_rubrique": "TVA",
       "faits": "page officielle à ouvrir",
       "priorite": 219,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "2026-12-30 : rédigé mais non publié, 2e relecture « À CORRIGER » (8/10) : l'exemple applique 20 % de TVA à un coffret alimentaire (taux réduit probable) ; choisir un cadeau non alimentaire ou sourcer le taux. Seuil 65 € TTC (impots.gouv) et règles BOFiP vérifiés dans faits-verifies.md."
     },
     {
       "slug": "cheque-cadeau-salarie-plafond",
@@ -2353,7 +2354,8 @@
       "sous_rubrique": "Rentabilité et charges",
       "faits": "page officielle à ouvrir",
       "priorite": 220,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "2026-12-30 : aucune page officielle accessible pour le seuil 2027 (economie.gouv.fr 403 sur ses fiches chèques-cadeaux, urssaf.fr 503) ; 204 € pour 2027 n'est donné que par des sites privés. Reprendre quand urssaf.fr ou economie.gouv.fr répond."
     },
     {
       "slug": "clause-reserve-propriete",
@@ -2365,7 +2367,8 @@
       "sous_rubrique": "Risque client",
       "faits": "page officielle à ouvrir",
       "priorite": 221,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "2026-12-30 : article 2367 du Code civil illisible (Légifrance 403) et aucune fiche Service Public ou Bpifrance Création trouvée sur la clause et sa revendication. Reprendre quand Légifrance répond ou qu'une page officielle est trouvée."
     },
     {
       "slug": "indemnite-licenciement-calcul",
@@ -2377,7 +2380,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 222,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "2026-12-30 : rédigé mais non publié, 2e relecture « À CORRIGER » (8/10) : préciser que l'ancienneté se compte jusqu'à la rupture effective du contrat, fin du préavis même non effectué (F987) ; ne pas écrire que préavis et congés « restent du salaire » sans source. F987, F2855, F15189 vérifiés dans faits-verifies.md."
     },
     {
       "slug": "visite-medicale-embauche-obligatoire",
@@ -2389,7 +2393,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 223,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "2026-12-30 : rédigé mais non publié, 2e relecture « À CORRIGER » (7/10) : 7 sections au lieu de 4 à 6, 1 607 mots ; la scène (serveur de pizzeria le soir) doit traiter le cas du travailleur de nuit, définition à sourcer sur une page officielle. F34061, F2211 et Bpifrance vérifiés dans faits-verifies.md."
     },
     {
       "slug": "assurance-perte-exploitation-obligatoire",
@@ -2461,6 +2466,66 @@
       "sous_rubrique": "Facturation",
       "faits": "page officielle à ouvrir",
       "priorite": 229,
+      "statut": "question"
+    },
+    {
+      "slug": "rupture-periode-essai-delai-prevenance",
+      "question": "Rupture de la période d'essai : quel délai de prévenance ?",
+      "mot_cle": "rupture période d'essai délai de prévenance",
+      "intention": "info",
+      "angle": "Délais de prévenance de l'employeur selon le temps de présence et ceux du salarié, délai qui ne prolonge pas l'essai, indemnité compensatrice si le délai n'est pas respecté (à lire sur entreprendre.service-public F1643) ; un artisan menuisier qui met fin à l'essai d'un poseur au bout de six semaines et ce qu'il paie encore. Distinct de indemnite-licenciement-calcul et chiffrer-une-embauche-tresorerie.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 230,
+      "statut": "question"
+    },
+    {
+      "slug": "facture-sans-siret-valable",
+      "question": "Une facture sans numéro SIRET est-elle valable ?",
+      "mot_cle": "facture sans siret",
+      "intention": "info",
+      "angle": "Mention SIREN ou SIRET parmi les mentions obligatoires (F31808, faits-verifies.md), cas de l'entreprise en cours d'immatriculation à vérifier sur une page officielle, facture rectificative ; côté client, payer ou non une facture irrégulière et la TVA déductible (impots.gouv). Aucun montant d'amende sans source officielle. Distinct de avoir-sur-facture et facturation-electronique-tpe-2027.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Facturation",
+      "faits": "page officielle à ouvrir",
+      "priorite": 231,
+      "statut": "question"
+    },
+    {
+      "slug": "client-annuler-devis-signe",
+      "question": "Un client peut-il annuler un devis signé ?",
+      "mot_cle": "annuler un devis signé",
+      "intention": "info",
+      "angle": "Principe du contrat signé, délai de rétractation de 14 jours pour un particulier démarché hors établissement ou à distance et exceptions (travaux d'urgence), à lire sur service-public ou economie.gouv.fr ; un cuisiniste dont le client se rétracte après la commande des meubles, et le sort de l'acompte. Distinct de acompte-devis-artisan et client-conteste-facture.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Risque client",
+      "faits": "page officielle à ouvrir",
+      "priorite": 232,
+      "statut": "question"
+    },
+    {
+      "slug": "jour-de-solidarite-employeur",
+      "question": "Jour de solidarité : est-il payé au salarié ?",
+      "mot_cle": "jour de solidarité",
+      "intention": "info",
+      "angle": "Journée de travail supplémentaire non rémunérée pour le salarié mensualisé, dans la limite de 7 heures, choix de la date, et contribution solidarité autonomie de l'employeur (taux à lire sur service-public ou urssaf.fr) ; une boulangerie qui ouvre le lundi de Pentecôte et ce que la journée rapporte et coûte. Distinct de premier-mai-travaille-paye-double.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 233,
+      "statut": "question"
+    },
+    {
+      "slug": "saisie-sur-salaire-employeur",
+      "question": "Saisie sur salaire : que doit faire l'employeur ?",
+      "mot_cle": "saisie sur salaire employeur",
+      "intention": "howto",
+      "angle": "Rôle de l'employeur tiers saisi, déclaration et versement des sommes saisies, barème de la fraction saisissable (à lire sur service-public), risques en cas d'oubli ; une entreprise de nettoyage qui reçoit un acte de saisie pour une salariée, et la ligne de sortie qui change sur le compte chaque mois. Aucun barème sans page officielle ouverte.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 234,
       "statut": "question"
     }
   ]

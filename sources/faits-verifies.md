@@ -1666,3 +1666,45 @@ Vérifié le 2026-12-30.
 
 https://www.urssaf.fr/accueil/employeur/gerer-entreprise/paiement-des-cotisations.html
 Tentative le 2026-12-30 : erreur 503, comme lors de plusieurs exécutions précédentes (voir « Points de vigilance »). Fait réutilisé depuis la vérification du 2026-09-30 (date limite du 15 du mois suivant pour un employeur de moins de 50 salariés).
+
+## Biens cédés gratuitement, seuil des cadeaux (BOFiP BOI-TVA-DED-30-30-50)
+
+https://bofip.impots.gouv.fr/bofip/1196-PGP.html
+Vérifié le 2026-12-30.
+
+- Montant du seuil non cité : renvoi à l'article 28-00 A de l'annexe IV du CGI ; révisé tous les cinq ans selon l'indice des prix hors tabac, arrondi à l'euro supérieur ; apprécié TTC, par objet et par an pour un même bénéficiaire (§ 90). La page impots.gouv.fr « Comment déduire la TVA sur mes achats ? » (modifiée le 14/10/2026, revue le 2026-12-30) donne 65 € TTC ; des sites privés citent 73 €.
+- Valeur retenue : prix d'achat, ou prix de revient si l'entreprise fabrique l'objet ; frais d'emballage et de port à la charge de l'entreprise inclus ; lot = valeur totale de l'ensemble ; distribution renouvelée = valeur cumulée sur l'année (§ 100).
+- Exclusion valable même si l'opération sert l'intérêt de l'entreprise (§ 40) ; au-delà du seuil, la taxe n'est en principe pas déductible (§ 30-40, 80). Présentoirs publicitaires : seuil distinct de 107 € TTC (§ 110).
+
+## Préavis de licenciement (Service Public Entreprendre F2855)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F2855
+Vérifié le 2026-12-30.
+
+- Départ le jour de la 1re présentation de la lettre recommandée. Durée légale : moins de 6 mois, selon convention ou usages ; 6 mois à moins de 2 ans, 1 mois ; au moins 2 ans, 2 mois ; travailleur handicapé : double, limite 3 mois.
+- Pas de préavis en cas de faute grave ou lourde, d'inaptitude, de CSP accepté, de force majeure. Dispense par l'employeur : indemnité compensatrice, date de fin du contrat inchangée.
+
+## Indemnités du salarié licencié pour motif économique (Service Public F15189)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F15189
+Vérifié le 2026-12-30 (page « vérifiée le 1er décembre 2026 »).
+
+- Indemnité compensatrice de congés payés si le salarié a des congés acquis qu'il n'a pas pu prendre.
+- CSP : moins d'un an d'ancienneté, le salarié perçoit l'indemnité de préavis ; un an ou plus, il ne la perçoit pas et l'employeur verse l'équivalent à France Travail.
+
+## Visite d'information et de prévention (Service Public F34061 et F2211, Bpifrance Création)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F34061
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2211
+https://bpifrance-creation.fr/encyclopedie/gerer-piloter-lentreprise/recruter-gerer-salaries/formalites-dembauche-salaries
+Vérifié le 2026-12-30 (F34061 « vérifiée le 20 octobre 2025 », F2211 « 11 août 2025 », Bpifrance « publié en mars 2026 »).
+
+- Vip dans un délai maximum de 3 mois après la prise effective du poste ; avant l'affectation pour les travailleurs de nuit et les moins de 18 ans ; dans les 2 mois pour un apprenti majeur. Réalisée par un professionnel de santé du travail (médecin du travail pour travailleur handicapé, pension d'invalidité, travailleur de nuit).
+- Attestation de suivi (date de la visite et date limite de la suivante) ; renouvellement au plus tard 5 ans, 3 ans pour handicap, invalidité, nuit ; dispense possible sous conditions pour un salarié nouvellement recruté.
+- Temps de visite sur le temps de travail, salaire maintenu ; hors horaires, temps de travail effectif ; trajet, frais de transport et examens complémentaires à la charge de l'employeur. Aucun montant de cotisation sur ces pages.
+- F2211 : suivi individuel renforcé (amiante, plomb, hyperbare) avec avis d'aptitude ; apprenti en travaux réglementés : examen d'aptitude avant l'embauche par le médecin du travail.
+- Bpifrance : Vip en remplacement de la visite d'embauche depuis le 1er janvier 2017 ; DPAE au plus tôt 8 jours avant l'embauche, qui peut regrouper l'adhésion au service de santé au travail et la demande de visite.
+
+## Points de vigilance du 2026-12-30
+
+- Légifrance (Code civil, art. 2367) et economie.gouv.fr (fiches chèques-cadeaux) renvoient 403 ; urssaf.fr 503. code.travail.gouv.fr répond mais n'est pas un domaine autorisé.
