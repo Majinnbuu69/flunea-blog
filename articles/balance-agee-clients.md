@@ -3,7 +3,7 @@ title: "Balance âgée clients : qui relancer en premier"
 description: "La balance âgée clients trie vos factures par ancienneté pour savoir qui relancer en premier. Méthode de lecture en 10 minutes et tableau d'exemple inclus."
 slug: "balance-agee-clients"
 date: "2026-10-02"
-updated: "2026-11-19"
+updated: "2026-12-31"
 author: "L'équipe Flunea"
 rubrique: "Encaisser et relancer"
 sous_rubrique: "Relances et recouvrement"
@@ -32,6 +32,16 @@ Une balance âgée clients est, selon [Bpifrance Création](https://bpifrance-cr
 
 Une ligne « échue plus de 60 jours » de 3 200 € ne pèse pas comme une ligne « à échoir moins de 30 jours » du même montant. La première est un problème immédiat ; la seconde est une rentrée normale, à surveiller mais pas à relancer. C'est cette distinction, et non le montant total des impayés, qui doit guider votre semaine.
 
+Pour la balance de Karim, un lundi matin, le tableau tient en trois lignes :
+
+| Client | Montant | Échue ou à échoir | Tranche |
+|---|---|---|---|
+| Promoteur | 3 200 € | Échue | Plus de 60 jours |
+| Particulier | 900 € | Échue | Moins de 30 jours |
+| Syndic | 1 800 € | À échoir | Moins de 30 jours |
+
+La lecture se fait ligne par ligne, dans l'ordre des tranches les plus anciennes : les créances échues de plus de 60 jours d'abord, puis celles de moins de 60 jours, puis de moins de 30 jours, et les créances à échoir ferment la liste. Pour Karim, la ligne du promoteur se lit en premier : c'est la seule qui appelle une action ce lundi matin, avant même de regarder le montant des deux autres lignes.
+
 ## Construire la sienne en 10 minutes
 
 Pas besoin d'un logiciel de comptabilité dédié. Une feuille de calcul avec cinq colonnes suffit : client, montant, date d'échéance, nombre de jours de retard, statut. Importez vos factures émises non soldées, calculez l'écart entre la date du jour et l'échéance, puis triez par retard décroissant.
@@ -48,7 +58,7 @@ Le classement par ancienneté répond déjà à la question dans la plupart des 
 
 Le promoteur de Karim, à 50 jours, passe devant le particulier à 3 jours même si le montant du particulier tombe plus vite en trésorerie. C'est la créance la plus ancienne qui risque de ne jamais être payée, pas la plus récente.
 
-Une fois l'ordre fixé, chaque ligne appelle une action précise plutôt qu'un rappel générique : une créance à moins de 30 jours se traite avec un simple mail de courtoisie, une créance entre 30 et 60 jours justifie une relance client impayé plus ferme avec date de paiement demandée, et une créance au-delà de 60 jours doit passer en mise en demeure si deux relances sont restées sans réponse.
+Chaque ligne appelle ensuite une action précise : un mail de courtoisie sous 30 jours, une relance client impayé plus ferme avec date de paiement demandée entre 30 et 60 jours, une mise en demeure au-delà si deux relances sont restées sans réponse.
 
 ## Retard moyen, DSO, balance âgée : ne pas confondre
 
