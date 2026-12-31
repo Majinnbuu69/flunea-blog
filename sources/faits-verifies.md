@@ -1708,3 +1708,41 @@ Vérifié le 2026-12-30 (F34061 « vérifiée le 20 octobre 2025 », F2211 « 11
 ## Points de vigilance du 2026-12-30
 
 - Légifrance (Code civil, art. 2367) et economie.gouv.fr (fiches chèques-cadeaux) renvoient 403 ; urssaf.fr 503. code.travail.gouv.fr répond mais n'est pas un domaine autorisé.
+
+## Acompte et avance sur salaire (Service Public Entreprendre, F2308)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F2308
+Vérifié le 2026-12-31 (page « vérifiée le 24 octobre 2025 » ; l'ancienne adresse service-public.gouv.fr/particuliers/vosdroits/F33659 renvoie vers cette fiche).
+
+- L'acompte est le versement anticipé d'une partie de la rémunération mensuelle. Le salarié ne peut le demander qu'au cours de la 2e quinzaine du mois ; son montant correspond à la moitié du salaire mensuel (la page ne précise pas brut ou net).
+- L'employeur peut refuser un second acompte demandé dans le même mois. La page ne mentionne aucun refus possible pour la première demande, mais ne dit pas non plus « l'employeur est tenu ».
+- Un salarié non mensualisé (saisonnier, temporaire, intermittent ou travaillant à domicile) ne peut pas percevoir d'acompte ; il doit être payé au moins 2 fois par mois, soit au moins tous les 15 jours.
+- L'avance sur salaire (paiement anticipé d'heures non encore effectuées) peut être refusée par l'employeur.
+- Salaire versé obligatoirement 1 fois par mois, à la même période ; aucune date imposée (sauf accord). Espèces seulement sous 1 500 €. Retenue pour trop-perçu limitée à 10 % du salaire net (section trop-perçu, pas acompte).
+
+## Heures supplémentaires (Service-Public.fr, F2391)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2391
+Vérifié le 2026-12-31 (page « vérifiée le 11 décembre 2026 »).
+
+- À défaut de dispositions conventionnelles : majoration de 25 % pour les 8 premières heures supplémentaires de la semaine (36e à 43e), 50 % à partir de la 44e. Taux conventionnel jamais inférieur à 10 %.
+- Semaine du lundi 0 h au dimanche 24 h, sauf accord retenant une autre période de 7 jours consécutifs.
+- Contingent annuel de 220 heures à défaut d'accord ; au-delà, contrepartie obligatoire en repos de 50 % (moins de 20 salariés) ou 100 % (plus de 20).
+- Repos compensateur de remplacement possible par convention ou accord, ou décidé par l'employeur en l'absence d'opposition du CSE ; il intègre la majoration.
+- Réduction des cotisations salariales d'assurance vieillesse sur les heures supplémentaires, dans la limite de 11,31 %. La page ne parle pas de déduction patronale.
+
+## Validité d'un chèque (Service-Public.fr F2402 et Banque de France)
+
+https://www.service-public.gouv.fr/particuliers/vosdroits/F2402
+https://www.banque-france.fr/fr/a-votre-service/particuliers/mieux-connaitre-moyens-paiement/cheque
+Vérifié le 2026-12-31 (F2402 « vérifiée le 16 juin 2026 » ; Banque de France mise à jour le 15 septembre 2026).
+
+- Un chèque est valable 1 an et 8 jours à partir de la date inscrite dessus ; au-delà, le bénéficiaire ne peut plus l'encaisser sur son compte (F2402). La page ne dit pas si la dette subsiste.
+- Banque de France : le bénéficiaire n'est pas obligé de déposer le chèque immédiatement ; un chèque déposé est en général crédité quasi immédiatement, à J + 1, mais sous réserve d'encaissement : s'il revient impayé, la banque annule la remise.
+
+## Points de vigilance du 2026-12-31
+
+- Jour férié du 1er mai (Service-Public.fr F2405, vérifiée le 1er janvier 2026, et actualité A18232 du 21 avril 2026) : seul jour obligatoirement chômé ; le salarié qui travaille ce jour-là dans un établissement qui ne peut interrompre son activité a droit au doublement de sa rémunération. Le projet de loi sur les boulangers-pâtissiers artisanaux et artisans fleuristes (annoncé en avril 2026) n'a pu être confirmé comme adopté sur aucune page officielle accessible ; info.gouv.fr et Légifrance renvoient 403.
+- Assurance perte d'exploitation : aucune page officielle des domaines autorisés ne la décrit (couverture, franchise, délai d'indemnisation). F37365 ne la cite pas parmi les assurances obligatoires et ne mentionne les « pertes d'exploitation » qu'au sujet de l'assurance homme-clé.
+- Le guide ODP (Banque de France) sur le chèque et le virement vise les relations interentreprises : ne pas l'appliquer tel quel à des clients particuliers.
+- Heures supplémentaires (F2391) : la relecture du 2026-12-31 signale que la fiche permet de décompter les heures supplémentaires sur 9 semaines au maximum dans les entreprises de moins de 50 salariés (4 semaines au-delà), un accord collectif n'étant obligatoire qu'au-delà. Non revérifié par le rédacteur : rouvrir F2391 avant de l'écrire, et ne pas présenter le décompte à la semaine comme la seule règle.

@@ -2406,7 +2406,8 @@
       "sous_rubrique": "Prêts et facilités de caisse",
       "faits": "page officielle à ouvrir",
       "priorite": 224,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-31 : aucune page officielle des domaines autorisés ne décrit la garantie perte d'exploitation (couverture, franchise, délai d'indemnisation) ; F37365 ne la cite pas parmi les assurances obligatoires. Sans source, l'angle (non obligatoire, ce qu'elle couvre) ne peut pas être tenu."
     },
     {
       "slug": "acompte-sur-salaire-obligatoire",
@@ -2418,7 +2419,8 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 225,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Rédigé puis écarté le 2026-12-31 (2e relecture : À CORRIGER, 7/10). Le « oui, l'employeur doit verser le premier acompte » n'est qu'une déduction de F2308 (la fiche dit seulement que le second acompte peut être refusé) ; il faut citer l'article L3242-1 du Code du travail sur Légifrance (403 ce jour). Éviter aussi un encaissement client le 25 décembre (férié) dans l'exemple."
     },
     {
       "slug": "premier-mai-travaille-paye-double",
@@ -2430,7 +2432,8 @@
       "sous_rubrique": "Rentabilité et charges",
       "faits": "page officielle à ouvrir",
       "priorite": 226,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Écarté le 2026-12-31 : le doublement de la rémunération est sourcé (F2405, A18232), mais le sort du projet de loi sur les boulangers-pâtissiers artisanaux et artisans fleuristes (scène de l'angle) n'a pu être vérifié sur aucune page officielle accessible (info.gouv.fr et Légifrance en 403). À reprendre quand Légifrance répond."
     },
     {
       "slug": "majoration-heures-supplementaires-calcul",
@@ -2442,7 +2445,8 @@
       "sous_rubrique": "Rentabilité et charges",
       "faits": "page officielle à ouvrir",
       "priorite": 227,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Rédigé puis écarté le 2026-12-31 (2e relecture : À CORRIGER, 7/10). L'article présentait le décompte à la semaine comme la seule règle, alors que F2391 permet, selon la relecture, un décompte sur 9 semaines au plus sous 50 salariés (4 semaines au-delà) : c'est le levier clé pour un saisonnier, à rouvrir et à intégrer. Le conseil sur l'acompte de mariage recoupait marge-traiteur : choisir un levier propre aux heures sup."
     },
     {
       "slug": "cheque-validite-delai-encaissement",
@@ -2454,7 +2458,8 @@
       "sous_rubrique": "Facturation",
       "faits": "page officielle à ouvrir",
       "priorite": 228,
-      "statut": "question"
+      "statut": "a_revoir",
+      "note": "Rédigé puis écarté le 2026-12-31 (2e relecture : À CORRIGER, 6/10). Recoupe nettement cheque-impaye-client-que-faire (« ne le laissez pas dormir ») et acompte-devis-artisan (règle des 7 jours). La FAQ laissait croire que la prescription court après l'expiration du chèque (F38432 ne donne aucun point de départ). Le délai de présentation et le délai d'indisponibilité demandés par l'angle ne sont sourcés nulle part : trouver une page officielle avant de reprendre, ou fusionner avec cheque-impaye-client-que-faire."
     },
     {
       "slug": "delai-emission-facture-professionnel",
@@ -2526,6 +2531,66 @@
       "sous_rubrique": "Embaucher",
       "faits": "page officielle à ouvrir",
       "priorite": 234,
+      "statut": "question"
+    },
+    {
+      "slug": "chomage-partiel-remboursement-employeur",
+      "question": "Chômage partiel : combien l'État rembourse-t-il à l'employeur ?",
+      "mot_cle": "chômage partiel remboursement employeur",
+      "intention": "info",
+      "angle": "Indemnité versée au salarié et allocation remboursée à l'employeur en activité partielle de droit commun (taux, plancher et plafond horaires à lire sur une page officielle ouverte : service-public R15061 ou F13898, travail-emploi n'est pas un domaine autorisé), demande préalable et délai de versement de l'allocation ; un atelier de menuiserie de 5 salariés qui chôme deux semaines faute de commandes en janvier, reste à charge et décalage entre la paie et le remboursement. Aucun taux sans page officielle ouverte.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Rentabilité et charges",
+      "faits": "page officielle à ouvrir",
+      "priorite": 235,
+      "statut": "question"
+    },
+    {
+      "slug": "refacturer-frais-deplacement-tva",
+      "question": "Refacturer des frais de déplacement : avec ou sans TVA ?",
+      "mot_cle": "refacturer frais de déplacement TVA",
+      "intention": "info",
+      "angle": "Frais refacturés au client : ils suivent le régime de la prestation principale et entrent dans la base de TVA, à distinguer des débours (à lire sur BOFiP ou impots.gouv) ; HT si la TVA a été déduite, piège de la « TVA sur TVA » ; un consultant indépendant qui refacture train et hôtel à un client à Lyon, et l'effet sur la TVA à reverser le trimestre suivant. Distinct de tva-repas-affaires-recuperable et tva-recuperable-carburant.",
+      "rubrique": "Payer et négocier",
+      "sous_rubrique": "TVA",
+      "faits": "page officielle à ouvrir",
+      "priorite": 236,
+      "statut": "question"
+    },
+    {
+      "slug": "depot-garantie-bail-commercial",
+      "question": "Dépôt de garantie bail commercial : combien de mois ?",
+      "mot_cle": "dépôt de garantie bail commercial",
+      "intention": "info",
+      "angle": "Montant fixé par le bail, éventuel plafond légal récent à vérifier sur Légifrance ou service-public avant de l'écrire (une source privée évoque un plafond d'un trimestre pour les baux conclus depuis le 28 mai 2026), intérêts au-delà de deux termes, restitution ; une fleuriste qui signe un bail à 2 000 € de loyer mensuel et ce que le dépôt immobilise au démarrage. Distinct de loyer-commercial-impossible-payer et taxe-fonciere-locataire-local-commercial.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Créer et lancer",
+      "faits": "page officielle à ouvrir",
+      "priorite": 237,
+      "statut": "question"
+    },
+    {
+      "slug": "accident-travail-employeur-paie",
+      "question": "Accident du travail : que paie l'employeur ?",
+      "mot_cle": "accident du travail que paie l'employeur",
+      "intention": "info",
+      "angle": "Jour de l'accident payé par l'employeur, indemnités journalières dès le lendemain sans carence, complément employeur selon l'ancienneté et la convention, déclaration sous 48 heures (à lire sur entreprendre.service-public F39640 et service-public), effet sur le taux AT ; un couvreur dont le compagnon se blesse en juin, ce que l'entreprise avance et ce qu'elle récupère par la subrogation. Distinct de maintien-salaire-arret-maladie-employeur.",
+      "rubrique": "Diriger son entreprise",
+      "sous_rubrique": "Embaucher",
+      "faits": "page officielle à ouvrir",
+      "priorite": 238,
+      "statut": "question"
+    },
+    {
+      "slug": "delai-virement-bancaire-professionnel",
+      "question": "Combien de temps prend un virement bancaire ?",
+      "mot_cle": "délai virement bancaire",
+      "intention": "info",
+      "angle": "Délai d'exécution maximal d'un virement SEPA fixé par le Code monétaire et financier, virement instantané et sa généralisation (à lire sur banque-france.fr ou service-public), week-ends et heures limites de la banque ; un grossiste qui attend le virement d'un client annoncé le vendredi pour payer son fournisseur le lundi. Aucun délai sans page officielle ouverte. Distinct de encaisser-plus-vite-factures.",
+      "rubrique": "Encaisser et relancer",
+      "sous_rubrique": "Délais de paiement",
+      "faits": "page officielle à ouvrir",
+      "priorite": 239,
       "statut": "question"
     }
   ]
