@@ -547,10 +547,11 @@
       "intention": "info",
       "angle": "Un client ne paie pas la facture de fin de chantier : les étapes dans l'ordre pour un artisan (relance, mise en demeure, injonction de payer), les délais, ce que ça coûte, et comment éviter que l'impayé fasse plonger le compte (acompte, situations intermédiaires, réserves à la réception).",
       "priorite": 32,
-      "statut": "a_faire",
+      "statut": "publie",
       "rubrique": "Encaisser et relancer",
       "sous_rubrique": "Relances et recouvrement",
-      "note": "Plan d'acquisition du 19/11 : cible n°1 = artisans du bâtiment (1 à 10 salariés), jusqu'à fin janvier. Chiffres légaux (taux, délais, seuils) uniquement depuis une page officielle ouverte pendant la session. Les modèles de relance sont déjà dans « relance-client-impaye-modele » : ici, les étapes après la relance."
+      "note": "Plan d'acquisition du 19/11 : cible n°1 = artisans du bâtiment (1 à 10 salariés), jusqu'à fin janvier. Chiffres légaux (taux, délais, seuils) uniquement depuis une page officielle ouverte pendant la session. Les modèles de relance sont déjà dans « relance-client-impaye-modele » : ici, les étapes après la relance.",
+      "publie_le": "2027-01-01"
     },
     {
       "slug": "achat-materiaux-tresorerie-artisan",

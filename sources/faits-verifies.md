@@ -1746,3 +1746,31 @@ Vérifié le 2026-12-31 (F2402 « vérifiée le 16 juin 2026 » ; Banque de Fran
 - Assurance perte d'exploitation : aucune page officielle des domaines autorisés ne la décrit (couverture, franchise, délai d'indemnisation). F37365 ne la cite pas parmi les assurances obligatoires et ne mentionne les « pertes d'exploitation » qu'au sujet de l'assurance homme-clé.
 - Le guide ODP (Banque de France) sur le chèque et le virement vise les relations interentreprises : ne pas l'appliquer tel quel à des clients particuliers.
 - Heures supplémentaires (F2391) : la relecture du 2026-12-31 signale que la fiche permet de décompter les heures supplémentaires sur 9 semaines au maximum dans les entreprises de moins de 50 salariés (4 semaines au-delà), un accord collectif n'étant obligatoire qu'au-delà. Non revérifié par le rédacteur : rouvrir F2391 avant de l'écrire, et ne pas présenter le décompte à la semaine comme la seule règle.
+
+## Recouvrement amiable : relance et mise en demeure, précisions (Service Public Entreprendre, F38586)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38586
+Vérifié le 2027-01-01.
+
+- Pour les créances inférieures à 5 000 €, le recouvrement amiable peut être confié à un commissaire de justice.
+- Trois formes de mise en demeure : la sommation par un commissaire de justice (efficace mais coûteuse) ; la lettre recommandée avec accusé de réception portant une interpellation suffisante (termes clairs et formels) ; une clause du contrat prévoyant que la seule exigibilité du paiement vaut mise en demeure.
+- En cas d'échec du recouvrement amiable : injonction de payer, référé-provision (avance, audience contradictoire) ou assignation en paiement (procédure classique, plus longue et plus coûteuse).
+
+## Injonction de payer : tribunal, coût et délais (Service Public Entreprendre, F38156)
+
+https://entreprendre.service-public.gouv.fr/vosdroits/F38156
+Vérifié le 2027-01-01.
+
+- Tribunal de commerce (ou des activités économiques) compétent si créancier et débiteur sont commerçants, pour un bail commercial, ou pour une créance issue d'un acte de commerce ; tribunal judiciaire dans les autres cas (ex. débiteur particulier ou profession libérale) ; chambre commerciale du tribunal judiciaire en Alsace-Moselle. Compétence au siège social ou au domicile du débiteur.
+- Le recours à un avocat n'est pas obligatoire pour déposer la requête, ni après opposition devant le tribunal judiciaire sauf litige supérieur à 10 000 €.
+- Frais de greffe : 33,47 € pour une demande papier au tribunal de commerce ; aucun frais de greffe au tribunal judiciaire. Frais de signification de l'ordonnance par un commissaire de justice à la charge du créancier, sans montant indiqué.
+- Délais : signification de l'ordonnance dans les 3 mois suivant sa date (depuis le 1er septembre 2026, contre 6 mois auparavant), sinon caducité ; opposition du débiteur dans le mois suivant la signification ; exécution forcée possible si aucune opposition reçue dans les 2 mois suivant la signification.
+
+## Procédure simplifiée de recouvrement : conditions de la créance (Bpifrance Création)
+
+https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/recouvrer-creance/procedure-simplifiee-recouvrement-creances
+Vérifié le 2027-01-01.
+
+- La créance doit être certaine (existence non contestable), liquide (montant déterminé ou déterminable par un simple calcul), exigible (délai de paiement expiré), incontestée et non prescrite.
+- Prescription : 5 ans après l'exigibilité de la créance (date d'échéance de la facture), sauf exceptions.
+- Déroulé : commandement de payer par un commissaire de justice, laissant 1 mois au débiteur pour payer, négocier ou contester (une contestation met fin à la procédure) ; sans réaction, procès-verbal de non-contestation transmis au greffe du tribunal de commerce pour devenir exécutoire ; le créancier dispose de 6 mois pour le signifier au débiteur, sinon caducité. Frais à la charge du débiteur.
